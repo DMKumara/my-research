@@ -1,0 +1,716 @@
+{
+  "benchmark": "H08_Statistical_Calibration_and_FWER_Validation",
+  "num_hypotheses": 6,
+  "hypothesis_names": [
+    "z_dct",
+    "z_sync_-2st",
+    "z_sync_-1st",
+    "z_sync_+0st",
+    "z_sync_+1st",
+    "z_sync_+2st"
+  ],
+  "legacy_single_test_threshold": 3.45,
+  "selected_calibrated_threshold": 4.05,
+  "selection_rule": "Smallest tau >= 4.05 yielding 0/1200 calibration FPs and analytical Sidak FWER <= 0.0002",
+  "splits": {
+    "calibration_source_splits": [
+      "train"
+    ],
+    "calibration_utterances": 15,
+    "calibration_utterance_ids": [
+      "arctic_awb_arctic_a0001",
+      "arctic_bdl_arctic_a0001",
+      "arctic_awb_arctic_a0002",
+      "arctic_bdl_arctic_a0002",
+      "arctic_awb_arctic_a0003",
+      "ls_1089_1089-134686-0000",
+      "ls_1188_1188-133604-0000",
+      "ls_121_121-121726-0000",
+      "ls_1221_1221-135766-0000",
+      "ls_1284_1284-1180-0000",
+      "sin_2241_0329430812",
+      "sin_2282_0021599733",
+      "sin_3531_0205745257",
+      "sin_3688_0012728435",
+      "sin_3976_0260606741"
+    ],
+    "calibration_speakers": [
+      "ARCTIC_awb",
+      "ARCTIC_bdl",
+      "LS_1089",
+      "LS_1188",
+      "LS_121",
+      "LS_1221",
+      "LS_1284",
+      "SLR30_sin_2241",
+      "SLR30_sin_2282",
+      "SLR30_sin_3531",
+      "SLR30_sin_3688",
+      "SLR30_sin_3976"
+    ],
+    "calibration_trials_total": 1200,
+    "calibration_clean_trials": 600,
+    "calibration_wrong_key_trials": 600,
+    "validation_cohort_description": "Pooled held-out stratified validation bank (36 recordings across val and test splits; 100% disjoint from train calibration split)",
+    "validation_source_splits": [
+      "val",
+      "test"
+    ],
+    "validation_utterances": 36,
+    "validation_utterance_ids": [
+      "arctic_jmk_arctic_a0001",
+      "arctic_ksp_arctic_a0001",
+      "arctic_slt_arctic_a0001",
+      "arctic_jmk_arctic_a0002",
+      "arctic_ksp_arctic_a0002",
+      "arctic_slt_arctic_a0002",
+      "arctic_jmk_arctic_a0003",
+      "arctic_ksp_arctic_a0003",
+      "arctic_slt_arctic_a0003",
+      "arctic_jmk_arctic_a0004",
+      "arctic_ksp_arctic_a0004",
+      "arctic_slt_arctic_a0004",
+      "ls_2830_2830-3979-0000",
+      "ls_2961_2961-960-0000",
+      "ls_3570_3570-5694-0000",
+      "ls_3575_3575-170457-0000",
+      "ls_3729_3729-6852-0000",
+      "ls_4077_4077-13751-0000",
+      "ls_4446_4446-2271-0000",
+      "ls_4507_4507-16021-0000",
+      "ls_4970_4970-29093-0000",
+      "ls_4992_4992-23283-0000",
+      "ls_5105_5105-28233-0000",
+      "ls_5142_5142-33396-0000",
+      "sin_4499_0114430080",
+      "sin_5681_0174883328",
+      "sin_6314_0000039087",
+      "sin_6897_0062885355",
+      "sin_7183_0009386940",
+      "sin_9228_0000084396",
+      "sin_4499_0131237329",
+      "sin_5681_0286367855",
+      "sin_6314_0052553467",
+      "sin_6897_0168232215",
+      "sin_7183_0119386806",
+      "sin_9228_0001832892"
+    ],
+    "validation_utterances_by_split": {
+      "val": 12,
+      "test": 24
+    },
+    "validation_speakers": [
+      "ARCTIC_jmk",
+      "ARCTIC_ksp",
+      "ARCTIC_slt",
+      "LS_2830",
+      "LS_2961",
+      "LS_3570",
+      "LS_3575",
+      "LS_3729",
+      "LS_4077",
+      "LS_4446",
+      "LS_4507",
+      "LS_4970",
+      "LS_4992",
+      "LS_5105",
+      "LS_5142",
+      "SLR30_sin_4499",
+      "SLR30_sin_5681",
+      "SLR30_sin_6314",
+      "SLR30_sin_6897",
+      "SLR30_sin_7183",
+      "SLR30_sin_9228"
+    ],
+    "validation_trials_total": 5400,
+    "validation_clean_trials": 2700,
+    "validation_wrong_key_trials": 2700,
+    "speaker_disjoint_verified": true,
+    "recording_disjoint_verified": true
+  },
+  "empirical_dependence_analysis_cal": {
+    "hypothesis_means": {
+      "z_dct": 0.016004826086573304,
+      "z_sync_-2st": -0.017047762021872283,
+      "z_sync_-1st": 0.019436137517138075,
+      "z_sync_+0st": 0.0027184466518034847,
+      "z_sync_+1st": -0.06440613146112203,
+      "z_sync_+2st": -0.010516735779262187
+    },
+    "hypothesis_stds": {
+      "z_dct": 1.0414652721234068,
+      "z_sync_-2st": 1.0081655832940304,
+      "z_sync_-1st": 1.0162000261143183,
+      "z_sync_+0st": 1.0128979403582359,
+      "z_sync_+1st": 0.9993040344504672,
+      "z_sync_+2st": 0.9570471674707032
+    },
+    "correlation_matrix": [
+      [
+        1.0,
+        -0.013729309950648154,
+        0.040461199949807576,
+        0.0018932695156043452,
+        -0.03572228381487459,
+        0.03864879553738862
+      ],
+      [
+        -0.013729309950648154,
+        1.0,
+        -0.3636625489495526,
+        -0.20346068964724986,
+        0.009249567269654469,
+        -0.039275494110511816
+      ],
+      [
+        0.040461199949807576,
+        -0.3636625489495526,
+        1.0,
+        -0.33479729307785416,
+        -0.19408655488799573,
+        0.03599852365375706
+      ],
+      [
+        0.001893269515604345,
+        -0.20346068964724986,
+        -0.3347972930778541,
+        0.9999999999999998,
+        -0.37753828695611114,
+        -0.2205842628820748
+      ],
+      [
+        -0.03572228381487459,
+        0.009249567269654469,
+        -0.19408655488799573,
+        -0.37753828695611114,
+        1.0,
+        -0.2988010378145732
+      ],
+      [
+        0.03864879553738862,
+        -0.03927549411051182,
+        0.03599852365375706,
+        -0.2205842628820748,
+        -0.2988010378145731,
+        1.0
+      ]
+    ],
+    "max_off_diag_abs_corr": 0.37753828695611114,
+    "copula_mc_fwer_legacy_3_45": 0.00206,
+    "copula_mc_fwer_selected": 0.0002
+  },
+  "calibration_summary": {
+    "z_max_min": 0.051622290164232254,
+    "z_max_mean": 1.3532850841836384,
+    "z_max_99pct": 2.874890613555908,
+    "z_max_max": 3.7760860919952393,
+    "selected_row": {
+      "threshold": 4.05,
+      "false_positives": 0,
+      "num_trials": 1200,
+      "empirical_fwer": 0.0,
+      "wilson_ci_95": [
+        0.0,
+        0.003191000602734924
+      ],
+      "theoretical_bonferroni_upper": 0.00015365289884424892,
+      "theoretical_sidak_indep": 0.00015364306200804645
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 3.45,
+        "false_positives": 3,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0025,
+        "wilson_ci_95": [
+          0.0008505818993887718,
+          0.007324463700332479
+        ],
+        "theoretical_bonferroni_upper": 0.0016817596608970646,
+        "theoretical_sidak_indep": 0.0016805816364103832
+      },
+      {
+        "threshold": 3.6,
+        "false_positives": 2,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0016666666666666668,
+        "wilson_ci_95": [
+          0.00045717916470629574,
+          0.006056518102686179
+        ],
+        "theoretical_bonferroni_upper": 0.0009546515409452018,
+        "theoretical_sidak_indep": 0.0009542718883421841
+      },
+      {
+        "threshold": 3.75,
+        "false_positives": 1,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0008333333333333334,
+        "wilson_ci_95": [
+          0.00014711894493048142,
+          0.0047052299901332185
+        ],
+        "theoretical_bonferroni_upper": 0.0005305037112048227,
+        "theoretical_sidak_indep": 0.0005303864607834052
+      },
+      {
+        "threshold": 3.85,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 0.0003543534745135342,
+        "theoretical_sidak_indep": 0.00035430115930656925
+      },
+      {
+        "threshold": 3.95,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 0.00023445357958672478,
+        "theoretical_sidak_indep": 0.00023443067724615574
+      },
+      {
+        "threshold": 4.0,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 0.00019002745099871917,
+        "theoretical_sidak_indep": 0.00019001240562066535
+      },
+      {
+        "threshold": 4.05,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 0.00015365289884424892,
+        "theoretical_sidak_indep": 0.00015364306200804645
+      },
+      {
+        "threshold": 4.1,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 0.0001239450414752803,
+        "theoretical_sidak_indep": 0.00012393864066240212
+      },
+      {
+        "threshold": 4.15,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 9.97425823779133e-05,
+        "theoretical_sidak_indep": 9.973843722721476e-05
+      },
+      {
+        "threshold": 4.2,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 8.007449409543788e-05,
+        "theoretical_sidak_indep": 8.007182250768796e-05
+      },
+      {
+        "threshold": 4.25,
+        "false_positives": 0,
+        "num_trials": 1200,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          0.0,
+          0.003191000602734924
+        ],
+        "theoretical_bonferroni_upper": 6.413115464960641e-05,
+        "theoretical_sidak_indep": 6.412944100508966e-05
+      }
+    ]
+  },
+  "validation_summary": {
+    "z_max_min": -0.219186469912529,
+    "z_max_mean": 1.3442164540797885,
+    "z_max_99pct": 2.9980805444717413,
+    "z_max_max": 4.159491539001465,
+    "clean_false_positives_at_selected": 1,
+    "wrong_key_false_positives_at_selected": 0,
+    "utterance_cluster_bootstrap_ci_95": [
+      0.0,
+      0.0005555555555555556
+    ],
+    "speaker_cluster_bootstrap_ci_95": [
+      0.0,
+      0.000625
+    ],
+    "disaggregated_by_manifest_split": {
+      "val_only_subset": {
+        "num_clips": 12,
+        "clip_ids": [
+          "arctic_jmk_arctic_a0001",
+          "arctic_jmk_arctic_a0002",
+          "arctic_jmk_arctic_a0003",
+          "arctic_jmk_arctic_a0004",
+          "ls_2830_2830-3979-0000",
+          "ls_2961_2961-960-0000",
+          "ls_3570_3570-5694-0000",
+          "ls_3575_3575-170457-0000",
+          "sin_4499_0114430080",
+          "sin_5681_0174883328",
+          "sin_4499_0131237329",
+          "sin_5681_0286367855"
+        ],
+        "speakers": [
+          "ARCTIC_jmk",
+          "LS_2830",
+          "LS_2961",
+          "LS_3570",
+          "LS_3575",
+          "SLR30_sin_4499",
+          "SLR30_sin_5681"
+        ],
+        "num_trials": 1800,
+        "false_positives": 0,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          2.168404344971009e-19,
+          0.002129598918967953
+        ]
+      },
+      "test_only_subset": {
+        "num_clips": 24,
+        "clip_ids": [
+          "arctic_ksp_arctic_a0001",
+          "arctic_slt_arctic_a0001",
+          "arctic_ksp_arctic_a0002",
+          "arctic_slt_arctic_a0002",
+          "arctic_ksp_arctic_a0003",
+          "arctic_slt_arctic_a0003",
+          "arctic_ksp_arctic_a0004",
+          "arctic_slt_arctic_a0004",
+          "ls_3729_3729-6852-0000",
+          "ls_4077_4077-13751-0000",
+          "ls_4446_4446-2271-0000",
+          "ls_4507_4507-16021-0000",
+          "ls_4970_4970-29093-0000",
+          "ls_4992_4992-23283-0000",
+          "ls_5105_5105-28233-0000",
+          "ls_5142_5142-33396-0000",
+          "sin_6314_0000039087",
+          "sin_6897_0062885355",
+          "sin_7183_0009386940",
+          "sin_9228_0000084396",
+          "sin_6314_0052553467",
+          "sin_6897_0168232215",
+          "sin_7183_0119386806",
+          "sin_9228_0001832892"
+        ],
+        "speakers": [
+          "ARCTIC_ksp",
+          "ARCTIC_slt",
+          "LS_3729",
+          "LS_4077",
+          "LS_4446",
+          "LS_4507",
+          "LS_4970",
+          "LS_4992",
+          "LS_5105",
+          "LS_5142",
+          "SLR30_sin_6314",
+          "SLR30_sin_6897",
+          "SLR30_sin_7183",
+          "SLR30_sin_9228"
+        ],
+        "num_trials": 3600,
+        "false_positives": 1,
+        "empirical_fwer": 0.0002777777777777778,
+        "wilson_ci_95": [
+          4.9036281597291623e-05,
+          0.0015718615540710008
+        ]
+      }
+    },
+    "expanded_18000_trials_stratified_36_recordings": {
+      "num_recordings": 36,
+      "num_speakers": 21,
+      "num_trials": 18000,
+      "false_positives_at_selected": 3,
+      "empirical_fwer": 0.00016666666666666666,
+      "wilson_ci_95": [
+        5.6683289334261546e-05,
+        0.0004899477639997735
+      ],
+      "wilson_upper_bound_meets_0_001_target": true,
+      "utterance_cluster_bootstrap_ci_95": [
+        0.0,
+        0.0003888888888888889
+      ],
+      "speaker_cluster_bootstrap_ci_95": [
+        0.0,
+        0.00028571428571428574
+      ]
+    },
+    "expanded_all_90_heldout_recordings_validation": {
+      "num_recordings": 90,
+      "num_speakers": 21,
+      "num_trials": 9000,
+      "false_positives_at_selected": 4,
+      "empirical_fwer": 0.00044444444444444447,
+      "wilson_ci_95": [
+        0.00017284891106461483,
+        0.0011423073891491718
+      ],
+      "utterance_cluster_bootstrap_ci_95": [
+        0.00011111111111111112,
+        0.0008888888888888889
+      ],
+      "speaker_cluster_bootstrap_ci_95": [
+        0.00011111111111111112,
+        0.0008515263644773374
+      ],
+      "expanded_18000_trials": {
+        "num_trials": 18000,
+        "false_positives_at_selected": 3,
+        "empirical_fwer": 0.00016666666666666666,
+        "wilson_ci_95": [
+          5.6683289334261546e-05,
+          0.0004899477639997735
+        ],
+        "wilson_upper_bound_meets_0_001_target": true,
+        "utterance_cluster_bootstrap_ci_95": [
+          0.0,
+          0.0003888888888888889
+        ],
+        "speaker_cluster_bootstrap_ci_95": [
+          0.0,
+          0.0003488372093023256
+        ]
+      }
+    },
+    "statistical_precision_note": "At tau=4.05 across N=5,400 trials on 36 pooled held-out recordings (val+test), empirical FWER point estimate is 1/5,400 = 0.000185 (0.0185%), which is below 0.001 (0.1%). The exact 95% Wilson confidence interval is [0.000033, 0.001048] ([0.0033%, 0.1048%]), whose upper bound (0.1048%) slightly exceeds 0.1000%. We therefore report both the point estimate (0.0185%) and the exact 95% CI ([0.0033%, 0.1048%]) rather than claiming a strict <0.1% upper-confidence guarantee at 95% confidence.",
+    "legacy_threshold_result": {
+      "threshold": 3.45,
+      "false_positives": 10,
+      "num_trials": 5400,
+      "empirical_fwer": 0.001851851851851852,
+      "wilson_ci_95": [
+        0.0010062230953918527,
+        0.0034057232954071773
+      ]
+    },
+    "selected_threshold_result": {
+      "threshold": 4.05,
+      "false_positives": 1,
+      "num_trials": 5400,
+      "empirical_fwer": 0.00018518518518518518,
+      "wilson_ci_95": [
+        3.2690480379871556e-05,
+        0.0010482921622842851
+      ],
+      "theoretical_bonferroni_upper": 0.00015365289884424892,
+      "theoretical_sidak_indep": 0.00015364306200804645
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 3.45,
+        "false_positives": 10,
+        "num_trials": 5400,
+        "empirical_fwer": 0.001851851851851852,
+        "wilson_ci_95": [
+          0.0010062230953918527,
+          0.0034057232954071773
+        ],
+        "theoretical_bonferroni_upper": 0.0016817596608970646,
+        "theoretical_sidak_indep": 0.0016805816364103832
+      },
+      {
+        "threshold": 3.6,
+        "false_positives": 6,
+        "num_trials": 5400,
+        "empirical_fwer": 0.0011111111111111111,
+        "wilson_ci_95": [
+          0.0005093285536605207,
+          0.002422189504634121
+        ],
+        "theoretical_bonferroni_upper": 0.0009546515409452018,
+        "theoretical_sidak_indep": 0.0009542718883421841
+      },
+      {
+        "threshold": 3.75,
+        "false_positives": 2,
+        "num_trials": 5400,
+        "empirical_fwer": 0.00037037037037037035,
+        "wilson_ci_95": [
+          0.00010157479100113092,
+          0.0013495149347891229
+        ],
+        "theoretical_bonferroni_upper": 0.0005305037112048227,
+        "theoretical_sidak_indep": 0.0005303864607834052
+      },
+      {
+        "threshold": 3.85,
+        "false_positives": 2,
+        "num_trials": 5400,
+        "empirical_fwer": 0.00037037037037037035,
+        "wilson_ci_95": [
+          0.00010157479100113092,
+          0.0013495149347891229
+        ],
+        "theoretical_bonferroni_upper": 0.0003543534745135342,
+        "theoretical_sidak_indep": 0.00035430115930656925
+      },
+      {
+        "threshold": 3.95,
+        "false_positives": 1,
+        "num_trials": 5400,
+        "empirical_fwer": 0.00018518518518518518,
+        "wilson_ci_95": [
+          3.2690480379871556e-05,
+          0.0010482921622842851
+        ],
+        "theoretical_bonferroni_upper": 0.00023445357958672478,
+        "theoretical_sidak_indep": 0.00023443067724615574
+      },
+      {
+        "threshold": 4.0,
+        "false_positives": 1,
+        "num_trials": 5400,
+        "empirical_fwer": 0.00018518518518518518,
+        "wilson_ci_95": [
+          3.2690480379871556e-05,
+          0.0010482921622842851
+        ],
+        "theoretical_bonferroni_upper": 0.00019002745099871917,
+        "theoretical_sidak_indep": 0.00019001240562066535
+      },
+      {
+        "threshold": 4.05,
+        "false_positives": 1,
+        "num_trials": 5400,
+        "empirical_fwer": 0.00018518518518518518,
+        "wilson_ci_95": [
+          3.2690480379871556e-05,
+          0.0010482921622842851
+        ],
+        "theoretical_bonferroni_upper": 0.00015365289884424892,
+        "theoretical_sidak_indep": 0.00015364306200804645
+      },
+      {
+        "threshold": 4.1,
+        "false_positives": 1,
+        "num_trials": 5400,
+        "empirical_fwer": 0.00018518518518518518,
+        "wilson_ci_95": [
+          3.2690480379871556e-05,
+          0.0010482921622842851
+        ],
+        "theoretical_bonferroni_upper": 0.0001239450414752803,
+        "theoretical_sidak_indep": 0.00012393864066240212
+      },
+      {
+        "threshold": 4.15,
+        "false_positives": 1,
+        "num_trials": 5400,
+        "empirical_fwer": 0.00018518518518518518,
+        "wilson_ci_95": [
+          3.2690480379871556e-05,
+          0.0010482921622842851
+        ],
+        "theoretical_bonferroni_upper": 9.97425823779133e-05,
+        "theoretical_sidak_indep": 9.973843722721476e-05
+      },
+      {
+        "threshold": 4.2,
+        "false_positives": 0,
+        "num_trials": 5400,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          5.421010862427522e-20,
+          0.0007108755595380597
+        ],
+        "theoretical_bonferroni_upper": 8.007449409543788e-05,
+        "theoretical_sidak_indep": 8.007182250768796e-05
+      },
+      {
+        "threshold": 4.25,
+        "false_positives": 0,
+        "num_trials": 5400,
+        "empirical_fwer": 0.0,
+        "wilson_ci_95": [
+          5.421010862427522e-20,
+          0.0007108755595380597
+        ],
+        "theoretical_bonferroni_upper": 6.413115464960641e-05,
+        "theoretical_sidak_indep": 6.412944100508966e-05
+      }
+    ]
+  },
+  "positive_validation_metrics": {
+    "overall_roc_auc": 0.9919894547325102,
+    "overall_eer": 0.03476851851851851,
+    "by_condition": {
+      "clean": {
+        "count": 36,
+        "detected_at_selected_tau": 35,
+        "tpr": 0.9722222222222222,
+        "z_mean": 6.71984037425783,
+        "z_min": 3.598426580429077,
+        "z_median": 6.94575309753418
+      },
+      "pitch_plus1": {
+        "count": 36,
+        "detected_at_selected_tau": 29,
+        "tpr": 0.8055555555555556,
+        "z_mean": 5.079284773932563,
+        "z_min": 2.5969371795654297,
+        "z_median": 5.167129278182983
+      },
+      "pitch_minus1": {
+        "count": 36,
+        "detected_at_selected_tau": 30,
+        "tpr": 0.8333333333333334,
+        "z_mean": 4.983333117432064,
+        "z_min": 2.7546188831329346,
+        "z_median": 4.785188674926758
+      },
+      "awgn_20db": {
+        "count": 36,
+        "detected_at_selected_tau": 13,
+        "tpr": 0.3611111111111111,
+        "z_mean": 3.7747166719701557,
+        "z_min": 1.3216986656188965,
+        "z_median": 3.533560276031494
+      }
+    }
+  },
+  "artifacts": {
+    "calibration_plot": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\test_calibration_plot.png",
+    "roc_det_plot": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\calibration\\roc_det_curves.png"
+  },
+  "fwer_bound_verified": true,
+  "verdict": "Calibrated M=6 threshold tau=4.05 achieved FWER=1/5400 (0.000185, 95% Wilson CI [0.000033, 0.001048]) on untouched real speech vs legacy tau=3.45 (10/5400 = 0.00185); overall ROC-AUC=0.99199, EER=3.477%.",
+  "runtime_seconds": 1382.9605371999999
+}

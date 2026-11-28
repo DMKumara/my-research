@@ -1,0 +1,95 @@
+{
+  "benchmark": "H06_H04_Three_Role_Classifier_vs_Keyed_vs_Arbiter",
+  "threat_model_scope": "Strictly distinguishes unkeyed passive covertness probe (ResNet-18 STFT; near-chance confirms stealth), keyed matched-filter affirmative detection (Z >= 4.05), and cryptographic provenance collision arbitration.",
+  "splits": {
+    "manifest_path": "data/real_speech_manifest.csv",
+    "train_utterances": 84,
+    "val_utterances": 30,
+    "test_utterances": 60,
+    "speaker_disjoint_verified": true,
+    "recording_disjoint_verified": true
+  },
+  "proposed_hybrid_dwtdct": {
+    "dataset_label": "Passive_Frozen_ResNet18_vs_Hybrid",
+    "accuracy": 0.5,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "f1_score": 0.0,
+    "roc_auc": 0.5094444444444445,
+    "total_test_samples": 120,
+    "confusion_matrix": {
+      "tn": 60,
+      "fp": 0,
+      "fn": 60,
+      "tp": 0
+    },
+    "role": "Passive_Unkeyed_Adversary_Covertness_Probe (Near 50% / AUC~0.50 = High Stealth)",
+    "false_positives_by_corpus": {}
+  },
+  "adversarial_finetuned_passive_probe": {
+    "dataset_label": "Adversarial_FineTuned_ResNet18_vs_Hybrid",
+    "accuracy": 0.4666666666666667,
+    "precision": 0.42857142857142855,
+    "recall": 0.2,
+    "specificity": 0.7333333333333333,
+    "f1_score": 0.2727272727272727,
+    "roc_auc": 0.47750000000000004,
+    "total_test_samples": 120,
+    "confusion_matrix": {
+      "tn": 44,
+      "fp": 16,
+      "fn": 48,
+      "tp": 12
+    },
+    "val_early_stop_auc": 0.5566666666666666,
+    "role": "In_Domain_FineTuned_Passive_Adversary (Trained strictly on train, ES on val)"
+  },
+  "time_domain_baseline": {
+    "dataset_label": "Passive_Frozen_ResNet18_vs_TimeDomain_0.075",
+    "accuracy": 0.5083333333333333,
+    "precision": 1.0,
+    "recall": 0.016666666666666666,
+    "specificity": 1.0,
+    "f1_score": 0.03278688524590164,
+    "roc_auc": 0.6077777777777776,
+    "total_test_samples": 120,
+    "confusion_matrix": {
+      "tn": 60,
+      "fp": 0,
+      "fn": 59,
+      "tp": 1
+    },
+    "role": "Passive_Unkeyed_Sniffer_vs_HighContrast_TimeDomain_Baseline"
+  },
+  "keyed_matched_filter_affirmative_detector": {
+    "dataset_label": "Keyed_Matched_Filter_M6_tau_4.05",
+    "accuracy": 0.9833333333333333,
+    "precision": 1.0,
+    "recall": 0.9666666666666667,
+    "specificity": 1.0,
+    "f1_score": 0.9830508474576272,
+    "roc_auc": 1.0,
+    "total_test_samples": 120,
+    "confusion_matrix": {
+      "tn": 60,
+      "fp": 0,
+      "fn": 2,
+      "tp": 58
+    },
+    "role": "Authorized_Affirmative_Ownership_Detector",
+    "calibrated_threshold": 4.05,
+    "mean_z_unwatermarked_clean": 1.4819552282492319,
+    "mean_z_watermarked": 6.7411266724268595
+  },
+  "arbiter_collision_resolution": {
+    "total_collision_cases": 9,
+    "resolved_to_earliest_verified_owner": 9,
+    "accuracy": 1.0
+  },
+  "artifacts": {
+    "confusion_matrices_plot": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\classifier\\classifier_confusion_matrices.png",
+    "roc_curves_plot": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\classifier\\classifier_roc_curves.png"
+  },
+  "runtime_seconds": 162.00942799999984
+}

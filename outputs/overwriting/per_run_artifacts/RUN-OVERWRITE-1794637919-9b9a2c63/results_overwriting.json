@@ -1,0 +1,177 @@
+{
+  "benchmark_run_id": "RUN-OVERWRITE-1794637919-9b9a2c63",
+  "isolated_test_run_id": "RUN-OVERWRITE-1794637919-9b9a2c63",
+  "benchmark_authority_mode": "ISOLATED_EPHEMERAL_AUTHORITY",
+  "code_sha256": "b7a9839379e3b38c64e8a02ed26efeec0197849c4aa46f70c6004f9d71b7f4ad",
+  "authority_public_key_fingerprint": "54b6de7e29f84e533b97ee2b7e0808235bd366250b0f83708ff60108dfae4d63",
+  "calibrated_threshold": 4.05,
+  "clean_audio": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\test_synth.wav",
+  "alice_key_masked": "[REDACTED_SECRET_KEY]",
+  "bob_key_masked": "[REDACTED_SECRET_KEY]",
+  "per_run_artifacts_dir": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\overwriting\\per_run_artifacts\\RUN-OVERWRITE-1794637919-9b9a2c63",
+  "primary_watermark": {
+    "claimant": "Alice",
+    "snr_db": 32.14,
+    "z_score": 8.09,
+    "audio_sha256": "444a2080f13fc3abe570ac8eff22eb2e577a29e86aefdccf29661b2b74511acb",
+    "provenance_timestamp": "2026-11-14 06:32:00 UTC",
+    "signature_hex": "3c59a01100a5b71aab2164a34f5ae25cfb6306019f4d387de4a42e471d7a5797865f58e205b73532182c41af6acc2b0826cf8ffb825a43a1a1a70d17b65bb90e",
+    "signature_valid": true
+  },
+  "overwriting_attack": {
+    "adversary": "Bob",
+    "snr_db": 28.81,
+    "disputed_audio_sha256": "8aec7464953194f2f3959199f8a1aa2d0d8f37eb184dbd1a89a01c6d89445e76",
+    "alice_surviving_z": 7.79,
+    "bob_adversarial_z": 8.23,
+    "random_intruder_z": 2.42,
+    "dual_collision_confirmed": true,
+    "bob_signature_valid": true
+  },
+  "arbitration_outcome": {
+    "winner": "Alice",
+    "resolution_scope": "EARLIEST_VERIFIED_LOCAL_REGISTRANT_ONLY_NOT_STATUTORY_LEGAL_TITLE",
+    "status": "RESOLVED_BY_CHRONOLOGY",
+    "reason": "Dual-watermark collision detected (Z_A=7.79, Z_B=8.23 >= 4.05). Resolved by Verified Genesis Chronology: Alice is the earliest verified local registrant at 2026-11-14 06:32:00 UTC (0.4s prior to Bob). Laboratory provenance priority resolved to earliest verified local registrant (Alice; does not by itself establish statutory legal copyright title without accredited external RFC 3161 TSA and KYC).",
+    "order_invariance_verified": true,
+    "anti_backdating_verified": true,
+    "unrelated_record_rejected": true,
+    "authenticated_lineage_verified": true
+  },
+  "overwriting_stress_and_scope_experiments": {
+    "repeated_sequential_overwrites": [
+      {
+        "num_sequential_attackers_K": 1,
+        "attacker_alpha": 0.01,
+        "cumulative_snr_db": 29.16,
+        "alice_surviving_z": 7.8,
+        "latest_attacker_z": 7.84,
+        "alice_detected_above_tau": true
+      },
+      {
+        "num_sequential_attackers_K": 2,
+        "attacker_alpha": 0.01,
+        "cumulative_snr_db": 27.27,
+        "alice_surviving_z": 7.79,
+        "latest_attacker_z": 7.97,
+        "alice_detected_above_tau": true
+      },
+      {
+        "num_sequential_attackers_K": 3,
+        "attacker_alpha": 0.01,
+        "cumulative_snr_db": 26.26,
+        "alice_surviving_z": 7.42,
+        "latest_attacker_z": 7.83,
+        "alice_detected_above_tau": true
+      },
+      {
+        "num_sequential_attackers_K": 5,
+        "attacker_alpha": 0.01,
+        "cumulative_snr_db": 25.05,
+        "alice_surviving_z": 6.95,
+        "latest_attacker_z": 7.74,
+        "alice_detected_above_tau": true
+      }
+    ],
+    "varied_attacker_embedding_strengths": [
+      {
+        "bob_alpha": 0.01,
+        "strength_ratio_bob_to_alice": 1.0,
+        "snr_db": 28.81,
+        "pesq_wb": 4.626,
+        "stoi": 0.9283,
+        "alice_surviving_z": 7.79,
+        "bob_adversarial_z": 8.23,
+        "alice_detected_above_tau": true,
+        "perceptual_distortion_regime": "IMPERCEPTIBLE_COMPETITIVE"
+      },
+      {
+        "bob_alpha": 0.015,
+        "strength_ratio_bob_to_alice": 1.5,
+        "snr_db": 29.19,
+        "pesq_wb": 4.627,
+        "stoi": 0.9311,
+        "alice_surviving_z": 7.82,
+        "bob_adversarial_z": 7.49,
+        "alice_detected_above_tau": true,
+        "perceptual_distortion_regime": "IMPERCEPTIBLE_COMPETITIVE"
+      },
+      {
+        "bob_alpha": 0.02,
+        "strength_ratio_bob_to_alice": 2.0,
+        "snr_db": 27.81,
+        "pesq_wb": 4.625,
+        "stoi": 0.9204,
+        "alice_surviving_z": 7.67,
+        "bob_adversarial_z": 10.11,
+        "alice_detected_above_tau": true,
+        "perceptual_distortion_regime": "MODERATE_DEGRADATION"
+      },
+      {
+        "bob_alpha": 0.03,
+        "strength_ratio_bob_to_alice": 3.0,
+        "snr_db": 25.31,
+        "pesq_wb": 4.618,
+        "stoi": 0.8977,
+        "alice_surviving_z": 7.3,
+        "bob_adversarial_z": 15.06,
+        "alice_detected_above_tau": true,
+        "perceptual_distortion_regime": "MODERATE_DEGRADATION"
+      },
+      {
+        "bob_alpha": 0.05,
+        "strength_ratio_bob_to_alice": 5.0,
+        "snr_db": 21.46,
+        "pesq_wb": 4.595,
+        "stoi": 0.8534,
+        "alice_surviving_z": 6.45,
+        "bob_adversarial_z": 23.49,
+        "alice_detected_above_tau": true,
+        "perceptual_distortion_regime": "SEVERE_AUDIBLE_DEGRADATION"
+      }
+    ],
+    "malicious_key_and_erasure_analysis": {
+      "theoretical_scope_statement": "Zero expected correlation E[<W_A, W_B>] = 0 under independent HMAC-DRBG keys implies finite-length sample cross-correlation variance Var(rho) ~ 1/M, providing high-probability statistical separation under bounded distortion rather than an unconditional deterministic impossibility proof.",
+      "hundred_key_adversarial_search": {
+        "num_candidate_keys_tested": 100,
+        "empirical_cross_corr_mean": 0.00033,
+        "empirical_cross_corr_std": 0.01627,
+        "empirical_cross_corr_min": -0.03986,
+        "empirical_cross_corr_max": 0.06061,
+        "worst_case_candidate_key": "MaliciousCandidateSearchKey_0061@2026",
+        "alice_surviving_z_min_across_100_keys": 7.31,
+        "alice_surviving_z_mean_across_100_keys": 7.93,
+        "alice_surviving_z_p05_across_100_keys": 7.59,
+        "all_100_candidates_preserved_alice_above_tau": true
+      },
+      "blind_cd3_cd4_subband_jamming_alpha_0_020": {
+        "snr_db": 31.95,
+        "alice_surviving_z": 7.99,
+        "alice_detected_above_tau": true
+      },
+      "oracle_key_compromise_boundary": {
+        "description": "If secret key K_A is compromised/leaked, an oracle adversary can invert the exact pseudorandom carrier (Z_A drops below tau). Security therefore relies on K_A secrecy (256-bit HMAC-SHA256) plus bounded distortion.",
+        "oracle_cancelled_alice_z": 0.8,
+        "erased_when_key_compromised": true
+      }
+    },
+    "real_speech_multi_clip_overwriting": {
+      "num_real_speech_clips": 12,
+      "corpora": [
+        "CMU_ARCTIC",
+        "LibriSpeech_test_clean",
+        "OpenSLR_SLR30_Sinhala"
+      ],
+      "mean_overwritten_snr_db": 22.71,
+      "alice_surviving_z_mean": 6.79,
+      "alice_surviving_z_min": 4.72,
+      "bob_adversarial_z_mean": 6.84,
+      "bob_adversarial_z_min": 3.91,
+      "dual_collision_detected_count": 11,
+      "dual_collision_detected_rate": 0.9167
+    }
+  },
+  "authority_notice": "Demonstrated using SecureAudio Trace Local Isolated Ephemeral Authority (RFC 8032 Ed25519 PKI). Resolves priority to the earliest verified local registrant; statutory legal copyright/evidentiary attribution requires an accredited external RFC 3161 TSA and KYC-bound claimant certificates.",
+  "per_run_audio_manifest": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\overwriting\\per_run_artifacts\\RUN-OVERWRITE-1794637919-9b9a2c63\\audio_manifest.json",
+  "per_run_public_key": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\overwriting\\per_run_artifacts\\RUN-OVERWRITE-1794637919-9b9a2c63\\isolated_authority_public_key.pem"
+}

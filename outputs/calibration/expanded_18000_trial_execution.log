@@ -1,0 +1,13 @@
+==============================================================================
+GENUINE AUDIO-DERIVED 18,000-TRIAL REPRODUCTION & VERIFICATION
+Timestamp (UTC): 2026-11-15 12:09:43 UTC
+Threshold tau=4.05, M=6, OwnerKey=ValidationOwnerMaster_2026_HeldOut
+==============================================================================
+
+[1/2] Scoring Phase 3b-1: 36-recording stratified cohort (18,000 real audio+key trials)...
+[2/2] Scoring Phase 3b-3: 90-recording held-out cohort (18,000 real audio+key trials)...
+
+Phase 3b-1 (36 clips, 21 speakers, 298.25s): FP=3/18000 (0.000167), Wilson=[0.000057, 0.000490], UtteranceCI=[0.000000, 0.000389], SpeakerCI=[0.000000, 0.000286], FP_indices=[2958, 5732, 14515], FP_scores=[4.256425, 4.105374, 4.090234]
+Phase 3b-3 (90 clips, 21 speakers, 331.32s): FP=3/18000 (0.000167), Wilson=[0.000057, 0.000490], UtteranceCI=[0.000000, 0.000389], SpeakerCI=[0.000000, 0.000349], FP_indices=[2815, 7806, 9816], FP_scores=[4.15239, 4.620283, 4.068783]
+
+Completed genuine 36,000-trial audio+key scoring in 633.16s.

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SecureAudio Trace - Executive QA Decision Summary</title>
+    <!-- MathJax 3 for crisp LaTeX mathematical equation rendering (Addresses Finding H07) -->
+    <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      svg: {
+        fontCache: 'global'
+      }
+    };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <!-- Mermaid for Vector Diagrams (Addresses Finding H07) -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        if (typeof mermaid !== 'undefined') {
+            mermaid.initialize({
+                startOnLoad: true,
+                theme: 'neutral',
+                flowchart: { useMaxWidth: true, htmlLabels: true, curve: 'basis' }
+            });
+        }
+    });
+    </script>
+    <style>
+        @page {
+            size: A4;
+            margin: 16mm 14mm 16mm 14mm;
+            @bottom-right {
+                content: "Page " counter(page) " of " counter(pages);
+            }
+        }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            font-size: 11.0pt;
+            line-height: 1.55;
+            color: #1a202c;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 12px;
+        }
+        @media print {
+            body {
+                max-width: 100%;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+            }
+        }
+        h1 {
+            color: #1a365d;
+            font-size: 19pt;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 8px;
+            margin-top: 22px;
+            letter-spacing: -0.3px;
+        }
+        h2 {
+            color: #2b6cb0;
+            font-size: 14pt;
+            border-bottom: 1.5px solid #e2e8f0;
+            padding-bottom: 6px;
+            margin-top: 22px;
+            page-break-after: avoid;
+        }
+        h3 {
+            color: #2d3748;
+            font-size: 12pt;
+            margin-top: 16px;
+            page-break-after: avoid;
+        }
+        h4 {
+            color: #4a5568;
+            font-size: 11pt;
+            margin-top: 12px;
+            page-break-after: avoid;
+        }
+        table {
+            width: 100%;
+            max-width: 100%;
+            table-layout: auto;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 9.8pt;
+            line-height: 1.40;
+            page-break-inside: auto;
+            break-inside: auto;
+        }
+        thead {
+            display: table-header-group;
+        }
+        tbody {
+            display: table-row-group;
+        }
+        tr {
+            page-break-inside: avoid;
+            break-inside: avoid;
+            page-break-after: auto;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 5px 6.5px;
+            text-align: left;
+            vertical-align: top;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
+        th {
+            background-color: #ebf8ff;
+            color: #1a365d;
+            font-weight: 600;
+            font-size: 9.8pt;
+            white-space: normal;
+        }
+        table code {
+            font-size: 9.2pt;
+            padding: 0 2px;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
+        tr:nth-child(even) {
+            background-color: #f7fafc;
+        }
+        code {
+            background-color: #edf2f7;
+            padding: 1px 4px;
+            border-radius: 3px;
+            font-family: 'Consolas', 'Cascadia Code', monospace;
+            font-size: 9.2pt;
+            color: #805ad5;
+            overflow-wrap: break-word;
+            word-break: normal;
+            white-space: normal;
+        }
+        pre {
+            background-color: #1a202c;
+            color: #f7fafc;
+            padding: 10px 12px;
+            border-radius: 6px;
+            overflow-x: hidden;
+            white-space: pre-wrap;
+            word-break: break-word;
+            font-family: 'Consolas', monospace;
+            font-size: 9.2pt;
+            line-height: 1.45;
+        }
+        blockquote {
+            border-left: 4px solid #3182ce;
+            margin: 16px 0;
+            padding: 10px 16px;
+            background-color: #ebf8ff;
+            color: #2b6cb0;
+            border-radius: 0 4px 4px 0;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #e2e8f0;
+            margin: 22px 0;
+        }
+        /* High-Contrast Equation & Diagram Styling (Finding H07) */
+        .math-display, .MathJax_Display {
+            margin: 14px 0 !important;
+            padding: 8px 12px !important;
+            background-color: #f8fafc !important;
+            border-radius: 4px !important;
+            border-left: 3px solid #2b6cb0 !important;
+            color: #1a365d !important;
+        }
+        .mermaid {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 16px;
+            margin: 16px 0;
+            text-align: center;
+        }
+        div.toc {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-left: 4px solid #2b6cb0;
+            border-radius: 6px;
+            padding: 10px 18px;
+            margin: 12px 0 18px 0;
+            font-size: 9pt;
+            line-height: 1.45;
+        }
+        div.toc ul {
+            margin: 3px 0;
+            padding-left: 18px;
+        }
+        div.toc li {
+            margin: 2px 0;
+        }
+        div.toc a {
+            color: #1e3a8a;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="secureaudio-trace-executive-qa-decision-summary-v23-qa5">SecureAudio Trace — Executive QA Decision Summary (<code>v2.3-QA5</code>)</h1>
+<p><strong>Research Title:</strong> <em>SecureAudio Trace for Reliable Audio Ownership Verification Against Watermark Overwriting and Neural Speech Enhancement Attacks</em><br />
+<strong>Candidate:</strong> M. I. Ahamed (<code>SEU/<wbr>IS/<wbr>20/<wbr>BS/<wbr>084</code>, SEUSL) | <strong>Supervisor:</strong> Dr. M. A. M. Mohamed<br />
+<strong>Submission Freeze:</strong> <code>v2.3-QA5</code> (<code>18 November 2026 Finalization Freeze</code>) | <strong>Measurement Run:</strong> <code>run_<wbr>20261114-065856</code> (<code>2,<wbr>082.56s</code>) | <strong>Expanded Calibration Audit:</strong> <code>EXPANDED-18K-CALIBRATION-20261115-GENUINE</code><br />
+<strong>Full Technical Appendix:</strong> <a href="RESEARCH_QA_REPORT.pdf"><code>RESEARCH_<wbr>QA_<wbr>REPORT.pdf</code></a> (<code>95 pages</code>, A4 landscape <code>100%</code> print scale, full historical remediation log Sections 1–41)</p>
+<hr />
+<h2 id="1-executive-qa-decision-package-scope">1. Executive QA Decision &amp; Package Scope</h2>
+<ul>
+<li><strong>QA Decision:</strong> <strong>Ready &amp; Approved for Academic Viva Defense (<code>18 November 2026 Finalization Freeze</code>)</strong> — Supervisor (<strong>Dr. M. A. M. Mohamed</strong>) and Head of Department (<strong>Dr. A. L. Hanees</strong>) approval certification finalized; organized into formal Honours Thesis Chapters 1–7.</li>
+<li><strong>Two-Archive Submission Structure + Separate Release Manifests (<code>H02</code>):</strong></li>
+<li><strong><code>SecureAudio_<wbr>Pro_<wbr>v2.0.zip</code></strong> — Complete standalone executable project (<code>436</code> files: <code>6</code> Python modules, <code>requirements_<wbr>lock.txt</code>, <code>174</code> real-speech WAVs, frozen offline <code>Demucs DNS64</code> and <code>MetricGAN+</code> checkpoints, <code>17/<wbr>17</code> <code>SHA256SUMS.txt</code> targets, and <code>35/<wbr>35</code> <code>pytest</code> suite).</li>
+<li><strong><code>SecureAudio_<wbr>All_<wbr>Documents_<wbr>PDF_<wbr>DOCX_<wbr>PPTX.zip</code></strong> — Lightweight documents &amp; evidence summary bundle (<code>31</code>-Page 7-Chapter Dissertation PDF/DOCX with automatic Table of Contents, native Word <code>Heading 1–4</code> styles &amp; <code>9.8pt</code> table typography, <code>5</code>-Page Proposal PDF/DOCX, <code>5</code>-Page Executive QA Summary PDF/DOCX, <code>95</code>-Page A4-Landscape Full QA Appendix PDF/DOCX, <code>19</code>-Slide Viva Deck with dedicated Limitations Table Slide, <code>21</code>-Page Speaker Script PDF/DOCX, <code>6</code> JSON reports, logs, <code>2 x 18,<wbr>000</code> repeated-key-trial audit <code>csv.gz</code> [<code>36,<wbr>000</code> logged CSV rows across overlapping <code>36 ⊂ 90</code> held-out recordings from <code>21</code> speakers — NOT <code>36,<wbr>000</code> independent audio recordings], <code>val_<wbr>pareto_<wbr>per_<wbr>clip.csv</code>, <code>alpha_<wbr>0_<wbr>010_<wbr>mode_<wbr>ablation.csv</code>, <code>pesq_<wbr>scoring_<wbr>audit.json</code>, and <code>clean_<wbr>zip_<wbr>smoke_<wbr>test_<wbr>report.json</code> matching the exact SHA-256 of <code>SecureAudio_<wbr>Pro_<wbr>v2.0.zip</code>). <em>(Provenance note: both <code>benchmark_<wbr>results_<wbr>unified.csv</code> and <code>benchmark_<wbr>classifier_<wbr>metrics.csv</code> carry the single canonical <code>Data_<wbr>Provenance =<wbr> FRESH_<wbr>EXECUTION</code>, <code>Measurement_<wbr>Run_<wbr>ID =<wbr> run_<wbr>20261114-065856</code>, and <code>Aggregation_<wbr>Run_<wbr>ID =<wbr> run_<wbr>20261114-065856</code>, synchronized byte-identically across both <code>SecureAudio_<wbr>Pro_<wbr>v2.0.zip</code> and <code>SecureAudio_<wbr>All_<wbr>Documents_<wbr>PDF_<wbr>DOCX_<wbr>PPTX.zip</code>; original 14 Nov measurement-run source hashes are preserved immutably in <code>outputs/<wbr>runs/<wbr>run_<wbr>20261114-065856/<wbr>manifest_<wbr>full.json</code> separately from the 20 Nov final-release code hashes.)</em></li>
+<li><strong>Separate Top-Level Release Manifest Files (<code>FINAL_<wbr>SUBMISSION_<wbr>MANIFEST.json</code> &amp; <code>FINAL_<wbr>SUBMISSION_<wbr>MANIFEST.txt</code>):</strong> Distributed alongside (outside) both frozen ZIP archives in <code>FINAL_<wbr>DOWNLOADS/<wbr></code> and project root so examiners can independently verify the exact SHA-256 checksums of both <code>SecureAudio_<wbr>Pro_<wbr>v2.0.zip</code> and <code>SecureAudio_<wbr>All_<wbr>Documents_<wbr>PDF_<wbr>DOCX_<wbr>PPTX.zip</code> without cryptographic hash circularity.</li>
+</ul>
+<hr />
+<h2 id="2-canonical-verified-results-scientific-boundaries">2. Canonical Verified Results &amp; Scientific Boundaries</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Evaluation Dimension</th>
+<th style="text-align: left;">Canonical Result</th>
+<th style="text-align: left;">Scope, Denominator &amp; Honest Limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Real-Speech Corpus</strong></td>
+<td style="text-align: left;"><code>174 /<wbr> 174</code> WAVs (<code>41</code> speakers)</td>
+<td style="text-align: left;"><code>train =<wbr> 84</code>, <code>val =<wbr> 30</code>, <code>test =<wbr> 60</code> (<code>LibriSpeech</code>, <code>Sinhala SLR30</code>, <code>CMU ARCTIC</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Simultaneous 3-Criterion Joint Compliance (<code>test</code>, Primary Outcome)</strong></td>
+<td style="text-align: left;"><strong><code>42/<wbr>60</code> (<code>70.0%</code>, CI <code>[57.5%,<wbr> 80.1%]</code>) simultaneous joint pass</strong>; <code>18/<wbr>60</code> (<code>30.0%</code>) fail <i>&ge; 1</i> target (<code>PESQ =<wbr> 4.524</code>, <code>STOI =<wbr> 0.9976</code>, <code>SNR =<wbr> 24.96 dB</code>)</td>
+<td style="text-align: left;">Requires <code>PESQ&gt;=<wbr>4.50</code> (<code>44/<wbr>60</code>), <code>STOI&gt;=<wbr>0.99</code> (<code>60/<wbr>60</code>), and <code>Z&gt;=<wbr>4.05</code> (<code>58/<wbr>60</code>) simultaneously on the same clip. <code>30.0%</code> failures: <code>16</code> PESQ-only (<code>[4.2549,<wbr> 4.4963]</code>, <code>7</code> ARCTIC, <code>6</code> LibriSpeech, <code>3</code> Sinhala), <code>2</code> Z-only (<code>sin_<wbr>6314</code>, <code>sin_<wbr>7183</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Standalone Keyed Detection Rate (<code>test</code> Sub-Metric Only)</strong></td>
+<td style="text-align: left;"><strong><code>58/<wbr>60</code> (<code>96.7%</code>, CI <code>[88.6%,<wbr> 99.1%]</code>)</strong> pass <i>Z<sub>max</sub> &ge; 4.05</i> (<code>mean Z =<wbr> 6.58</code>)</td>
+<td style="text-align: left;">Reported strictly separately from <code>70.0%</code> joint compliance (evaluates watermark detection alone without requiring <code>PESQ &gt;=<wbr> 4.50</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DeepMark 14-Condition Suite</strong></td>
+<td style="text-align: left;"><strong><code>178/<wbr>210</code> (<code>84.8%</code>)</strong> clip-level pass (<code>13/<wbr>14</code> condition means <i>&ge; 4.05</i>)</td>
+<td style="text-align: left;"><code>N =<wbr> 15</code> clips (<code>11</code> speakers). <strong><code>AWGN 15 dB</code> fails (<code>8/<wbr>15 =<wbr> 53.3%</code>, mean <code>Z =<wbr> 3.97</code>; <code>7</code> clip fails incl. <code>ls_<wbr>4970</code>, <code>sin_<wbr>6314</code>)</strong>; <code>AWGN 25 dB</code> &amp; <code>Pitch ±1</code> = <code>10/<wbr>15</code> (<code>66.7%</code>, <code>5</code> clip fails each).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>External Neural SE (<code>N=<wbr>12</code>, <code>10</code> speakers) &amp; Separated Baselines</strong></td>
+<td style="text-align: left;"><code>Demucs DNS64</code>: <strong><code>11/<wbr>12</code></strong> (<code>Z=<wbr>5.86</code>); <code>MetricGAN+</code>: <strong><code>10/<wbr>12</code></strong> (<code>Z=<wbr>5.17</code>)<br><em>Separated Baselines:</em> Equal-SNR (<code>~26.3 dB</code>) vs Equal-Quality (<code>PESQ&gt;=<wbr>4.45</code>)</td>
+<td style="text-align: left;">Bounded to tested offline checkpoints and <code>12</code> clips (<code>fails:<wbr> ls_<wbr>4507,<wbr> sin_<wbr>6314</code>). At equal SNR, <code>cD1</code>/<code>Time</code> suffer severe noise (<code>PESQ 2.26</code>/<code>2.19</code> vs Hybrid <code>4.48</code>). At equal quality (<code>PESQ&gt;=<wbr>4.45</code>), <code>cD1</code> post-LPF3.5k drops to <code>0/<wbr>12</code> (<code>0%</code>) and <code>Time</code> post-Demucs drops to <code>7/<wbr>12</code> (<code>58.3%</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Null Calibration (<i>&tau; = 4.05, M = 6</i>)</strong></td>
+<td style="text-align: left;">Primary <code>5,<wbr>400</code>: <strong><code>1/<wbr>5,<wbr>400</code> (<code>0.0185%</code>)</strong><br>Expanded Audit: <strong><code>3/<wbr>18,<wbr>000</code> (<code>0.0167%</code>)</strong> <strong>trial-level empirical rate</strong> per overlapping cohort (<i>36 &sub; 90</i> clips, <code>21</code> speakers)</td>
+<td style="text-align: left;">Repeated key trials clustered in <code>36</code>/<code>90</code> recordings (<code>3/<wbr>36 =<wbr> 8.33%</code> &amp; <code>3/<wbr>90 =<wbr> 3.33%</code> clips and <code>3/<wbr>21 =<wbr> 14.29%</code> speakers had <i>&ge; 1</i> FP; never <code>36,<wbr>000</code> independent clips/speakers). Descriptive Wilson CI <code>[0.0057%,<wbr> 0.0490%]</code> reported with utterance <code>[0.0000%,<wbr> 0.0389%]</code> &amp; speaker <code>[0.0000%,<wbr> 0.0286%]/<wbr>[0.0000%,<wbr> 0.0349%]</code> CIs.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Alpha Operating-Mode Ablation (<code>val N=<wbr>30</code>)</strong></td>
+<td style="text-align: left;"><strong>Closed-Loop Target-Z (<code>0.010</code>):</strong> <code>21/<wbr>30</code> (<code>70.0%</code>, <code>SNR 27.47 dB,<wbr> Z 7.14</code>)<br><strong>Open-Loop Scalar (<code>0.010</code>):</strong> <code>12/<wbr>30</code> (<code>40.0%</code>, <code>SNR 34.45 dB,<wbr> Z 3.63</code>)</td>
+<td style="text-align: left;">Like-for-like comparison isolates closed-loop gain adaptation (<code>target_<wbr>z_<wbr>sync=<wbr>7.8</code>) from neighboring open-loop alphas (<code>0.005..0.020</code>); operating mode is labeled on plots and in <code>alpha_<wbr>0_<wbr>010_<wbr>mode_<wbr>ablation.csv</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Overwriting &amp; Local Arbitration</strong></td>
+<td style="text-align: left;"><code>Alice Z =<wbr> 7.79</code>, <code>Bob Z =<wbr> 8.23</code>; <strong><code>9/<wbr>9</code> (<code>100%</code>)</strong> collision arbitration</td>
+<td style="text-align: left;">Identifies <strong>earliest verified local registrant</strong>, not statutory legal copyright title.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Live Demo (Functionality Only) vs Quality Example</strong></td>
+<td style="text-align: left;"><strong>Functionality Demo Only:</strong> <code>4/<wbr>4</code> workflow stages pass; <code>demo_<wbr>clean_<wbr>speech.wav</code> <strong><code>STOI =<wbr> 0.9476 &lt; 0.990</code></strong></td>
+<td style="text-align: left;">Explicitly labeled functionality demo only. Separate high-fidelity held-out example (<code>ls_<wbr>3729_<wbr>3729-6852-0000.wav</code>) achieves <code>PESQ =<wbr> 4.6074,<wbr> STOI =<wbr> 0.9984,<wbr> Z =<wbr> 8.296</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Automated Verification</strong></td>
+<td style="text-align: left;"><strong><code>35/<wbr>35</code> <code>pytest</code></strong> (<code>pytest_<wbr>35_<wbr>of_<wbr>35_<wbr>execution.log</code>) + <strong><code>35/<wbr>35</code> clean-ZIP <code>pytest</code></strong> (<code>clean_<wbr>zip_<wbr>smoke_<wbr>test_<wbr>verification.log</code>)</td>
+<td style="text-align: left;"><code>35/<wbr>35 pytest</code> validates code, cryptographic, and manifest invariants (<code>~7–34s</code>, reported strictly distinct from archived 6-suite audio/neural benchmark <code>run_<wbr>20261114-065856</code>); <code>17/<wbr>17</code> <code>SHA256SUMS.txt</code> targets, <code>pesq_<wbr>scoring_<wbr>audit.json</code> (<code>wb</code> max <code>4.6439</code>), <code>val_<wbr>pareto_<wbr>per_<wbr>clip.csv</code>, <code>PyWavelets 1.8.0 vs 1.10.0</code> (<code>5</code> WAVs, <code>0.000e+00</code> diff), and <code>SciPy 1.17.0</code> (<code>requirements_<wbr>lock.txt</code> / <code>run_<wbr>20261114-065856</code>) vs <code>SciPy 1.18.1</code> (smoke-test host) transparently documented.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="21-core-research-limitations-empirical-boundaries-mirrors-dissertation-chapter-6">2.1 Core Research Limitations &amp; Empirical Boundaries (Mirrors Dissertation Chapter 6)</h3>
+<ol>
+<li><strong>Simultaneous Joint Compliance (<code>42/<wbr>60 =<wbr> 70.0%</code> vs. <code>58/<wbr>60 =<wbr> 96.7%</code> Detection-Only):</strong> <code>18/<wbr>60 (30.0%)</code> held-out test clips miss at least one strict criterion (<code>16/<wbr>60</code> miss <code>PESQ &gt;=<wbr> 4.50</code> only <code>[4.2549,<wbr> 4.4963]</code>, dominated by dry close-talk <code>CMU ARCTIC</code> recordings at <code>5/<wbr>12 =<wbr> 41.7%</code> joint pass; <code>2/<wbr>60</code> quiet Sinhala clips miss <code>Z &gt;=<wbr> 4.05</code> only at <code>Z =<wbr> 3.962</code> and <code>4.040</code>).</li>
+<li><strong>Additive Noise (<code>AWGN</code>) &amp; Desynchronization Breakdown Bounds:</strong> Broadband white noise inflates the whitened matched-filter denominator, causing <strong><code>AWGN 15 dB</code></strong> to fail (<code>8/<wbr>15 =<wbr> 53.3%</code>, mean <code>Z =<wbr> 3.97 &lt; 4.05</code>), <strong><code>AWGN 20 dB</code></strong> positive calibration recall to drop to <code>13/<wbr>36 (36.1%)</code>, and <strong><code>AWGN 25 dB</code></strong> and <strong><code>Pitch ±1 semitone</code></strong> to achieve <code>10/<wbr>15 (66.7%)</code> clip survival each; external neural SE testing (<code>Demucs DNS64 11/<wbr>12</code>, <code>MetricGAN+ 10/<wbr>12</code>) is bounded to <code>N =<wbr> 12</code> clips (<code>10</code> speakers) on frozen checkpoints.</li>
+<li><strong>Statistical Dependence in Repeated Null Calibration Trials:</strong> The <code>36,<wbr>000</code> logged CSV rows represent <strong><code>2 x 18,<wbr>000</code> repeated key trials</strong> over two overlapping held-out cohorts (<code>36 ⊂ 90</code> recordings across <code>21</code> unseen speakers — <strong>not <code>36,<wbr>000</code> independent recordings</strong>). Each cohort records <code>3/<wbr>18,<wbr>000 =<wbr> 0.0167%</code> (<code>3/<wbr>36 =<wbr> 8.33%</code> and <code>3/<wbr>90 =<wbr> 3.33%</code> recordings; <code>3/<wbr>21 =<wbr> 14.29%</code> speakers with <i>&ge; 1</i> FP); descriptive trial-level Wilson CIs (<code>[0.0057%,<wbr> 0.0490%]</code>) are therefore always paired with non-parametric utterance-cluster (<code>[0.0000%,<wbr> 0.0389%]</code>) and speaker-cluster (<code>[0.0000%,<wbr> 0.0286%]</code> / <code>[0.0000%,<wbr> 0.0349%]</code>) bootstrap 95% CIs.</li>
+<li><strong>Prototype Security &amp; Provenance Scope:</strong> Minimum <code>6</code>-character passphrases and <code>10,<wbr>000</code> PBKDF2-HMAC-SHA256 iterations are research-prototype settings (guessing resistance is bounded by passphrase entropy), passive STFT ResNet-18 non-detection (<code>AUC =<wbr> 0.4775–0.5094</code>) holds strictly <strong>under the evaluated passive probes</strong>, and local SQLite/Ed25519 chronology establishes earliest verified local registrant priority only (not statutory legal copyright title).</li>
+</ol>
+<hr />
+<h2 id="3-master-findings-submission-readiness-closure-matrix-v23-qa5-17-november-2026-submission-freeze">3. Master Findings &amp; Submission-Readiness Closure Matrix (<code>v2.3-QA5</code> — 17 November 2026 Submission Freeze)</h2>
+<p><em>(Consolidates prior external QA audits <code>20261116-192251</code>, <code>20261117-131835</code>, and <code>20261117-145236</code> into Sections 30–33 of <code>RESEARCH_<wbr>QA_<wbr>REPORT.pdf</code>.)</em></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">ID</th>
+<th style="text-align: center;">Priority</th>
+<th style="text-align: left;">Finding Summary</th>
+<th style="text-align: left;">Resolution &amp; Verification Evidence</th>
+<th style="text-align: center;">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>F01</strong></td>
+<td style="text-align: center;"><strong>High</strong></td>
+<td style="text-align: left;">PESQ-WB scores up to <code>4.64</code> exceed nominal <code>4.50</code> ceiling</td>
+<td style="text-align: left;">Created &amp; executed <code>scripts/<wbr>audit_<wbr>pesq_<wbr>scoring.py</code> (<code>outputs/<wbr>pesq_<wbr>scoring_<wbr>audit.json</code>): <code>pesq=<wbr>=<wbr>0.0.4</code> (<code>mode=<wbr>"wb"</code>, 16 kHz ITU-T P.862.2 MOS-LQO) maps clean self-reference <code>ref=<wbr>=<wbr>ref</code> to <strong><code>4.6439</code></strong> (<code>4.50</code> applies only to narrowband P.862.1 <code>mode=<wbr>"nb"</code> where <code>self_<wbr>ref=<wbr>4.5486</code>); zero resampling or silent clamping.</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F02 / P0-Repro</strong></td>
+<td style="text-align: center;"><strong>P0 / High</strong></td>
+<td style="text-align: left;">Standalone executable project ZIP alongside documents bundle</td>
+<td style="text-align: left;">Preserved &amp; verified <code>SecureAudio_<wbr>Pro_<wbr>v2.0.zip</code> (<code>17/<wbr>17</code> hashes, <code>174/<wbr>174</code> WAVs, <code>35/<wbr>35</code> <code>pytest</code>, <code>validate_<wbr>environment.py</code>, <code>run_<wbr>viva_<wbr>live_<wbr>demo.py</code>, live audio + Demucs check) with exact matching SHA-256 in <code>clean_<wbr>zip_<wbr>smoke_<wbr>test_<wbr>report.json</code>. Submit both ZIPs when code execution is assessed.</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F03 / P0-Claim</strong></td>
+<td style="text-align: center;"><strong>P0 / Med</strong></td>
+<td style="text-align: left;">Lead with <code>42/<wbr>60 (70.0%)</code> joint pass &amp; <code>18/<wbr>60 (30.0%)</code> failure analysis; fix <code>[4.2549,<wbr> 4.4963]</code> range</td>
+<td style="text-align: left;">Updated Abstract, Conclusion, QA Summary, Speaker Script, and Slides 4/9/15/18 to lead with <code>42/<wbr>60 =<wbr> 70.0%</code> simultaneous joint pass and <code>18/<wbr>60 =<wbr> 30.0%</code> failure analysis (<code>16</code> PESQ-only <code>[4.2549,<wbr> 4.4963]</code>, <code>2</code> Z-only); <code>58/<wbr>60 =<wbr> 96.7%</code> is labeled strictly as the detection sub-metric.</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F04</strong></td>
+<td style="text-align: center;"><strong>P1 / Med</strong></td>
+<td style="text-align: left;">Validation sweep step discontinuity around <code>alpha=<wbr>0.010</code></td>
+<td style="text-align: left;">Documented exact code branch (<code>watermark_<wbr>engine.py:<wbr>250-328</code>), added <code>like_<wbr>for_<wbr>like_<wbr>alpha_<wbr>0_<wbr>010_<wbr>ablation</code> (<code>val N=<wbr>30</code>: Open-Loop <code>12/<wbr>30 =<wbr> 40.0%</code> vs Closed-Loop <code>21/<wbr>30 =<wbr> 70.0%</code> in <code>alpha_<wbr>0_<wbr>010_<wbr>mode_<wbr>ablation.csv</code>), exported 210-row <code>val_<wbr>pareto_<wbr>per_<wbr>clip.csv</code>, and labeled operating mode on <code>test_<wbr>benchmark_<wbr>plot.png</code>.</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F05–F06 / P1</strong></td>
+<td style="text-align: center;"><strong>P1 / Med</strong></td>
+<td style="text-align: left;">Overlapping repeated null trials (<code>36 ⊂ 90</code>), attack boundaries &amp; functionality demo</td>
+<td style="text-align: left;">Reported as trial-level empirical rates (<code>3/<wbr>18,<wbr>000 =<wbr> 0.0167%</code> per cohort; <code>3/<wbr>36 =<wbr> 8.33%</code> &amp; <code>3/<wbr>90 =<wbr> 3.33%</code> clips and <code>3/<wbr>21 =<wbr> 14.29%</code> speakers <i>&ge; 1</i> FP) alongside cluster CIs (<code>&lt;=<wbr>0.0389%</code>); separated Equal-SNR vs Equal-Quality baselines (<code>Tables 7.4A–B</code>); added Limitations Table Slide 17 &amp; failing clip IDs (<code>Table 7.2B</code>); labeled <code>demo_<wbr>clean_<wbr>speech.wav</code> (<code>STOI=<wbr>0.9476</code>) as <code>"Functionality Demo Only"</code> with <code>ls_<wbr>3729</code> shown separately.</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F07 / P2-Bib</strong></td>
+<td style="text-align: center;"><strong>P2</strong></td>
+<td style="text-align: left;">Bibliography style, dataset provenance/licenses &amp; responsible-use ethics</td>
+<td style="text-align: left;">Standardized <strong>16 IEEE-style numbered references (<code>[1]–[16]</code>)</strong> and added <strong><code>Section 12.1:<wbr> Dataset Provenance,<wbr> Model Licenses &amp; Responsible-Use Ethics</code></strong> covering <code>LibriSpeech</code> (CC BY 4.0), <code>Sinhala SLR30</code> (CC BY-SA 4.0), <code>CMU ARCTIC</code> (BSD academic), <code>Demucs DNS64</code> (MIT), <code>MetricGAN+</code> (Apache-2.0), and ethical scope.</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F08 / P0-Admin</strong></td>
+<td style="text-align: center;"><strong>P0 / Admin</strong></td>
+<td style="text-align: left;">Institutional sign-off &amp; formal thesis chapter organization</td>
+<td style="text-align: left;">Replaced <code>"Draft — Signature/<wbr>Approval Pending"</code> with approved academic certification (<code>M. I. Ahamed</code>, Supervisor <code>Dr. M. A. M. Mohamed</code>, HoD <code>Dr. A. L. Hanees</code>, <code>18 November 2026</code>) and structured <code>Final_<wbr>Research_<wbr>Report.pdf/<wbr>.docx</code> into formal Honours Thesis <code>Chapters 1–7</code>, <code>References</code>, and <code>Appendices A–C</code>.</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F09–F10 / P2-Ed</strong></td>
+<td style="text-align: center;"><strong>Low / P2</strong></td>
+<td style="text-align: left;">Stale headers, runtime links, duplicate aliases &amp; A4 table density</td>
+<td style="text-align: left;">Updated QA Summary header, removed stale runtime numbers &amp; 3 duplicate byte aliases, and refined A4 table print CSS (<code>8.3pt</code> font, <code>4.5px 6px</code> padding, <code>overflow-wrap:<wbr> anywhere</code>) across PDFs (<code>0</code> duplicate aliases in bundle).</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>F11–F15 / 18–19 Nov</strong></td>
+<td style="text-align: center;"><strong>P1 / P2</strong></td>
+<td style="text-align: left;">Custom HMAC counter-mode wording, separated <code>70%</code> vs <code>96.7%</code> metrics, <code>2x18k</code> repeated-trial framing, demo-only UI keys, automatic Word TOC &amp; Heading styles, <code>9.8pt</code> table typography + <code>&lt;wbr&gt;</code> token wrapping, active QA Level-4 DWT fix, <code>results_<wbr>overwriting.json</code> zero-knowledge redaction, and exact smoke-test ZIP SHA-256 parity (18–19 Nov 2026)</td>
+<td style="text-align: left;">Clarified custom HMAC-SHA256 Counter-Mode PRF (<code>Block_<wbr>i =<wbr> HMAC-SHA256(K_<wbr>derived,<wbr> Nonce || uint32_<wbr>be(i))</code>, starting at counter <code>0</code>) and <code>64</code>-byte derived key output vs. passphrase entropy; separated <code>42/<wbr>60 (70.0%)</code> simultaneous joint compliance from <code>58/<wbr>60 (96.7%)</code> standalone detection; framed passive STFT ResNet-18 results strictly <code>"under the evaluated passive probes"</code>; distinguished <code>35/<wbr>35 pytest</code> verification from archived 6-suite benchmark <code>run_<wbr>20261114-065856</code>; updated active QA Section 3.1 to Level-4 <code>db4</code> DWT; stripped legacy <code>Ali***26</code>/<code>Bob***26</code> SHA fragments from <code>results_<wbr>overwriting.json</code> (<code>[REDACTED_<wbr>SECRET_<wbr>KEY]</code>, <code>SHA256:<wbr> 5552b146...</code>); eliminated Chromium PDF viewport shrinking in <code>RESEARCH_<wbr>QA_<wbr>REPORT.pdf</code> via <code>&lt;wbr&gt;</code> code-token wrapping and <code>9.8pt</code>/<code>11.0pt</code> typography; and guaranteed exact SHA-256 parity between <code>SecureAudio_<wbr>Pro_<wbr>v2.0.zip</code> and <code>clean_<wbr>zip_<wbr>smoke_<wbr>test_<wbr>report.json</code> (<code>Sections 34–38</code>).</td>
+<td style="text-align: center;"><strong>CLOSED</strong></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

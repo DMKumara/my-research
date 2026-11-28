@@ -1,0 +1,168 @@
+{
+  "verification_id": "PYWAVELETS-1.8.0-VS-1.10.0-ISOLATED-VENV-EQUIVALENCE-20261116",
+  "timestamp_utc": "2026-11-16 17:36:15 UTC",
+  "upstream_version_attr_note": "The official PyPI wheel pywavelets-1.10.0-cp313-cp313-win_amd64.whl sets pywt.__version__ == '1.8.0' internally in pywt/version.py even in a fresh isolated venv, while importlib.metadata.version('PyWavelets') and `pip show PyWavelets` report 1.10.0.",
+  "num_held_out_recordings_tested": 5,
+  "wavelet": "db4",
+  "dwt_levels": 3,
+  "env_isolated_1_8_0": {
+    "python_executable": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_180\\Scripts\\python.exe",
+    "dist_version": "1.8.0",
+    "pywt_version_attr": "1.8.0",
+    "pywt_file": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_180\\Lib\\site-packages\\pywt\\__init__.py",
+    "c_ext_file": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_180\\Lib\\site-packages\\pywt\\_extensions\\_pywt.cp313-win_amd64.pyd",
+    "c_ext_sha256": "a6d76605c4a5e82a2bd00a1aeb3b9dc7b27e7af4be13455d872ed46d3894a99e",
+    "dist_metadata_sha256": "60ecf2f3c1edca4a723cb90ec28cd97f4b7addfca6089fa73b1b95acd0948d5b",
+    "pip_show": "Name: PyWavelets\nVersion: 1.8.0\nSummary: PyWavelets, wavelet transform module\nHome-page: https://github.com/PyWavelets/pywt\nAuthor: \nAuthor-email: \nLicense: Copyright (c) 2006-2012 Filip Wasilewski <http://en.ig.ma/>\n Copyright (c) 2012-2020 The PyWavelets Developers <https://github.com/PyWavelets/pywt>\n\n Permission is hereby granted, free of charge, to any person obtaining a copy of\n this software and associated documentation files (the \"Software\"), to deal in\n the Software without restriction, including without limitation the rights to\n use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies\n of the Software, and to permit persons to whom the Software is furnished to do\n so, subject to the following conditions:\n\n The above copyright notice and this permission notice shall be included in all\n copies or substantial portions of the Software.\n\n THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\n FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\n AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\n LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\n OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\n SOFTWARE.\n\nLocation: C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_180\\Lib\\site-packages\nRequires: numpy\nRequired-by:",
+    "wheel_filename": "pywavelets-1.8.0-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "4dbebcfd55ea8a85b7fc8802d411e75337170422abf6e96019d7e46c394e80e5"
+  },
+  "env_isolated_1_10_0": {
+    "python_executable": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_110\\Scripts\\python.exe",
+    "dist_version": "1.10.0",
+    "pywt_version_attr": "1.8.0",
+    "pywt_file": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_110\\Lib\\site-packages\\pywt\\__init__.py",
+    "c_ext_file": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_110\\Lib\\site-packages\\pywt\\_extensions\\_pywt.cp313-win_amd64.pyd",
+    "c_ext_sha256": "83cf2b2273bfa20db4e3c00b097b0835489c7dca98b035013b74d8c64c3f92e6",
+    "dist_metadata_sha256": "fd52073794bccef48c17bfb2084f574ef1f9e45b934d6ab91d09ddc2b3b4d327",
+    "pip_show": "Name: PyWavelets\nVersion: 1.10.0\nSummary: PyWavelets, wavelet transform module\nHome-page: https://github.com/PyWavelets/pywt\nAuthor: \nAuthor-email: \nLicense-Expression: MIT AND BSD-3-Clause\nLocation: C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\.venv_pywt_110\\Lib\\site-packages\nRequires: numpy\nRequired-by:",
+    "wheel_filename": "pywavelets-1.10.0-cp313-cp313-win_amd64.whl",
+    "wheel_sha256": "47179b616e3afc53bfdc1274437af9b541bb1ddf2404929599affdfbd21e51c4"
+  },
+  "global_max_abs_differences": {
+    "db4_filter_bank": 0.0,
+    "cA3": 0.0,
+    "cD3": 0.0,
+    "cD2": 0.0,
+    "cD1": 0.0,
+    "watermarked_waveform": 0.0
+  },
+  "per_clip_comparisons": [
+    {
+      "wav": "data/real_speech_corpus/librispeech_test_clean/ls_3729_3729-6852-0000.wav",
+      "v180_metrics": {
+        "snr_db": 22.192230224609375,
+        "pesq_wb": 4.593931198120117,
+        "stoi": 0.9978463115780876,
+        "z_keyed": 9.163267135620117,
+        "z_wrong_key": 1.4209516048431396
+      },
+      "v110_metrics": {
+        "snr_db": 22.192230224609375,
+        "pesq_wb": 4.593931198120117,
+        "stoi": 0.9978463115780876,
+        "z_keyed": 9.163267135620117,
+        "z_wrong_key": 1.4209516048431396
+      },
+      "max_abs_cD3_diff": 0.0,
+      "max_abs_cD2_diff": 0.0,
+      "max_abs_wm_waveform_diff": 0.0,
+      "abs_snr_db_diff": 0.0,
+      "abs_pesq_wb_diff": 0.0,
+      "abs_stoi_diff": 0.0,
+      "abs_z_keyed_diff": 0.0,
+      "abs_z_wrong_key_diff": 0.0
+    },
+    {
+      "wav": "data/real_speech_corpus/librispeech_test_clean/ls_3729_3729-6852-0001.wav",
+      "v180_metrics": {
+        "snr_db": 22.689990997314453,
+        "pesq_wb": 4.5983781814575195,
+        "stoi": 0.9980894562812365,
+        "z_keyed": 9.033609390258789,
+        "z_wrong_key": 1.3548659086227417
+      },
+      "v110_metrics": {
+        "snr_db": 22.689990997314453,
+        "pesq_wb": 4.5983781814575195,
+        "stoi": 0.9980894562812365,
+        "z_keyed": 9.033609390258789,
+        "z_wrong_key": 1.3548659086227417
+      },
+      "max_abs_cD3_diff": 0.0,
+      "max_abs_cD2_diff": 0.0,
+      "max_abs_wm_waveform_diff": 0.0,
+      "abs_snr_db_diff": 0.0,
+      "abs_pesq_wb_diff": 0.0,
+      "abs_stoi_diff": 0.0,
+      "abs_z_keyed_diff": 0.0,
+      "abs_z_wrong_key_diff": 0.0
+    },
+    {
+      "wav": "data/real_speech_corpus/openslr_slr30_si_lk/sin_6314_0000039087.wav",
+      "v180_metrics": {
+        "snr_db": 26.437164306640625,
+        "pesq_wb": 4.468682765960693,
+        "stoi": 0.9977573353308082,
+        "z_keyed": 6.785912990570068,
+        "z_wrong_key": 1.8490257263183594
+      },
+      "v110_metrics": {
+        "snr_db": 26.437164306640625,
+        "pesq_wb": 4.468682765960693,
+        "stoi": 0.9977573353308082,
+        "z_keyed": 6.785912990570068,
+        "z_wrong_key": 1.8490257263183594
+      },
+      "max_abs_cD3_diff": 0.0,
+      "max_abs_cD2_diff": 0.0,
+      "max_abs_wm_waveform_diff": 0.0,
+      "abs_snr_db_diff": 0.0,
+      "abs_pesq_wb_diff": 0.0,
+      "abs_stoi_diff": 0.0,
+      "abs_z_keyed_diff": 0.0,
+      "abs_z_wrong_key_diff": 0.0
+    },
+    {
+      "wav": "data/real_speech_corpus/openslr_slr30_si_lk/sin_6314_0052553467.wav",
+      "v180_metrics": {
+        "snr_db": 24.395526885986328,
+        "pesq_wb": 4.561829090118408,
+        "stoi": 0.9971157968450214,
+        "z_keyed": 5.021833896636963,
+        "z_wrong_key": 1.9334267377853394
+      },
+      "v110_metrics": {
+        "snr_db": 24.395526885986328,
+        "pesq_wb": 4.561829090118408,
+        "stoi": 0.9971157968450214,
+        "z_keyed": 5.021833896636963,
+        "z_wrong_key": 1.9334267377853394
+      },
+      "max_abs_cD3_diff": 0.0,
+      "max_abs_cD2_diff": 0.0,
+      "max_abs_wm_waveform_diff": 0.0,
+      "abs_snr_db_diff": 0.0,
+      "abs_pesq_wb_diff": 0.0,
+      "abs_stoi_diff": 0.0,
+      "abs_z_keyed_diff": 0.0,
+      "abs_z_wrong_key_diff": 0.0
+    },
+    {
+      "wav": "data/real_speech_corpus/cmu_arctic/arctic_slt_arctic_a0001.wav",
+      "v180_metrics": {
+        "snr_db": 22.979957580566406,
+        "pesq_wb": 4.436689376831055,
+        "stoi": 0.9970886447358738,
+        "z_keyed": 6.330982685089111,
+        "z_wrong_key": 0.6809841990470886
+      },
+      "v110_metrics": {
+        "snr_db": 22.979957580566406,
+        "pesq_wb": 4.436689376831055,
+        "stoi": 0.9970886447358738,
+        "z_keyed": 6.330982685089111,
+        "z_wrong_key": 0.6809841990470886
+      },
+      "max_abs_cD3_diff": 0.0,
+      "max_abs_cD2_diff": 0.0,
+      "max_abs_wm_waveform_diff": 0.0,
+      "abs_snr_db_diff": 0.0,
+      "abs_pesq_wb_diff": 0.0,
+      "abs_stoi_diff": 0.0,
+      "abs_z_keyed_diff": 0.0,
+      "abs_z_wrong_key_diff": 0.0
+    }
+  ],
+  "within_1e_7_tolerance": true
+}

@@ -1,0 +1,13 @@
+{
+  "record_version": "2.1",
+  "authority": "SecureAudio Trace Local Experimental Signing Authority (RFC 8032 Ed25519)",
+  "claimant_id": "Claimant A (Original Author)",
+  "asset_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "parent_asset_sha256": "none",
+  "event_type": "ORIGINAL_WATERMARK_EMBED",
+  "timestamp_epoch": 1793648851.0870085,
+  "timestamp_iso": "2026-11-02 19:47:31 UTC",
+  "signature_hex": "1f0ac5860a1fe98826906e85861ea7c9810818308e22b253ce933e8ecedece4fdecc63236987ae7e4114389a01f192337941e61e45801babc4e1775b300cb40c",
+  "payload_canonical": "v2.1:SecureAudio Trace Local Experimental Signing Authority (RFC 8032 Ed25519):aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:none:Claimant A (Original Author):ORIGINAL_WATERMARK_EMBED:auth:1:1793648851.0870",
+  "authorized_by_parent": true
+}

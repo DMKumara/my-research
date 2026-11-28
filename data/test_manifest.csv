@@ -1,0 +1,1001 @@
+sample_id,speaker_profile,ground_truth_label,label_name,domain,alpha,secret_key,key_usage_policy
+SMPL_0000,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0001,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0002,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0003,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0004,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0005,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0006,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0007,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0008,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0009,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0010,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0011,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0012,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0013,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0014,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0015,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0016,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0017,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0018,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0019,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0020,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0021,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0022,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0023,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0024,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0025,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0026,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0027,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0028,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0029,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0030,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0031,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0032,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0033,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0034,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0035,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0036,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0037,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0038,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0039,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0040,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0041,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0042,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0043,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0044,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0045,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0046,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0047,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0048,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0049,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0050,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0051,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0052,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0053,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0054,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0055,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0056,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0057,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0058,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0059,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0060,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0061,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0062,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0063,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0064,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0065,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0066,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0067,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0068,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0069,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0070,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0071,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0072,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0073,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0074,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0075,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0076,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0077,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0078,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0079,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0080,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0081,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0082,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0083,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0084,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0085,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0086,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0087,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0088,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0089,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0090,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0091,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0092,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0093,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0094,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0095,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0096,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0097,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0098,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0099,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0100,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0101,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0102,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0103,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0104,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0105,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0106,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0107,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0108,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0109,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0110,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0111,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0112,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0113,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0114,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0115,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0116,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0117,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0118,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0119,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0120,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0121,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0122,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0123,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0124,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0125,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0126,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0127,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0128,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0129,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0130,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0131,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0132,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0133,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0134,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0135,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0136,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0137,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0138,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0139,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0140,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0141,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0142,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0143,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0144,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0145,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0146,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0147,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0148,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0149,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0150,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0151,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0152,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0153,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0154,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0155,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0156,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0157,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0158,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0159,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0160,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0161,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0162,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0163,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0164,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0165,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0166,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0167,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0168,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0169,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0170,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0171,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0172,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0173,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0174,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0175,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0176,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0177,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0178,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0179,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0180,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0181,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0182,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0183,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0184,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0185,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0186,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0187,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0188,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0189,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0190,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0191,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0192,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0193,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0194,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0195,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0196,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0197,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0198,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0199,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0200,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0201,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0202,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0203,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0204,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0205,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0206,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0207,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0208,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0209,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0210,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0211,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0212,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0213,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0214,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0215,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0216,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0217,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0218,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0219,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0220,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0221,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0222,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0223,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0224,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0225,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0226,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0227,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0228,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0229,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0230,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0231,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0232,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0233,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0234,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0235,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0236,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0237,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0238,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0239,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0240,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0241,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0242,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0243,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0244,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0245,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0246,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0247,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0248,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0249,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0250,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0251,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0252,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0253,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0254,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0255,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0256,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0257,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0258,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0259,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0260,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0261,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0262,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0263,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0264,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0265,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0266,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0267,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0268,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0269,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0270,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0271,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0272,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0273,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0274,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0275,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0276,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0277,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0278,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0279,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0280,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0281,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0282,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0283,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0284,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0285,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0286,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0287,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0288,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0289,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0290,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0291,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0292,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0293,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0294,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0295,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0296,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0297,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0298,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0299,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0300,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0301,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0302,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0303,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0304,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0305,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0306,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0307,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0308,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0309,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0310,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0311,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0312,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0313,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0314,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0315,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0316,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0317,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0318,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0319,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0320,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0321,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0322,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0323,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0324,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0325,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0326,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0327,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0328,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0329,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0330,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0331,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0332,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0333,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0334,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0335,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0336,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0337,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0338,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0339,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0340,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0341,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0342,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0343,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0344,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0345,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0346,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0347,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0348,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0349,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0350,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0351,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0352,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0353,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0354,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0355,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0356,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0357,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0358,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0359,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0360,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0361,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0362,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0363,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0364,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0365,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0366,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0367,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0368,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0369,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0370,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0371,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0372,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0373,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0374,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0375,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0376,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0377,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0378,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0379,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0380,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0381,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0382,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0383,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0384,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0385,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0386,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0387,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0388,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0389,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0390,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0391,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0392,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0393,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0394,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0395,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0396,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0397,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0398,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0399,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0400,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0401,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0402,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0403,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0404,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0405,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0406,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0407,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0408,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0409,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0410,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0411,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0412,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0413,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0414,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0415,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0416,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0417,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0418,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0419,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0420,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0421,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0422,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0423,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0424,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0425,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0426,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0427,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0428,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0429,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0430,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0431,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0432,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0433,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0434,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0435,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0436,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0437,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0438,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0439,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0440,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0441,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0442,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0443,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0444,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0445,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0446,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0447,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0448,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0449,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0450,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0451,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0452,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0453,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0454,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0455,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0456,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0457,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0458,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0459,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0460,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0461,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0462,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0463,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0464,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0465,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0466,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0467,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0468,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0469,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0470,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0471,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0472,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0473,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0474,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0475,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0476,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0477,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0478,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0479,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0480,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0481,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0482,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0483,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0484,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0485,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0486,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0487,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0488,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0489,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0490,spk01_male_low,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0491,spk02_male_baritone,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0492,spk03_male_tenor,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0493,spk04_female_alto,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0494,spk05_female_mezzo,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0495,spk06_female_soprano,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0496,spk07_conversational_a,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0497,spk08_conversational_b,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0498,spk09_fricative_rich,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0499,spk10_harmonic_vocal,0,clean_unmarked,Clean Speech,0.0,None,NO_WATERMARK_KEY
+SMPL_0500,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0500,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0501,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0501,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0502,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0502,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0503,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0503,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0504,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0504,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0505,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0505,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0506,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0506,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0507,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0507,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0508,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0508,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0509,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0509,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0510,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0510,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0511,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0511,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0512,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0512,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0513,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0513,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0514,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0514,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0515,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0515,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0516,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0516,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0517,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0517,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0518,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0518,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0519,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0519,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0520,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0520,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0521,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0521,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0522,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0522,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0523,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0523,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0524,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0524,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0525,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0525,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0526,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0526,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0527,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0527,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0528,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0528,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0529,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0529,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0530,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0530,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0531,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0531,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0532,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0532,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0533,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0533,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0534,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0534,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0535,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0535,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0536,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0536,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0537,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0537,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0538,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0538,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0539,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0539,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0540,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0540,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0541,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0541,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0542,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0542,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0543,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0543,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0544,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0544,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0545,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0545,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0546,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0546,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0547,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0547,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0548,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0548,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0549,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0549,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0550,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0550,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0551,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0551,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0552,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0552,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0553,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0553,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0554,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0554,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0555,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0555,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0556,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0556,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0557,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0557,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0558,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0558,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0559,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0559,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0560,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0560,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0561,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0561,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0562,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0562,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0563,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0563,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0564,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0564,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0565,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0565,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0566,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0566,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0567,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0567,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0568,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0568,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0569,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0569,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0570,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0570,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0571,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0571,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0572,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0572,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0573,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0573,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0574,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0574,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0575,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0575,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0576,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0576,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0577,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0577,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0578,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0578,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0579,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0579,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0580,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0580,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0581,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0581,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0582,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0582,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0583,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0583,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0584,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0584,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0585,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0585,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0586,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0586,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0587,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0587,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0588,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0588,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0589,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0589,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0590,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0590,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0591,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0591,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0592,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0592,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0593,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0593,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0594,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0594,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0595,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0595,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0596,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0596,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0597,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0597,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0598,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0598,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0599,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0599,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0600,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0600,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0601,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0601,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0602,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0602,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0603,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0603,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0604,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0604,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0605,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0605,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0606,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0606,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0607,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0607,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0608,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0608,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0609,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0609,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0610,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0610,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0611,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0611,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0612,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0612,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0613,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0613,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0614,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0614,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0615,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0615,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0616,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0616,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0617,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0617,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0618,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0618,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0619,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0619,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0620,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0620,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0621,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0621,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0622,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0622,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0623,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0623,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0624,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0624,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0625,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0625,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0626,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0626,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0627,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0627,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0628,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0628,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0629,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0629,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0630,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0630,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0631,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0631,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0632,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0632,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0633,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0633,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0634,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0634,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0635,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0635,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0636,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0636,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0637,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0637,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0638,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0638,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0639,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0639,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0640,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0640,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0641,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0641,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0642,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0642,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0643,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0643,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0644,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0644,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0645,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0645,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0646,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0646,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0647,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0647,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0648,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0648,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0649,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0649,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0650,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0650,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0651,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0651,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0652,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0652,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0653,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0653,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0654,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0654,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0655,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0655,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0656,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0656,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0657,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0657,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0658,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0658,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0659,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0659,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0660,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0660,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0661,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0661,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0662,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0662,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0663,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0663,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0664,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0664,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0665,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0665,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0666,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0666,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0667,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0667,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0668,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0668,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0669,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0669,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0670,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0670,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0671,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0671,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0672,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0672,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0673,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0673,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0674,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0674,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0675,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0675,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0676,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0676,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0677,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0677,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0678,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0678,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0679,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0679,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0680,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0680,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0681,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0681,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0682,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0682,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0683,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0683,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0684,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0684,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0685,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0685,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0686,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0686,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0687,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0687,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0688,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0688,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0689,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0689,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0690,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0690,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0691,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0691,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0692,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0692,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0693,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0693,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0694,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0694,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0695,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0695,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0696,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0696,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0697,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0697,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0698,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0698,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0699,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0699,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0700,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0700,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0701,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0701,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0702,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0702,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0703,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0703,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0704,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0704,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0705,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0705,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0706,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0706,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0707,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0707,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0708,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0708,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0709,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0709,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0710,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0710,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0711,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0711,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0712,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0712,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0713,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0713,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0714,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0714,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0715,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0715,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0716,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0716,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0717,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0717,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0718,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0718,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0719,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0719,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0720,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0720,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0721,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0721,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0722,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0722,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0723,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0723,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0724,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0724,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0725,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0725,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0726,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0726,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0727,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0727,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0728,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0728,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0729,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0729,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0730,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0730,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0731,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0731,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0732,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0732,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0733,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0733,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0734,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0734,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0735,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0735,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0736,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0736,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0737,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0737,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0738,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0738,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0739,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0739,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0740,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0740,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0741,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0741,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0742,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0742,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0743,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0743,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0744,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0744,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0745,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0745,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0746,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0746,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0747,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0747,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0748,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0748,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0749,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0749,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0750,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0750,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0751,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0751,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0752,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0752,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0753,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0753,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0754,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0754,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0755,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0755,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0756,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0756,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0757,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0757,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0758,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0758,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0759,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0759,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0760,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0760,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0761,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0761,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0762,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0762,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0763,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0763,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0764,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0764,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0765,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0765,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0766,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0766,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0767,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0767,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0768,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0768,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0769,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0769,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0770,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0770,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0771,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0771,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0772,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0772,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0773,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0773,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0774,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0774,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0775,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0775,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0776,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0776,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0777,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0777,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0778,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0778,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0779,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0779,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0780,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0780,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0781,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0781,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0782,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0782,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0783,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0783,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0784,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0784,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0785,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0785,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0786,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0786,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0787,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0787,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0788,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0788,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0789,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0789,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0790,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0790,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0791,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0791,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0792,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0792,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0793,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0793,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0794,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0794,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0795,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0795,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0796,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0796,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0797,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0797,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0798,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0798,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0799,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0799,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0800,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0800,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0801,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0801,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0802,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0802,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0803,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0803,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0804,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0804,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0805,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0805,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0806,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0806,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0807,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0807,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0808,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0808,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0809,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0809,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0810,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0810,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0811,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0811,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0812,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0812,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0813,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0813,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0814,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0814,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0815,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0815,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0816,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0816,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0817,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0817,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0818,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0818,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0819,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0819,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0820,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0820,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0821,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0821,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0822,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0822,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0823,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0823,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0824,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0824,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0825,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0825,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0826,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0826,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0827,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0827,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0828,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0828,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0829,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0829,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0830,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0830,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0831,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0831,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0832,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0832,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0833,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0833,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0834,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0834,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0835,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0835,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0836,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0836,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0837,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0837,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0838,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0838,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0839,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0839,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0840,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0840,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0841,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0841,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0842,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0842,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0843,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0843,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0844,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0844,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0845,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0845,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0846,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0846,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0847,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0847,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0848,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0848,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0849,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0849,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0850,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0850,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0851,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0851,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0852,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0852,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0853,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0853,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0854,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0854,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0855,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0855,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0856,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0856,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0857,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0857,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0858,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0858,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0859,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0859,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0860,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0860,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0861,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0861,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0862,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0862,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0863,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0863,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0864,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0864,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0865,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0865,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0866,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0866,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0867,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0867,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0868,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0868,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0869,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0869,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0870,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0870,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0871,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0871,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0872,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0872,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0873,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0873,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0874,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0874,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0875,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0875,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0876,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0876,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0877,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0877,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0878,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0878,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0879,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0879,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0880,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0880,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0881,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0881,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0882,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0882,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0883,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0883,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0884,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0884,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0885,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0885,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0886,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0886,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0887,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0887,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0888,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0888,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0889,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0889,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0890,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0890,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0891,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0891,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0892,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0892,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0893,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0893,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0894,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0894,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0895,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0895,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0896,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0896,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0897,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0897,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0898,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0898,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0899,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0899,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0900,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0900,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0901,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0901,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0902,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0902,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0903,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0903,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0904,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0904,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0905,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0905,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0906,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0906,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0907,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0907,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0908,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0908,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0909,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0909,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0910,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0910,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0911,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0911,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0912,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0912,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0913,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0913,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0914,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0914,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0915,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0915,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0916,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0916,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0917,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0917,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0918,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0918,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0919,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0919,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0920,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0920,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0921,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0921,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0922,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0922,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0923,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0923,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0924,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0924,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0925,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0925,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0926,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0926,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0927,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0927,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0928,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0928,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0929,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0929,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0930,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0930,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0931,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0931,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0932,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0932,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0933,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0933,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0934,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0934,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0935,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0935,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0936,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0936,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0937,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0937,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0938,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0938,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0939,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0939,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0940,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0940,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0941,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0941,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0942,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0942,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0943,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0943,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0944,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0944,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0945,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0945,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0946,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0946,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0947,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0947,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0948,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0948,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0949,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0949,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0950,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0950,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0951,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0951,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0952,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0952,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0953,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0953,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0954,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0954,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0955,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0955,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0956,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0956,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0957,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0957,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0958,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0958,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0959,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0959,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0960,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0960,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0961,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0961,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0962,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0962,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0963,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0963,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0964,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0964,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0965,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0965,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0966,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0966,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0967,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0967,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0968,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0968,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0969,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0969,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0970,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0970,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0971,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0971,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0972,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0972,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0973,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0973,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0974,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0974,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0975,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0975,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0976,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0976,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0977,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0977,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0978,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0978,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0979,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0979,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0980,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0980,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0981,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0981,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0982,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0982,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0983,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0983,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0984,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0984,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0985,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0985,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0986,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0986,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0987,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0987,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0988,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0988,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0989,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0989,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0990,spk01_male_low,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_00_0990,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0991,spk02_male_baritone,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_01_0991,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0992,spk03_male_tenor,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_02_0992,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0993,spk04_female_alto,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_03_0993,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0994,spk05_female_mezzo,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_04_0994,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0995,spk06_female_soprano,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_05_0995,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0996,spk07_conversational_a,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_06_0996,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0997,spk08_conversational_b,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_07_0997,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0998,spk09_fricative_rich,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_08_0998,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION
+SMPL_0999,spk10_harmonic_vocal,1,watermarked_dwtdct,Hybrid DWT-DCT (Intended Model),0.01,SYNTHETIC_TEST_FIXTURE_ONLY_DO_NOT_REUSE_Passphrase_HeldOut_09_0999,PUBLIC_SYNTHETIC_TEST_FIXTURE_NEVER_USE_IN_PRODUCTION

@@ -1,0 +1,39 @@
+# Security: NEVER commit private signing keys or SQLite runtime databases
+*private_key*.pem
+outputs/authority_pki/*private_key*.pem
+*.db
+*.db-wal
+*.db-shm
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+outputs/.mplconfig*/
+*.egg-info/
+.venv/
+venv/
+
+# Raw third-party downloads & scratch/temp files
+.cache_downloads/
+*.tar.gz
+*.tar.bz2
+*.tgz
+*.tmp
+scratch/
+scratch_*
+test_shell_app.ps1
+generated_outputs/
+
+# Third-party reference papers (copyrighted publisher PDFs)
+research papers/
+
+# Duplicate staged distribution folders & >200 MB release ZIP archives
+# (Canonical source code, datasets, checkpoints, outputs, and compiled PDF/DOCX/PPTX
+#  deliverables are tracked directly at the repository root.)
+FINAL_DOWNLOADS/
+SecureAudio_Pro_v2.0/
+SecureAudio_Trace_Viva_Defense_Package/
+SecureAudio_All_Documents_PDF_DOCX_PPTX/
+SecureAudio_FINAL_FROZEN/
+*.zip

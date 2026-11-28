@@ -1,0 +1,14 @@
+==============================================================================
+PYWAVELETS 1.8.0 VS 1.10.0 ISOLATED-VENV MULTI-CLIP EQUIVALENCE (FINDING M01)
+Timestamp (UTC): 2026-11-16 17:36:15 UTC
+Held-Out Clips : 5 recordings across LibriSpeech, Sinhala SLR30, CMU ARCTIC
+==============================================================================
+[VENV 1.8.0 ] wheel=pywavelets-1.8.0-cp313-cp313-win_amd64.whl (SHA256=4dbebcfd55ea8a85b7fc8802d411e75337170422abf6e96019d7e46c394e80e5)
+               pywt_file=C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\.venv_pywt_180\Lib\site-packages\pywt\__init__.py
+               c_ext_sha256=a6d76605c4a5e82a2bd00a1aeb3b9dc7b27e7af4be13455d872ed46d3894a99e | pywt.__version__=1.8.0
+[VENV 1.10.0] wheel=pywavelets-1.10.0-cp313-cp313-win_amd64.whl (SHA256=47179b616e3afc53bfdc1274437af9b541bb1ddf2404929599affdfbd21e51c4)
+               pywt_file=C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\.venv_pywt_110\Lib\site-packages\pywt\__init__.py
+               c_ext_sha256=83cf2b2273bfa20db4e3c00b097b0835489c7dca98b035013b74d8c64c3f92e6 | pywt.__version__=1.8.0
+Note: The official PyPI wheel pywavelets-1.10.0-cp313-cp313-win_amd64.whl sets pywt.__version__ == '1.8.0' internally in pywt/version.py even in a fresh isolated venv, while importlib.metadata.version('PyWavelets') and `pip show PyWavelets` report 1.10.0.
+Global Max |diff| filter_bank=0.000e+00, cA3=0.000e+00, cD3=0.000e+00, cD2=0.000e+00, wm_waveform=0.000e+00
+Within < 1e-7 across all 5 clips: True

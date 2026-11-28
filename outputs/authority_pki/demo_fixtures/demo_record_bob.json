@@ -1,0 +1,13 @@
+{
+  "record_version": "2.1",
+  "authority": "SecureAudio Trace Local Experimental Signing Authority (RFC 8032 Ed25519)",
+  "claimant_id": "Claimant B (Derivative / Overwriter)",
+  "asset_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "parent_asset_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "event_type": "OVERWRITE_ATTACK",
+  "timestamp_epoch": 1793648851.1464124,
+  "timestamp_iso": "2026-11-02 19:47:31 UTC",
+  "signature_hex": "c3d6c5d84c084e7198357704e621e1abf38ce97671136d1b741797dc0c5b6d00b44ea66e00d68db81f337d14d3f8a913551d24385ebf89f216628ead44761907",
+  "payload_canonical": "v2.1:SecureAudio Trace Local Experimental Signing Authority (RFC 8032 Ed25519):bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:Claimant B (Derivative / Overwriter):OVERWRITE_ATTACK:auth:0:1793648851.1464",
+  "authorized_by_parent": false
+}

@@ -1,0 +1,13 @@
+==============================================================================
+ITU-T P.862.2 WIDEBAND PESQ-WB METRIC AUDIT (FINDING F01 RESOLUTION)
+Timestamp (UTC): 2026-11-16 20:23:21 UTC
+Library        : pesq==0.0.4 | Mode: 'wb' (16,000 Hz mono float32)
+==============================================================================
+In ITU-T P.862.2 wideband ('wb') mode at 16 kHz, the MOS-LQO polynomial mapping reaches a theoretical maximum of ~4.643889 for identical clean-vs-clean waveforms (unlike narrowband ITU-T P.862.1 'nb', whose ceiling is ~4.549 / commonly cited nominal 4.50). Therefore, transparent watermarked speech (20-34 dB SNR) naturally scores between 4.25 and 4.64 in 'wb' mode without any clamping, rescaling, or implementation bug.
+
+- data/real_speech_corpus/librispeech_test_clean/ls_3729_3729-6852-0000.wav: self_ref_wb=4.6439, self_ref_nb=4.5486, wm_wb=4.5998, wm_nb=4.5071, SNR=22.47 dB, STOI=0.9978, Z=9.12
+- data/real_speech_corpus/librispeech_test_clean/ls_4446_4446-2271-0003.wav: self_ref_wb=4.6439, self_ref_nb=4.5486, wm_wb=4.3929, wm_nb=4.4670, SNR=22.54 dB, STOI=0.9959, Z=6.59
+- data/real_speech_corpus/openslr_slr30_si_lk/sin_6314_0000039087.wav: self_ref_wb=4.6439, self_ref_nb=4.5486, wm_wb=4.4553, wm_nb=4.3928, SNR=25.55 dB, STOI=0.9976, Z=5.52
+- data/real_speech_corpus/openslr_slr30_si_lk/sin_7183_0193989478.wav: self_ref_wb=4.6439, self_ref_nb=4.5486, wm_wb=4.4972, wm_nb=4.4816, SNR=27.99 dB, STOI=0.9968, Z=5.84
+- data/real_speech_corpus/cmu_arctic/arctic_ksp_arctic_a0005.wav: self_ref_wb=4.6439, self_ref_nb=4.5486, wm_wb=4.2829, wm_nb=4.2549, SNR=27.67 dB, STOI=0.9977, Z=6.71
+- test_synth.wav: self_ref_wb=4.6439, self_ref_nb=4.5486, wm_wb=4.6305, wm_nb=4.5422, SNR=31.09 dB, STOI=0.9473, Z=8.68

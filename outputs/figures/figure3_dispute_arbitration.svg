@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="100%" height="340" style="background:#ffffff; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <filter id="shadow3" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowSeq" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#1e293b" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <rect x="20" y="8" width="840" height="32" rx="6" fill="#0f172a"/>
+  <text x="440" y="29" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">FIGURE 3: DUAL-CLAIMANT OVERWRITING DISPUTE RESOLUTION PROTOCOL (AAAI-26)</text>
+
+  <!-- Lifeline Columns -->
+  <!-- Col 1: Alice -->
+  <rect x="40" y="52" width="150" height="36" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <text x="115" y="75" fill="#1d4ed8" font-size="12" font-weight="bold" text-anchor="middle">Alice (Author)</text>
+  <line x1="115" y1="88" x2="115" y2="320" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Col 2: Bob -->
+  <rect x="260" y="52" width="150" height="36" rx="6" fill="#fef2f2" stroke="#ef4444" stroke-width="2"/>
+  <text x="335" y="75" fill="#b91c1c" font-size="12" font-weight="bold" text-anchor="middle">Bob (Overwriter)</text>
+  <line x1="335" y1="88" x2="335" y2="320" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Col 3: TSA -->
+  <rect x="480" y="52" width="160" height="36" rx="6" fill="#faf5ff" stroke="#a855f7" stroke-width="2"/>
+  <text x="560" y="75" fill="#7e22ce" font-size="12" font-weight="bold" text-anchor="middle">TSA Authority Ledger</text>
+  <line x1="560" y1="88" x2="560" y2="320" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Col 4: Arbiter -->
+  <rect x="700" y="52" width="140" height="36" rx="6" fill="#f0fdf4" stroke="#22c55e" stroke-width="2"/>
+  <text x="770" y="75" fill="#15803d" font-size="12" font-weight="bold" text-anchor="middle">Dispute Arbiter</text>
+  <line x1="770" y1="88" x2="770" y2="320" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4,4"/>
+
+  <!-- Step 1: Alice registers T0 -->
+  <line x1="115" y1="115" x2="558" y2="115" stroke="#1d4ed8" stroke-width="1.8" marker-end="url(#arrowSeq)"/>
+  <rect x="210" y="103" width="260" height="22" rx="4" fill="#ffffff" stroke="#bfdbfe"/>
+  <text x="340" y="118" fill="#1e40af" font-size="10" font-weight="bold" text-anchor="middle">1. Embed W_Alice (K_Alice) &amp; Register Genesis (T0)</text>
+
+  <!-- Step 2: Bob overwrites at T1 -->
+  <line x1="335" y1="150" x2="558" y2="150" stroke="#b91c1c" stroke-width="1.8" marker-end="url(#arrowSeq)"/>
+  <rect x="360" y="138" width="180" height="22" rx="4" fill="#ffffff" stroke="#fecaca"/>
+  <text x="450" y="153" fill="#991b1b" font-size="10" font-weight="bold" text-anchor="middle">2. Overwrite W_Bob (K_Bob) at T1</text>
+
+  <!-- Step 3: Alice files dispute -->
+  <line x1="115" y1="185" x2="768" y2="185" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowSeq)"/>
+  <rect x="320" y="173" width="240" height="22" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="440" y="188" fill="#0f172a" font-size="10" text-anchor="middle">3. Submit Disputed Audio &amp; K_Alice to Arbiter</text>
+
+  <!-- Step 4: Bob defends -->
+  <line x1="335" y1="215" x2="768" y2="215" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowSeq)"/>
+  <rect x="420" y="203" width="220" height="22" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="530" y="218" fill="#0f172a" font-size="10" text-anchor="middle">4. Defend with K_Bob Claiming Ownership</text>
+
+  <!-- Step 5: Arbiter tests correlation -->
+  <rect x="680" y="240" width="180" height="38" rx="5" fill="#fef3c7" stroke="#d97706"/>
+  <text x="770" y="255" fill="#92400e" font-size="9.5" font-weight="bold" text-anchor="middle">5. Collision Detection:</text>
+  <text x="770" y="270" fill="#78350f" font-size="9" text-anchor="middle">Z_Alice = 7.79; Z_Bob = 8.23</text>
+
+  <!-- Step 6: Query TSA & Final Resolution -->
+  <line x1="770" y1="290" x2="562" y2="290" stroke="#7e22ce" stroke-width="1.5" stroke-dasharray="3,3" marker-end="url(#arrowSeq)"/>
+  <line x1="560" y1="310" x2="768" y2="310" stroke="#15803d" stroke-width="2" marker-end="url(#arrowSeq)"/>
+  <rect x="585" y="298" width="160" height="22" rx="4" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="665" y="313" fill="#14532d" font-size="9.5" font-weight="bold" text-anchor="middle">6. T0 &lt; T1: Alice Wins Ownership</text>
+</svg>

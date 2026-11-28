@@ -1,0 +1,199 @@
+
+[RUNNING] Suite 1: Imperceptibility & Multi-Corpus Real Speech Quality Sweep (test_quality_sweep.py)...
+========================================================================
+H05 & H04 QUALITY SWEEP & HELD-OUT REAL SPEECH FIDELITY AUDIT
+========================================================================
+Pre-registered targets: PESQ >= 4.50, STOI >= 0.990, Z_max >= 4.05 @ alpha=0.010
+[1/3] Evaluating ALL N=60 untouched `test`-split real speech utterances...
+  Held-out Real Speech (N=60): PESQ=4.524 +/- 0.081 (min=4.255, >=4.50: 44/60), STOI=0.9976 (min=0.9956, >=0.99: 60/60), SNR=24.96 dB, Z_max=6.58 (>= 4.05: 58/60)
+    - CMU_ARCTIC               (n=12): PESQ=4.444 (min=4.255), STOI=0.9975, Z_max=5.96 (det=100.0%)
+    - LibriSpeech_test_clean   (n=32): PESQ=4.556 (min=4.365), STOI=0.9978, Z_max=7.16 (det=100.0%)
+    - OpenSLR_SLR30_Sinhala    (n=16): PESQ=4.520 (min=4.435), STOI=0.9971, Z_max=5.89 (det=87.5%)
+
+[2/3] Running alpha sweep [0.005..0.050] on 10 synthetic speaker profiles (`spk01..spk10`)...
+  alpha=0.005: SNR=40.65 dB, PESQ=4.643, STOI=0.9994, Z_max=2.86
+  alpha=0.007: SNR=37.73 dB, PESQ=4.643, STOI=0.9988, Z_max=3.79
+  alpha=0.010: SNR=30.89 dB, PESQ=4.638, STOI=0.9945, Z_max=7.82
+  alpha=0.015: SNR=31.10 dB, PESQ=4.638, STOI=0.9946, Z_max=7.60
+  alpha=0.020: SNR=28.58 dB, PESQ=4.633, STOI=0.9906, Z_max=9.92
+  alpha=0.030: SNR=25.02 dB, PESQ=4.610, STOI=0.9794, Z_max=14.14
+  alpha=0.050: SNR=20.49 dB, PESQ=4.585, STOI=0.9510, Z_max=21.02
+
+[3/3] Evaluating legacy `test_synth.wav` tonal anchor separately...
+  Legacy `test_synth.wav`: PESQ=4.637, STOI=0.9631, SNR=33.59 dB, Z_max=7.79
+
+Saved JSON: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\quality_sweep\results_quality_sweep.json
+Saved plot: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\test_benchmark_plot.png
+Completed in 72.3s
+
+C:\Users\TechZiz.lk\.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at C:\Users\TechZiz.lk\AppData\Local\Temp\matplotlib-nmk0jlo8 because there was an issue with the default path (C:\Users\TechZiz.lk\.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+[PASS] Suite test_quality_sweep.py completed successfully in 80.0s
+
+[RUNNING] Suite 2: IEEE Access DeepMark Robustness (14 Conditions) (run_deepmark_benchmark.py)...
+========================================================================
+H09 & H04 DEEPMARK 14-CONDITION ROBUSTNESS BENCHMARK
+========================================================================
+Real Speech `test` subset: 15 utterances across 11 unseen speakers, 3 corpora
+Calibrated threshold: tau = 4.05 (M = 6 hypotheses)
+  No Attack (Clean)  | Pass=14/15 ( 93.3%) | Z= 6.27 (med= 7.26) | PESQ=4.644 | STOI=1.0000 | SNR=96.5 dB | PASS
+  AWGN (25 dB)       | Pass=10/15 ( 66.7%) | Z= 5.03 (med= 5.72) | PESQ=2.049 | STOI=0.9903 | SNR=25.0 dB | PASS
+  AWGN (15 dB)       | Pass= 8/15 ( 53.3%) | Z= 3.97 (med= 4.27) | PESQ=1.262 | STOI=0.9444 | SNR=15.0 dB | FAIL
+  MP3 (192 kbps)     | Pass=14/15 ( 93.3%) | Z= 6.28 (med= 7.28) | PESQ=4.503 | STOI=1.0000 | SNR=24.7 dB | PASS
+  MP3 (128 kbps)     | Pass=14/15 ( 93.3%) | Z= 6.28 (med= 7.28) | PESQ=4.503 | STOI=1.0000 | SNR=24.7 dB | PASS
+  MP3 (64 kbps)      | Pass=14/15 ( 93.3%) | Z= 6.21 (med= 7.10) | PESQ=4.398 | STOI=0.9996 | SNR=24.3 dB | PASS
+  Resample (8 kHz)   | Pass=14/15 ( 93.3%) | Z= 6.27 (med= 7.27) | PESQ=3.853 | STOI=0.9976 | SNR=21.2 dB | PASS
+  LPF (4000 Hz)      | Pass=14/15 ( 93.3%) | Z= 6.27 (med= 7.26) | PESQ=4.015 | STOI=0.9984 | SNR=22.0 dB | PASS
+  LPF (3000 Hz)      | Pass=14/15 ( 93.3%) | Z= 6.26 (med= 7.25) | PESQ=3.731 | STOI=0.9891 | SNR=19.5 dB | PASS
+  Volume (0.5x)      | Pass=14/15 ( 93.3%) | Z= 6.27 (med= 7.26) | PESQ=4.644 | STOI=1.0000 | SNR=6.0 dB | PASS
+  Volume (1.5x)      | Pass=14/15 ( 93.3%) | Z= 6.27 (med= 7.26) | PESQ=4.644 | STOI=1.0000 | SNR=6.0 dB | PASS
+  Clip (80%)         | Pass=14/15 ( 93.3%) | Z= 6.29 (med= 7.31) | PESQ=4.415 | STOI=0.9984 | SNR=37.5 dB | PASS
+  Pitch (+1 Semi)    | Pass=10/15 ( 66.7%) | Z= 4.49 (med= 4.69) | PESQ=1.291 | STOI=0.8467 | SNR=-1.7 dB | PASS
+  Pitch (-1 Semi)    | Pass=10/15 ( 66.7%) | Z= 4.52 (med= 4.78) | PESQ=1.321 | STOI=0.8591 | SNR=-1.8 dB | PASS
+
+Running legacy `test_synth.wav` tonal anchor strictly separately...
+
+Conditions meeting mean Z >= 4.05 and >=50% pass: 13/14
+Saved JSON: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\deepmark\results_deepmark.json
+Saved plots: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\deepmark_benchmark_plot.png, C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\deepmark\deepmark_benchmark_plot.png
+Completed in 102.9s
+
+C:\Users\TechZiz.lk\.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at C:\Users\TechZiz.lk\AppData\Local\Temp\matplotlib-zws7mm4z because there was an issue with the default path (C:\Users\TechZiz.lk\.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+[PASS] Suite run_deepmark_benchmark.py completed successfully in 115.1s
+
+[RUNNING] Suite 3: Neural Speech Enhancement & DSP Attacks (test_speech_enhancement_attack.py)...
+========================================================================
+H07 & H04 SPEECH ENHANCEMENT & MATCHED-FIDELITY ABLATION SUITE
+========================================================================
+Real Speech `test` subset: 12 utterances across 10 unseen speakers, 3 corpora
+Threshold tau = 4.05 (M=6)
+  Matched Embedding SNRs: Hybrid=26.25 dB, cD1=26.48 dB, Time=26.25 dB
+  Clean Watermarked (Baseline)             | Hybrid= 6.16 (12/12) | cD1=99.14 (12/12) | Time=90.55 (12/12) | PASS
+  Spectral Subtraction (Berouti SE)        | Hybrid= 5.70 (11/12) | cD1=28.02 (12/12) | Time=57.41 (12/12) | PASS
+  Wiener Filter (Optimal MMSE)             | Hybrid= 6.01 (11/12) | cD1=69.70 (12/12) | Time=77.37 (12/12) | PASS
+  Low-Pass Filter (3.5 kHz Cutoff)         | Hybrid= 6.16 (12/12) | cD1=16.61 (11/12) | Time=61.83 (12/12) | PASS
+  DeepComplexFormantSE (Neural Conv-BiGRU) | Hybrid= 6.13 (12/12) | cD1=99.13 (12/12) | Time=90.63 (12/12) | PASS
+  Meta Demucs DNS64 (Neural SE)            | Hybrid= 5.86 (11/12) | cD1=39.05 (12/12) | Time=35.04 (12/12) | PASS
+  SpeechBrain MetricGAN+ (Neural SE)       | Hybrid= 5.17 (10/12) | cD1=26.86 (12/12) | Time=41.74 (12/12) | PASS
+
+Running legacy `test_synth.wav` tonal anchor strictly separately...
+  [ANCHOR test_synth] Clean Watermarked (Baseline)             -> Hybrid Z=7.79, cD1=23.22, Time=5.16
+  [ANCHOR test_synth] Spectral Subtraction (Berouti SE)        -> Hybrid Z=7.18, cD1=16.84, Time=8.62
+  [ANCHOR test_synth] Wiener Filter (Optimal MMSE)             -> Hybrid Z=8.72, cD1=20.73, Time=15.29
+  [ANCHOR test_synth] Low-Pass Filter (3.5 kHz Cutoff)         -> Hybrid Z=7.77, cD1=5.18, Time=2.22
+  [ANCHOR test_synth] DeepComplexFormantSE (Neural Conv-BiGRU) -> Hybrid Z=7.79, cD1=23.22, Time=5.20
+  [ANCHOR test_synth] Meta Demucs DNS64 (Neural SE)            -> Hybrid Z=2.54, cD1=8.24, Time=6.77
+  [ANCHOR test_synth] SpeechBrain MetricGAN+ (Neural SE)       -> Hybrid Z=7.10, cD1=18.03, Time=4.27
+
+Saved JSON: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\speech_enhancement\results_speech_enhancement.json
+Saved paired audio samples (18 WAVs) under: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\speech_enhancement\audio_samples
+Saved plots: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\speech_enhancement_plot.png, C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\speech_enhancement\speech_enhancement_plot.png
+Completed in 121.8s
+
+C:\Users\TechZiz.lk\.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at C:\Users\TechZiz.lk\AppData\Local\Temp\matplotlib-z6s5ntmj because there was an issue with the default path (C:\Users\TechZiz.lk\.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+[PASS] Suite test_speech_enhancement_attack.py completed successfully in 140.6s
+
+[RUNNING] Suite 4: Adversarial Overwriting & Dispute Arbiter (test_overwriting_attack.py)...
+================================================================================
+SECUREAUDIO TRACE: ADVERSARIAL OVERWRITING BENCHMARK (AAAI-26 PARADIGM)
+================================================================================
+Calibrated Multi-Domain Threshold: tau = 4.05
+
+Host Audio: test_synth.wav (5.00s @ 16000Hz)
+Alice Key (Masked): Ali***26 [SHA-256: 21d48ead]
+Bob Key (Masked):   Bob***26 [SHA-256: a8b4cff7]
+
+[Phase 1] Alice Embeds Primary Watermark: SNR = 32.14 dB, Alice Z = 8.09
+          Alice Genesis Record: Registered at 2026-11-13 14:06:38 UTC (Hash: 444a2080..)
+          Signature Verified:   True (RFC 8032 Ed25519)
+
+[Phase 2] Bob Overwrites Audio: SNR = 28.81 dB (Only 3.33 dB drop)
+          Alice Surviving Z on Overwritten = 7.79 (PASS >= 4.05)
+          Bob Adversarial Z on Overwritten = 8.23 (PASS >= 4.05)
+          Random Intruder Z on Overwritten = 2.42 (REJECTED < 4.05)
+          -> DUAL-WATERMARK COLLISION CONFIRMED! Matched filter alone cannot decide legal ownership.
+          Bob Genesis Record:   Registered at 2026-11-13 14:06:39 UTC (Hash: 8aec7464..)
+          Time Delta:           Bob registered 0.3761s after Alice.
+
+[Phase 3] Cryptographic Dispute Arbitration (Client Verifier - Zero Private Keys):
+  Status:          RESOLVED_BY_CHRONOLOGY
+  Winner:          Alice
+  Alice Valid:     True (AUTHENTICATED_LINEAGE_CHAIN_MATCH: Authority-signed lineage edge binds ancestor (444a2080..) -> derivative (8aec7464..))
+  Bob Valid:       True (DIRECT_ASSET_HASH_MATCH: Record directly binds disputed asset (8aec7464..))
+  Reason:          Dual-watermark collision detected (Z_A=7.79, Z_B=8.23 >= 4.05). Resolved by Verified Genesis Chronology: Alice registered first at 2026-11-13 14:06:38 UTC (0.4s prior to Bob). Full authenticated provenance awarded to Alice.
+  Order Invariance Check: PASS (Swapping claimant order produces identical winner: Alice)
+
+[Phase 4] Security Acceptance Tests (Tamper-Resistance & Hash-Binding):
+  [PASS] Test 4A (Finding C03): Untrusted parent string strictly rejected: UNAUTHENTICATED_PARENT_STRING_REJECTED: Plain caller-supplied parent hash is untrusted; an authority-signed lineage record is required. Disputed: 8aec7464.., Record: 0b91cf67..
+  [PASS] Test 4A2 (Finding C02): Arbiter strictly fails closed for unauthenticated collision.
+  [PASS] Test 4B (Finding C03): Client-side timestamp backdating strictly rejected (Signature Invalid).
+  [PASS] Test 4C: Unauthenticated collision strictly fails closed to 'COLLISION_DETECTED; OWNER_UNRESOLVED'.
+
+Saved canonical results to: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\overwriting\results_overwriting.json
+================================================================================
+OVERWRITING ATTACK & ARBITER BENCHMARK COMPLETED SUCCESSFULLY
+================================================================================
+
+[PASS] Suite test_overwriting_attack.py completed successfully in 3.9s
+
+[RUNNING] Suite 5: Out-of-Sample Statistical Calibration & FWER Validation (test_statistical_calibration.py)...
+========================================================================
+H08 STATISTICAL CALIBRATION & OUT-OF-SAMPLE FWER VALIDATION
+========================================================================
+Calibration pool (`train`): 15 utterances across 12 speakers
+Validation pool (`val+test`): 36 utterances across 21 speakers
+
+[1/4] Precomputing features on Calibration split (`train`)...
+[2/4] Running N_cal = 1200 calibration trials...
+  Calibration complete: selected_tau = 4.05 (cal FP=0/1200, copula_FWER=0.00020)
+
+[3/4] Running N_val = 5,400 untouched Validation negative trials (`val+test`)...
+  Validation FWER @ legacy tau=3.45: 10/5400 = 0.00185 (95% CI [0.00101, 0.00341])
+  Validation FWER @ calibrated tau=4.05: 1/5400 = 0.00019 (clean=1/2700, wrong_key=0/2700, 95% CI [0.00003, 0.00105])
+
+[4/4] Evaluating Positive TPR / ROC / DET on untouched validation clips (Clean, Pitch+1, Pitch-1, AWGN 20dB)...
+  Positive `clean       `: TPR=35/36 (97.2%), mean_Z=6.72, min_Z=3.60
+  Positive `pitch_plus1 `: TPR=29/36 (80.6%), mean_Z=5.08, min_Z=2.60
+  Positive `pitch_minus1`: TPR=30/36 (83.3%), mean_Z=4.98, min_Z=2.75
+  Positive `awgn_20db   `: TPR=13/36 (36.1%), mean_Z=3.77, min_Z=1.32
+
+========================================================================
+VERDICT: Calibrated M=6 threshold tau=4.05 achieved FWER=1/5400 (0.000185, 95% Wilson CI [0.000033, 0.001048]) on untouched real speech vs legacy tau=3.45 (10/5400 = 0.00185); overall ROC-AUC=0.99199, EER=3.477%.
+Saved JSON report: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\calibration\statistical_calibration_report.json
+Saved plots: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\test_calibration_plot.png, C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\calibration\roc_det_curves.png
+Completed in 559.9s
+========================================================================
+
+C:\Users\TechZiz.lk\.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at C:\Users\TechZiz.lk\AppData\Local\Temp\matplotlib-t80xygbx because there was an issue with the default path (C:\Users\TechZiz.lk\.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+[PASS] Suite test_statistical_calibration.py completed successfully in 572.9s
+
+[RUNNING] Suite 6: Three-Role Covertness, Keyed Detector & Arbiter Evaluation (evaluate_classifier.py)...
+========================================================================
+H06 & H04 THREE-ROLE EVALUATION (PASSIVE PROBE vs KEYED vs ARBITER)
+========================================================================
+Splits verified speaker/recording-disjoint: train=84, val=30, test=60
+[1/4] Building real-speech clean + watermarked test pairs (N=120 test, N=60 val, N=168 train)...
+[2/4] Role 1: Evaluating Passive Unkeyed ResNet-18 Covertness Probes...
+[3/4] Role 2: Evaluating Keyed Matched-Filter Affirmative Detector on EXACT SAME 120 test clips...
+[4/4] Role 3: Evaluating Provenance Arbiter Collision Resolution on held-out real speech...
+  Passive Legacy ResNet-18 vs Hybrid : Acc=50.00%, AUC=0.5094 (FP by corpus: {})
+  Adversarial Fine-Tuned Probe vs Hyb: Acc=46.67%, AUC=0.4775 (val AUC=0.5567)
+  Passive ResNet-18 vs Time (0.075)  : Acc=50.83%, AUC=0.6078
+  Keyed Matched-Filter (Exact same X): Acc=98.33%, TPR=96.67%, FPR=0.00%, AUC=1.00000
+  Provenance Arbiter Collision Test  : 9/9 (100.0%)
+
+Saved JSON: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\classifier\classifier_evaluation_report.json
+Saved plots: C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\classifier\classifier_confusion_matrices.png, C:\Users\TechZiz.lk\Desktop\secureaudio pro v2.0\outputs\classifier\classifier_roc_curves.png
+Completed in 308.0s
+
+C:\Users\TechZiz.lk\.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at C:\Users\TechZiz.lk\AppData\Local\Temp\matplotlib-bz1glthk because there was an issue with the default path (C:\Users\TechZiz.lk\.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+[PASS] Suite evaluate_classifier.py completed successfully in 341.6s

@@ -1,0 +1,6 @@
+@echo off
+echo Extracting SecureAudio Trace Viva Defense Package...
+powershell -NoProfile -Command "$ProgressPreference = 'SilentlyContinue'; Expand-Archive -Path '%~dp0SecureAudio_Trace_Viva_Defense_Package.zip' -DestinationPath '%~dp0Extracted_Defense_Package' -Force"
+echo Extraction complete! Opening folder...
+start explorer "%~dp0Extracted_Defense_Package"
+pause

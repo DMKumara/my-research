@@ -1,0 +1,42 @@
+{
+  "smoke_test_id": "CLEAN-ZIP-SMOKE-TEST-20261115",
+  "timestamp_utc": "2026-11-20 18:12:21 UTC",
+  "target_archive": "SecureAudio_Pro_v2.0.zip",
+  "target_archive_size_bytes": 225930692,
+  "target_archive_sha256": "e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf",
+  "extracted_entries": 436,
+  "dependencies_verified": {
+    "torch": "2.14.1",
+    "torchaudio": "2.11.0",
+    "speechbrain": "1.1.2",
+    "julius": "0.2.8",
+    "PyWavelets": "1.10.0",
+    "scipy": "1.18.1",
+    "pesq": "0.0.4",
+    "pystoi": "0.4.1",
+    "cryptography": "50.0.0",
+    "filelock": "3.32.3",
+    "pytest": "9.2.0"
+  },
+  "environment_version_note": "Canonical 14 Nov 2026 6-suite benchmark (run_20261114-065856) pinned PyWavelets==1.8.0 and scipy==1.17.0 in requirements_lock.txt; this subsequent clean-ZIP smoke-test host ran PyWavelets==1.10.0 and scipy==1.18.1 with 35/35 pytest and live audio/Demucs verification passing (see README_REPRODUCIBILITY.md Section 2.2).",
+  "sha256sums_targets_verified": "17/17",
+  "real_speech_wavs_verified": "174/174",
+  "expanded_calibration_rows_verified": 36000,
+  "pytest_suite_result": "35/35 PASSED",
+  "validate_environment_passed": true,
+  "viva_live_demo_status": "4_OF_4_FUNCTIONAL_DEMO_STAGES_PASSED",
+  "representative_audio_benchmark": {
+    "clip_id": "ls_3729_3729-6852-0000.wav",
+    "snr_db": 25.42,
+    "pesq_wb": 4.614,
+    "stoi": 0.9989,
+    "z_keyed_clean": 7.77,
+    "z_wrong_key_clean": 1.2,
+    "z_alice_post_overwrite": 7.51,
+    "z_bob_post_overwrite": 7.64,
+    "demucs_dns64_tensors_loaded": 48,
+    "all_checks_passed": true
+  },
+  "execution_seconds": 61.68,
+  "status": "PASSED"
+}

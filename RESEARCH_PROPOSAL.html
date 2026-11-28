@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SecureAudio Trace - Academic Research Proposal</title>
+    <!-- MathJax 3 for crisp LaTeX mathematical equation rendering (Addresses Finding H07) -->
+    <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+      },
+      svg: {
+        fontCache: 'global'
+      }
+    };
+    </script>
+    <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <!-- Mermaid for Vector Diagrams (Addresses Finding H07) -->
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        if (typeof mermaid !== 'undefined') {
+            mermaid.initialize({
+                startOnLoad: true,
+                theme: 'neutral',
+                flowchart: { useMaxWidth: true, htmlLabels: true, curve: 'basis' }
+            });
+        }
+    });
+    </script>
+    <style>
+        @page {
+            size: A4;
+            margin: 16mm 14mm 16mm 14mm;
+            @bottom-right {
+                content: "Page " counter(page) " of " counter(pages);
+            }
+        }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            font-size: 11.0pt;
+            line-height: 1.55;
+            color: #1a202c;
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 12px;
+        }
+        @media print {
+            body {
+                max-width: 100%;
+                width: 100%;
+                margin: 0;
+                padding: 0;
+            }
+        }
+        h1 {
+            color: #1a365d;
+            font-size: 19pt;
+            border-bottom: 2px solid #2b6cb0;
+            padding-bottom: 8px;
+            margin-top: 22px;
+            letter-spacing: -0.3px;
+        }
+        h2 {
+            color: #2b6cb0;
+            font-size: 14pt;
+            border-bottom: 1.5px solid #e2e8f0;
+            padding-bottom: 6px;
+            margin-top: 22px;
+            page-break-after: avoid;
+        }
+        h3 {
+            color: #2d3748;
+            font-size: 12pt;
+            margin-top: 16px;
+            page-break-after: avoid;
+        }
+        h4 {
+            color: #4a5568;
+            font-size: 11pt;
+            margin-top: 12px;
+            page-break-after: avoid;
+        }
+        table {
+            width: 100%;
+            max-width: 100%;
+            table-layout: auto;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 9.8pt;
+            line-height: 1.40;
+            page-break-inside: auto;
+            break-inside: auto;
+        }
+        thead {
+            display: table-header-group;
+        }
+        tbody {
+            display: table-row-group;
+        }
+        tr {
+            page-break-inside: avoid;
+            break-inside: avoid;
+            page-break-after: auto;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 5px 6.5px;
+            text-align: left;
+            vertical-align: top;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
+        th {
+            background-color: #ebf8ff;
+            color: #1a365d;
+            font-weight: 600;
+            font-size: 9.8pt;
+            white-space: normal;
+        }
+        table code {
+            font-size: 9.2pt;
+            padding: 0 2px;
+            overflow-wrap: break-word;
+            word-break: normal;
+        }
+        tr:nth-child(even) {
+            background-color: #f7fafc;
+        }
+        code {
+            background-color: #edf2f7;
+            padding: 1px 4px;
+            border-radius: 3px;
+            font-family: 'Consolas', 'Cascadia Code', monospace;
+            font-size: 9.2pt;
+            color: #805ad5;
+            overflow-wrap: break-word;
+            word-break: normal;
+            white-space: normal;
+        }
+        pre {
+            background-color: #1a202c;
+            color: #f7fafc;
+            padding: 10px 12px;
+            border-radius: 6px;
+            overflow-x: hidden;
+            white-space: pre-wrap;
+            word-break: break-word;
+            font-family: 'Consolas', monospace;
+            font-size: 9.2pt;
+            line-height: 1.45;
+        }
+        blockquote {
+            border-left: 4px solid #3182ce;
+            margin: 16px 0;
+            padding: 10px 16px;
+            background-color: #ebf8ff;
+            color: #2b6cb0;
+            border-radius: 0 4px 4px 0;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #e2e8f0;
+            margin: 22px 0;
+        }
+        /* High-Contrast Equation & Diagram Styling (Finding H07) */
+        .math-display, .MathJax_Display {
+            margin: 14px 0 !important;
+            padding: 8px 12px !important;
+            background-color: #f8fafc !important;
+            border-radius: 4px !important;
+            border-left: 3px solid #2b6cb0 !important;
+            color: #1a365d !important;
+        }
+        .mermaid {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            padding: 16px;
+            margin: 16px 0;
+            text-align: center;
+        }
+        div.toc {
+            background-color: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-left: 4px solid #2b6cb0;
+            border-radius: 6px;
+            padding: 10px 18px;
+            margin: 12px 0 18px 0;
+            font-size: 9pt;
+            line-height: 1.45;
+        }
+        div.toc ul {
+            margin: 3px 0;
+            padding-left: 18px;
+        }
+        div.toc li {
+            margin: 2px 0;
+        }
+        div.toc a {
+            color: #1e3a8a;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="academic-research-proposal">Academic Research Proposal</h1>
+<h1 id="secureaudio-trace-for-reliable-audio-ownership-verification-against-watermark-overwriting-and-neural-speech-enhancement-attacks"><strong>SecureAudio Trace for Reliable Audio Ownership Verification Against Watermark Overwriting and Neural Speech Enhancement Attacks</strong></h1>
+<hr />
+<h3 id="proposal-metadata-institutional-classification-approved-academic-research-proposal"><strong>Proposal Metadata &amp; Institutional Classification (Approved Academic Research Proposal)</strong></h3>
+<ul>
+<li><strong>Document Classification:</strong> Academic Research Proposal (Pre-Execution Research Design, Problem Formulation, Methodology &amp; Work Plan)</li>
+<li><strong>Companion Final Dissertation Deliverable:</strong> For the completed empirical results, per-sample tables, and final 7-chapter dissertation analysis (<code>run_<wbr>20261114-065856</code>), see <code>Final_<wbr>Research_<wbr>Report.pdf</code> (<code>Final_<wbr>Research_<wbr>Report.docx</code>).</li>
+<li><strong>Proposed Research Title:</strong> SecureAudio Trace for Reliable Audio Ownership Verification Against Watermark Overwriting and Neural Speech Enhancement Attacks</li>
+<li><strong>Short Identifier:</strong> SecureAudio Trace (<code>v2.3-QA5</code> Proposal Specification — Approved Final Viva Submission Freeze, <code>18 November 2026</code>)</li>
+<li><strong>Candidate Details:</strong> <strong>M. I. Ahamed</strong> (<code>Registration No:<wbr> SEU/<wbr>IS/<wbr>20/<wbr>BS/<wbr>084</code>, <code>Index No:<wbr> BSCS-2020-084</code>, Final Year B.Sc. (Hons.) in Computer Science Candidate — <em>Approved Final Submission</em>)</li>
+<li><strong>Academic Supervision:</strong> <strong>Dr. M. A. M. Mohamed</strong> (Senior Lecturer in Computer Science, Department of Computer Science, Faculty of Applied Sciences, SEUSL) &amp; <strong>Dr. A. L. Hanees</strong> (Head, Department of Computer Science, SEUSL) — <em>Approved for Final Honours Viva</em></li>
+<li><strong>Academic Level:</strong> Final Year Undergraduate Honours Research Proposal (<code>Academic Year:<wbr> 2026/<wbr>2027</code>)</li>
+<li><strong>Discipline:</strong> Computer Science / Information Security / Multimedia Forensics &amp; Signal Processing</li>
+<li><strong>Institutional Department:</strong> Department of Computer Science, Faculty of Applied Sciences, South Eastern University of Sri Lanka (SEUSL), Sammanthurai, Sri Lanka</li>
+<li><strong>Primary Focus Areas:</strong> Digital Audio Provenance, Cryptographic Spread-Spectrum Watermarking, Wavelet-DCT Subband Anchoring, Neural Denoiser Survival, Transactional Dispute Arbitration</li>
+</ul>
+<hr />
+<h2 id="1-introduction-research-background">1. Introduction &amp; Research Background</h2>
+<h3 id="11-context-and-motivation">1.1 Context and Motivation</h3>
+<p>Zero-shot voice cloning, diffusion-based text-to-audio synthesis (e.g., AudioLDM, Tango), and neural audio codecs (e.g., EnCodec, SoundStream) allow adversaries to synthesize convincing human speech from reference clips as short as three seconds. Passive forensic detectors—such as spectral artifact classifiers and phase consistency checks—generalize poorly across unseen vocoders and lossy compression pipelines. Consequently, <strong>proactive audio watermarking</strong>, which embeds a cryptographically verifiable signature into the host audio before publication, is essential for reliable audio ownership verification.</p>
+<h3 id="12-critical-vulnerabilities-in-existing-watermarking-paradigms">1.2 Critical Vulnerabilities in Existing Watermarking Paradigms</h3>
+<p>Recent literature identifies three structural weaknesses in current state-of-the-art (SOTA) neural audio watermarking systems (such as AudioSeal and WavMark):
+1. <strong>Adversarial Overwriting Attacks (Yao et al., AAAI-26):</strong> Unkeyed neural watermarkers embed into a shared latent space. When a secondary attacker embeds a new watermark over already-watermarked audio, the original watermark is overwritten (<i>BER &rarr; 50%</i>).
+2. <strong>Neural Speech Enhancement Removal (Gomez et al., IEEE TMM 2026):</strong> Pretrained neural speech enhancement (SE) models treat high-frequency additive watermarks as background noise and strip them while preserving speech intelligibility.
+3. <strong>Lack of Cryptographic Key Binding (Kerckhoffs's Principle):</strong> Relying on secret network weights rather than a user-held cryptographic secret key leaves provenance vulnerable once model checkpoints or APIs are exposed.</p>
+<hr />
+<h2 id="2-problem-statement-research-questions-hypotheses">2. Problem Statement, Research Questions &amp; Hypotheses</h2>
+<h3 id="21-formal-problem-statement">2.1 Formal Problem Statement</h3>
+<p>Given a clean host speech waveform <i>x &isin; <b>R</b><sup>N</sup></i> sampled at <i>F<sub>s</sub> = 16 kHz</i> and an owner's secret key <i>K<sub>A</sub></i>, we seek an embedding operator <i><i>E</i>(x, K<sub>A</sub>) &rarr; x<sub>w</sub></i> and a keyed verification operator <i><i>V</i>(x<sub>s</sub>, K)</i> that simultaneously satisfy:
+1. <strong>Perceptual Transparency:</strong> <i>PESQ(x, x<sub>w</sub>) &ge; 4.50</i> and <i>STOI(x, x<sub>w</sub>) &ge; 0.990</i> on target speech.
+2. <strong>Statistical Key Separation under Bounded Overwriting:</strong> For independent keys <i>K<sub>A</sub> &ne; K<sub>B</sub></i>, expected cross-correlation is near zero (<i><b>E</b>[&rho;<sub>AB</sub>] &asymp; 0</i> with finite-sample variance <i>Var(&rho;) &asymp; 1/M</i>), allowing <i>K<sub>A</sub></i> to remain detectable after bounded overwriting by <i>K<sub>B</sub></i>.
+3. <strong>Formant-Corridor Survival under Neural Speech Enhancement:</strong> Embedding within vocal formant subbands (<i>1000--2000 Hz</i>) preserves watermark detectability after passage through classical and neural speech denoisers.
+4. <strong>Multi-Hypothesis Family-Wise Error Rate (FWER) Control:</strong> Across <i>M = 6</i> joint detection hypotheses (DWT-DCT plus 5 pitch-shift hypotheses), the calibrated decision threshold <i>&tau;</i> controls false-positive rate below <i>0.1%</i> (<i>&alpha;<sub>FWER</sub> &le; 0.001</i>).</p>
+<h3 id="22-research-questions-rqs-hypotheses">2.2 Research Questions (RQs) &amp; Hypotheses</h3>
+<ul>
+<li><strong>RQ1 (Statistical Key Separation under Bounded Overwriting):</strong> Can PBKDF2-HMAC-SHA256 counter-mode sequences embedded in wavelet-DCT subbands preserve the primary watermark under bounded secondary overwriting (<i>K=1..5</i> attackers) and resolve chronological priority via a local Ed25519 + SQLite WAL provenance ledger?</li>
+<li><strong>RQ2 (Formant-Aligned Denoising Survivability):</strong> Does anchoring watermark energy in Stage-2 Level-4 <code>db4</code> <code>cD3+cD2</code> formant subbands (<code>1000–4000 Hz</code>) and Stage-1 log-frequency formant bins (<code>400–3392 Hz</code>) survive both classical DSP filters and pretrained external neural speech enhancers (<code>Meta Demucs DNS64</code>, <code>SpeechBrain MetricGAN+</code>)?</li>
+<li><strong>RQ3 (Quality–Detection Pareto Trade-Off):</strong> What embedding strength <i>&alpha;</i> selected on a speaker-disjoint validation split balances perceptual fidelity (<i>PESQ, STOI, SNR</i>) and calibrated detection (<i>Z<sub>max</sub> &ge; &tau;</i>) on held-out multilingual human speech?</li>
+<li><strong>RQ4 (Passive Covertness vs. Keyed Verification):</strong> Can the proposed keyed matched-filter detector achieve high discrimination while unkeyed passive STFT ResNet-18 steganalysis probes remain near random chance (<i>AUC &asymp; 0.50</i>)?</li>
+</ul>
+<hr />
+<h2 id="3-aims-and-specific-objectives">3. Aims and Specific Objectives</h2>
+<h3 id="primary-aim">Primary Aim</h3>
+<p>To design, implement, and empirically evaluate <strong>SecureAudio Trace</strong>, a key-dependent hybrid audio watermarking and local provenance arbitration framework resilient to bounded overwriting and tested neural speech enhancement transformations.</p>
+<h3 id="specific-objectives">Specific Objectives</h3>
+<ol>
+<li><strong>Design the Dual-Domain Watermarking Engine (<code>watermark_<wbr>engine.py</code>, <code>crypto_<wbr>prf.py</code>):</strong> Implement domain-separated PBKDF2-HMAC-SHA256 (<code>10,<wbr>000</code> iterations, <code>dklen=<wbr>64</code>-byte / <code>512</code>-bit derived key output; effective security bounded by user passphrase entropy) followed by a custom HMAC-SHA256 counter-based pseudorandom bitstream expansion (<code>Block_<wbr>i =<wbr> HMAC-SHA256(K_<wbr>derived,<wbr> Nonce || uint32_<wbr>be(i))</code>, starting at counter <code>0</code>), Stage-1 <code>BPO=<wbr>12</code> log-frequency pitch synchronization (<i>&plusmn; 2</i> semitones), and Stage-2 Level-4 <code>db4</code> DWT (<code>cD3</code> <code>90%</code> + weighted <code>cD2</code> <code>55%</code>) + Type-II DCT embedding.</li>
+<li><strong>Build the Crash-Safe Local Provenance Authority (<code>authority_<wbr>service.py</code>, <code>crypto_<wbr>provenance.py</code>):</strong> Implement an ACID SQLite WAL + <code>FileLock</code> hash-chain ledger with RFC 8032 Ed25519 signatures and owner key pinning to identify the earliest verified local registrant during overwriting collisions.</li>
+<li><strong>Curate a Speaker-Disjoint Multi-Corpus Human Speech Dataset (<code>N =<wbr> 174</code> Clips, <code>41</code> Speakers):</strong> Partition <code>OpenSLR SLR12 LibriSpeech test-clean</code> (<code>96</code>), <code>OpenSLR SLR30 Sinhala</code> (<code>48</code>), and <code>CMU ARCTIC</code> (<code>30</code>) into speaker-disjoint <code>train</code> (<code>84</code>), <code>val</code> (<code>30</code>), and held-out <code>test</code> (<code>60</code>) splits.</li>
+<li><strong>Execute Six Pre-Registered Reproducible Benchmark Suites:</strong></li>
+<li><strong>Suite 1 (<code>test_<wbr>quality_<wbr>sweep.py</code>):</strong> Validation Pareto sweep (<i>&alpha; &isin; [0.005, 0.020]</i>) on <code>val</code> (<code>N=<wbr>30</code>) and per-clip quality/detection audit on held-out <code>test</code> (<code>N=<wbr>60</code>).</li>
+<li><strong>Suite 2 (<code>run_<wbr>deepmark_<wbr>benchmark.py</code>):</strong> 14-condition IEEE Access DeepMark benchmark on <code>N=<wbr>15</code> held-out clips (<code>14 x 15 =<wbr> 210</code> trials), reporting both condition-mean and per-clip pass rates.</li>
+<li><strong>Suite 3 (<code>test_<wbr>speech_<wbr>enhancement_<wbr>attack.py</code>):</strong> Evaluation across 1 clean reference and 6 transformations (<code>Berouti</code>, <code>Wiener</code>, <code>LPF 3.5k</code>, <code>DeepComplexFormantSE</code>, frozen <code>Meta Demucs DNS64</code>, and frozen <code>SpeechBrain MetricGAN+</code>) on <code>N=<wbr>12</code> held-out clips.</li>
+<li><strong>Suite 4 (<code>test_<wbr>overwriting_<wbr>attack.py</code>):</strong> Single and repeated overwriting (<i>K=1..5</i>), varied attacker strengths (<i>&alpha;<sub>Bob</sub> &isin; [0.010, 0.050]</i>), 100-key adversarial search, and <code>9/<wbr>9</code> arbiter collision tests.</li>
+<li><strong>Suite 5 (<code>test_<wbr>statistical_<wbr>calibration.py</code>):</strong> Out-of-sample <i>M=6</i> threshold calibration on <code>train</code> (<code>N=<wbr>1,<wbr>200</code>) and held-out false-positive validation on <code>36</code> stratified clips (<code>N=<wbr>5,<wbr>400</code> primary and <code>N=<wbr>18,<wbr>000</code> repeated-trial expansion) and all <code>90</code> held-out clips (<code>N=<wbr>9,<wbr>000</code> and <code>N=<wbr>18,<wbr>000</code> repeated trials), reporting Wilson, utterance-cluster, and speaker-cluster 95% CIs.</li>
+<li><strong>Suite 6 (<code>evaluate_<wbr>classifier.py</code>):</strong> Three-role comparison (Passive ResNet-18 probe vs. Keyed Matched Filter vs. Provenance Arbiter) on <code>N=<wbr>120</code> held-out test clips.</li>
+</ol>
+<hr />
+<h2 id="4-proposed-methodology-system-architecture">4. Proposed Methodology &amp; System Architecture</h2>
+<div class="system-diagram-container" style="text-align: center; margin: 20px 0; overflow-x: auto;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" width="100%" height="260" style="background:#ffffff; font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <defs>
+    <filter id="shadow1" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow1" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4a5568" />
+    </marker>
+  </defs>
+
+  <!-- Title Banner -->
+  <rect x="20" y="10" width="840" height="35" rx="6" fill="#1a365d"/>
+  <text x="440" y="33" fill="#ffffff" font-size="14" font-weight="bold" text-anchor="middle">FIGURE 1: SPEECH WATERMARKING THREAT MODEL &amp; VULNERABILITY TAXONOMY</text>
+
+  <!-- Host Audio Box -->
+  <g filter="url(#shadow1)">
+    <rect x="25" y="70" width="170" height="60" rx="8" fill="#ebf8ff" stroke="#3182ce" stroke-width="2"/>
+    <text x="110" y="96" fill="#2b6cb0" font-size="13" font-weight="bold" text-anchor="middle">Voice Audio Asset</text>
+    <text x="110" y="115" fill="#4a5568" font-size="11" text-anchor="middle">16 kHz PCM Speech</text>
+  </g>
+
+  <!-- Embedding Box -->
+  <g filter="url(#shadow1)">
+    <rect x="245" y="70" width="180" height="60" rx="8" fill="#e6fffa" stroke="#319795" stroke-width="2"/>
+    <text x="335" y="96" fill="#234e52" font-size="13" font-weight="bold" text-anchor="middle">Watermark Embedding</text>
+    <text x="335" y="115" fill="#4a5568" font-size="11" text-anchor="middle">Secret Key + PRF Mod</text>
+  </g>
+
+  <!-- Distribution Channel -->
+  <g filter="url(#shadow1)">
+    <rect x="475" y="70" width="190" height="60" rx="8" fill="#fffaf0" stroke="#dd6b20" stroke-width="2"/>
+    <text x="570" y="96" fill="#7b341e" font-size="13" font-weight="bold" text-anchor="middle">Adversarial Channel</text>
+    <text x="570" y="115" fill="#4a5568" font-size="11" text-anchor="middle">Untrusted Transmission</text>
+  </g>
+
+  <!-- Arrows Top -->
+  <line x1="195" y1="100" x2="243" y2="100" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow1)"/>
+  <line x1="425" y1="100" x2="473" y2="100" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow1)"/>
+
+  <!-- Three Threat Branches -->
+  <path d="M 665 100 L 710 100 L 710 75 L 725 75" fill="none" stroke="#e53e3e" stroke-width="2" marker-end="url(#arrow1)"/>
+  <path d="M 665 100 L 725 100" fill="none" stroke="#e53e3e" stroke-width="2" marker-end="url(#arrow1)"/>
+  <path d="M 665 100 L 710 100 L 710 195 L 245 195" fill="none" stroke="#e53e3e" stroke-width="2" marker-end="url(#arrow1)"/>
+
+  <!-- Vulnerability 1: Overwriting Attack -->
+  <g filter="url(#shadow1)">
+    <rect x="730" y="50" width="135" height="42" rx="6" fill="#fff5f5" stroke="#e53e3e" stroke-width="1.5"/>
+    <text x="797" y="68" fill="#9b2c2c" font-size="11" font-weight="bold" text-anchor="middle">V1: Overwriting</text>
+    <text x="797" y="83" fill="#742a2a" font-size="9.5" text-anchor="middle">AAAI-26 Ambiguity</text>
+  </g>
+
+  <!-- Vulnerability 2: Neural Denoising -->
+  <g filter="url(#shadow1)">
+    <rect x="730" y="102" width="135" height="42" rx="6" fill="#fff5f5" stroke="#e53e3e" stroke-width="1.5"/>
+    <text x="797" y="120" fill="#9b2c2c" font-size="11" font-weight="bold" text-anchor="middle">V2: Neural SE</text>
+    <text x="797" y="135" fill="#742a2a" font-size="9.5" text-anchor="middle">IEEE TMM Stripping</text>
+  </g>
+
+  <!-- Vulnerability 3: Phase Desynchronization -->
+  <g filter="url(#shadow1)">
+    <rect x="25" y="175" width="220" height="42" rx="6" fill="#fff5f5" stroke="#e53e3e" stroke-width="1.5"/>
+    <text x="135" y="193" fill="#9b2c2c" font-size="11" font-weight="bold" text-anchor="middle">V3: Desynchronization Attack</text>
+    <text x="135" y="208" fill="#742a2a" font-size="9.5" text-anchor="middle">Pitch-shift &amp; Time-stretch Jitter</text>
+  </g>
+
+  <!-- Proposed Defense Box -->
+  <g filter="url(#shadow1)">
+    <rect x="260" y="165" width="600" height="60" rx="8" fill="#f0fff4" stroke="#38a169" stroke-width="2"/>
+    <text x="560" y="188" fill="#22543d" font-size="12" font-weight="bold" text-anchor="middle">SecureAudio Trace Dual-Layer Defense Formulation</text>
+    <text x="560" y="208" fill="#276749" font-size="11" text-anchor="middle">Stage-1 STFT + Level-4 db4 DWT (cD3+cD2)  +  RFC 8032 Ed25519 Authority Arbiter</text>
+  </g>
+</svg></div>
+<hr />
+<h2 id="5-research-schedule-resources-expected-deliverables">5. Research Schedule, Resources &amp; Expected Deliverables</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Phase / Milestone</th>
+<th style="text-align: center;">Schedule Window</th>
+<th style="text-align: left;">Planned &amp; Executed Deliverables</th>
+<th style="text-align: center;">Status (As of 18 Nov 2026 Freeze)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Phase 1: Proposal &amp; Formulation</strong></td>
+<td style="text-align: center;">Jun – Jul 2026</td>
+<td style="text-align: left;">Literature review, threat model, mathematical formulation, and proposal approval (<code>RESEARCH_<wbr>PROPOSAL.pdf</code>)</td>
+<td style="text-align: center;"><strong>COMPLETED</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Phase 2: Core Engine &amp; PKI Ledger</strong></td>
+<td style="text-align: center;">Aug – Sep 2026</td>
+<td style="text-align: left;"><code>watermark_<wbr>engine.py</code>, <code>crypto_<wbr>prf.py</code>, <code>authority_<wbr>service.py</code>, <code>crypto_<wbr>provenance.py</code>, and security regression suite</td>
+<td style="text-align: center;"><strong>COMPLETED</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Phase 3: Benchmarking &amp; Dissertation</strong></td>
+<td style="text-align: center;">Oct – 15 Nov 2026</td>
+<td style="text-align: left;"><code>174</code>-clip dataset, 6 benchmark suites (<code>run_<wbr>20261114-065856</code>), <code>35/<wbr>35</code> <code>pytest</code> verification, and <code>Final_<wbr>Research_<wbr>Report.pdf</code></td>
+<td style="text-align: center;"><strong>COMPLETED</strong></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Phase 4: Viva Defense &amp; Extensions</strong></td>
+<td style="text-align: center;">Late Nov 2026 – Feb 2027</td>
+<td style="text-align: left;">Final Honours Viva examination, external RFC 3161 TSA federation, and IEEE journal/conference submission</td>
+<td style="text-align: center;"><strong>PLANNED / IN PROGRESS</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="key-references">Key References</h3>
+<ol>
+<li><strong>L. Yao, C. Huang, S. Wang, et al.,</strong> <em>"Yours or Mine? Overwriting Attacks Against Neural Audio Watermarking,"</em> in <strong>Proc. The 40th AAAI Conference on Artificial Intelligence (AAAI-26)</strong>, 2026, doi: <code>10.1609/<wbr>aaai.v40i33.39997</code>, URL: <code>https:<wbr>/<wbr>/<wbr>ojs.aaai.org/<wbr>index.php/<wbr>AAAI/<wbr>article/<wbr>view/<wbr>39997</code>.</li>
+<li><strong>A. M. Gomez, J. M. Martín-Doñas, and A. M. Peinado,</strong> <em>"Exploiting Neural Speech Enhancement Models to Undermine Voice Watermarking,"</em> <strong>IEEE Transactions on Multimedia</strong>, 2026 (Accepted publication; author software/dataset releases: <code>https:<wbr>/<wbr>/<wbr>gitlab.com/<wbr>amgg/<wbr>speech-watermark-identification-and-attacks</code> and <code>https:<wbr>/<wbr>/<wbr>zenodo.org/<wbr>records/<wbr>19954829</code>; final volume/page numbers pending publisher assignment).</li>
+<li><strong>S. Kovačević, E. Nešović, K. Pavlović, P. Nedić, and I. Djurović,</strong> <em>"DeepMark Benchmark: Redefining Audio Watermarking Robustness,"</em> <strong>IEEE Access</strong>, vol. 14, pp. 62031–62044, 2026, doi: <code>10.1109/<wbr>ACCESS.2026.3685903</code>, URL: <code>https:<wbr>/<wbr>/<wbr>dblp.org/<wbr>rec/<wbr>journals/<wbr>access/<wbr>KovacevicNPND26.html</code>.</li>
+<li><strong>R. S. Roman et al.,</strong> <em>"Proactive Detection of Voice Cloning with Localized Watermarking (AudioSeal),"</em> in <strong>Proc. ICML</strong>, 2024.</li>
+<li><strong>G. Chen et al.,</strong> <em>"WavMark: Watermarking for Audio Generation,"</em> in <strong>Proc. Interspeech</strong>, 2024.</li>
+</ol>
+</body>
+</html>

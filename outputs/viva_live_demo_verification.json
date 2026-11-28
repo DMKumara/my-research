@@ -1,0 +1,49 @@
+{
+  "demo_status": "4_OF_4_FUNCTIONAL_DEMO_STAGES_PASSED",
+  "functional_stages_passed": "4/4",
+  "perceptual_quality_target_met": false,
+  "quality_target_note": "4/4 functional demo stages passed (embed, keyed detect, wrong-key reject, overwrite/arbiter); demo_clean_speech.wav STOI=0.9476 is below the >=0.990 speech-intelligibility target (functional success does not imply perceptual acceptance). See high_fidelity_speech_illustration for a held-out clip meeting PESQ>=4.50 and STOI>=0.990.",
+  "source_audio": "demo_clean_speech.wav",
+  "operating_point": {
+    "alpha": 0.01,
+    "calibrated_tau": 4.05,
+    "hypotheses_m": 6
+  },
+  "step1_embedding": {
+    "owner": "Alice",
+    "snr_db": 31.372,
+    "pesq_wb": 4.632,
+    "stoi": 0.9476,
+    "perceptual_quality_target_met": false
+  },
+  "step2_matching_key_detection": {
+    "key": "Alice",
+    "z_max": 8.509,
+    "verified": true
+  },
+  "step3_wrong_key_rejection": {
+    "key": "Eve_Imposter",
+    "z_max": 1.065,
+    "verified": false
+  },
+  "step4_overwriting_and_arbitration": {
+    "post_overwrite_snr_db": 29.694,
+    "alice_surviving_z": 8.399,
+    "bob_overwrite_z": 8.21,
+    "winner": "Alice",
+    "status": "RESOLVED_BY_CHRONOLOGY",
+    "resolution_scope": "EARLIEST_VERIFIED_LOCAL_REGISTRANT_ONLY_NOT_STATUTORY_LEGAL_TITLE",
+    "reason": "Dual-watermark collision detected (Z_A=8.40, Z_B=8.21 >= 4.05). Resolved by Verified Genesis Chronology: Alice is the earliest verified local registrant at 2026-11-15 10:11:39 UTC (0.1s prior to Bob). Laboratory provenance priority resolved to earliest verified local registrant (Alice; does not by itself establish statutory legal copyright title without accredited external RFC 3161 TSA and KYC).",
+    "isolated_ephemeral_authority": true
+  },
+  "high_fidelity_speech_illustration": {
+    "source_audio": "data/real_speech_corpus/librispeech_test_clean/ls_3729_3729-6852-0000.wav",
+    "snr_db": 23.805,
+    "pesq_wb": 4.6074,
+    "stoi": 0.9984,
+    "z_max": 8.296,
+    "verified": true,
+    "perceptual_quality_target_met": true
+  },
+  "elapsed_seconds": 0.981
+}

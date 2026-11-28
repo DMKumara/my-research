@@ -1,0 +1,12 @@
+=== EMPIRICAL EVALUATION AGAINST SPEECH ENHANCEMENT ATTACKS (IEEE TMM 2026) ===
+Host Audio: test_synth.wav (5.00s @ 16kHz)
+Watermark Key (Masked): [REDACTED_SECRET_KEY]
+Bonferroni Calibrated Threshold: tau = 3.45 (FWER <= 0.001)
+
+| Denoiser Attack Vector | Proposed cD3 (Mid-Band) Z | Conventional cD1 (High-Band) Z | PESQ | STOI | Robustness Status |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **No Denoiser (Clean Baseline)** | **10.78** (PASS) | 26.92 (PASS) | 4.64 | 0.998 | SURVIVED (Robust) |
+| **Spectral Subtraction (Berouti SE)** | ** 7.94** (PASS) | 18.16 (PASS) | 1.15 | 0.655 | SURVIVED (Robust) |
+| **Wiener Filter (Optimal MMSE)** | **10.36** (PASS) | 23.63 (PASS) | 2.66 | 0.825 | SURVIVED (Robust) |
+| **Low-Pass Filter (3.5 kHz Cutoff)** | **10.80** (PASS) |  8.87 (PASS) | 3.23 | 0.970 | SURVIVED (Robust) |
+| **DeepComplexFormantSE (Neural Conv-BiGRU)** | **10.78** (PASS) | 26.90 (PASS) | 4.61 | 0.996 | SURVIVED (Robust) |

@@ -1,0 +1,28 @@
+# ==============================================================================
+# SecureAudio Trace: Master Requirements Specification
+# ==============================================================================
+
+# Core Deep Learning & Tensor Operations
+torch>=2.0.0
+torchaudio>=2.0.0
+torchvision>=0.15.0
+
+# Wavelet & Digital Signal Processing (DWT-DCT Watermarking Core Engine)
+PyWavelets>=1.4.1
+scipy>=1.10.0
+numpy>=1.24.0
+
+# Perceptual Speech Quality & Intelligibility Metrics (ITU-T P.862 PESQ & STOI)
+pesq>=0.0.4
+pystoi>=0.3.3
+
+# Audio I/O & Media Processing
+soundfile>=0.12.1
+pydub>=0.25.1
+
+# Cryptographic Provenance & Digital Signatures (RFC 8032 Ed25519 PKI)
+cryptography>=41.0.0
+
+# Interactive GUI & Visualization
+gradio>=4.0.0
+matplotlib>=3.7.0

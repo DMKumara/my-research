@@ -1,0 +1,38 @@
+{
+  "manifest_title": "SecureAudio Trace: Source-Paired Demo Audio Manifest",
+  "generation_timestamp_iso": "2026-11-03 09:19:26 UTC",
+  "source_reference_audio": "test_synth.wav",
+  "sample_rate_hz": 16000,
+  "duration_seconds": 5.0,
+  "sample_count": 80000,
+  "watermarking_domain": "Hybrid DWT-DCT (db4 wavelet, level 3, cD3 mid-frequency band)",
+  "watermark_strength_alpha": 0.01,
+  "demo_clean_speech": {
+    "filename": "demo_clean_speech.wav",
+    "sha256": "5f9475f3cca81067a86ee9ea087ede74d3da89a81671efdc36a629c8751634bb",
+    "status": "UNWATERMARKED_CLEAN_SOURCE"
+  },
+  "demo_alice_watermarked": {
+    "filename": "demo_alice_watermarked.wav",
+    "sha256": "cfdc4363157ca10811e64ccffeba50f0dacaa7a9840556c08b3d5af2f3a69a66",
+    "claimed_owner": "Alice",
+    "masked_key": "SEUSL@****",
+    "measured_snr_db": 40.62,
+    "pearson_correlation": 0.99996,
+    "alice_z_score": 8.87,
+    "status": "AUTHENTIC_PRIMARY_WATERMARK"
+  },
+  "demo_bob_overwritten": {
+    "filename": "demo_bob_overwritten.wav",
+    "sha256": "f6f9e355968b6d23320ce00c5a8e7fa6b7ad90f0b44caa41c1dc84901e34b925",
+    "claimed_owner": "Bob (Adversarial Overwriter)",
+    "masked_key": "Bob_Adversary_****",
+    "measured_snr_db": 37.51,
+    "pearson_correlation": 0.99991,
+    "alice_surviving_z_score": 8.95,
+    "bob_z_score": 12.66,
+    "unrelated_key_z_score": -0.37,
+    "status": "COLLISION_COEXISTENCE_VERIFIED"
+  },
+  "pairing_verification_verdict": "VERIFIED_SOURCE_PAIRED"
+}

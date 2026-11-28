@@ -1,0 +1,38 @@
+{
+  "benchmark_run_id": "RUN-OVERWRITE-1793698405-84f8f1fd",
+  "code_sha256": "794d741db0d654898919b8c9502511e1beacdc838fa80bc221c6ff2a7a113159",
+  "authority_public_key_fingerprint": "173dacf0985ecf8f63007103c64a18349a3ae7d2b6a73088fb778b86c1f00a4a",
+  "calibrated_threshold": 3.45,
+  "clean_audio": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\test_synth.wav",
+  "alice_key_masked": "[REDACTED_SECRET_KEY]",
+  "bob_key_masked": "[REDACTED_SECRET_KEY]",
+  "primary_watermark": {
+    "claimant": "Alice",
+    "snr_db": 40.62,
+    "z_score": 10.78,
+    "audio_sha256": "5622eb7b4d27373bacabf8d380957bae925537e7083ff3bacf6b51ebc1cdb451",
+    "provenance_timestamp": "2026-11-03 09:33:24 UTC",
+    "signature_hex": "8bdcffff16a732cb855eb18f7dd961864ca5a222c0a6d36b7e42af17b672fdc9df1d6c59eab09dea824e4716e36b70e16defa22f35a7554a345fa0d9c29a220a",
+    "signature_valid": true
+  },
+  "overwriting_attack": {
+    "adversary": "Bob",
+    "snr_db": 37.59,
+    "disputed_audio_sha256": "2775380e9d7bb1dfdddfa5f213651659a8b24b83ba29d3feb38de6e2235eb56d",
+    "alice_surviving_z": 10.65,
+    "bob_adversarial_z": 10.29,
+    "random_intruder_z": -0.55,
+    "dual_collision_confirmed": true,
+    "bob_signature_valid": true
+  },
+  "arbitration_outcome": {
+    "winner": "Alice",
+    "status": "RESOLVED_BY_CHRONOLOGY",
+    "reason": "Dual-watermark collision detected (Z_A=10.65, Z_B=10.29 >= 3.45). Resolved by Verified Genesis Chronology: Alice registered first at 2026-11-03 09:33:24 UTC (0.2s prior to Bob). Full authenticated provenance awarded to Alice.",
+    "order_invariance_verified": true,
+    "anti_backdating_verified": true,
+    "unrelated_record_rejected": true,
+    "authenticated_lineage_verified": true
+  },
+  "authority_notice": "Demonstrated using SecureAudio Trace Local Experimental Signing Authority (RFC 8032 Ed25519 PKI)."
+}

@@ -1,0 +1,43 @@
+{
+  "benchmark_run_id": "RUN-OVERWRITE-1794578798-99d2f5bc",
+  "isolated_test_run_id": "RUN-OVERWRITE-1794578798-99d2f5bc",
+  "benchmark_authority_mode": "ISOLATED_EPHEMERAL_AUTHORITY",
+  "code_sha256": "6522bff592842b4e4ff1ce84e725d2e2e456ca8dfccf80ca3b5585e924e47ac8",
+  "authority_public_key_fingerprint": "b1cbbec4010aea5857ace0f8f63f8f5e26611fbf403a668274a9ab7cfd11355b",
+  "calibrated_threshold": 4.05,
+  "clean_audio": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\test_synth.wav",
+  "alice_key_masked": "[REDACTED_SECRET_KEY]",
+  "bob_key_masked": "[REDACTED_SECRET_KEY]",
+  "per_run_artifacts_dir": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\overwriting\\per_run_artifacts\\RUN-OVERWRITE-1794578798-99d2f5bc",
+  "primary_watermark": {
+    "claimant": "Alice",
+    "snr_db": 32.14,
+    "z_score": 8.09,
+    "audio_sha256": "444a2080f13fc3abe570ac8eff22eb2e577a29e86aefdccf29661b2b74511acb",
+    "provenance_timestamp": "2026-11-13 14:06:38 UTC",
+    "signature_hex": "4c0ab8b9904c7814e100bcd068854abdb3d46049ae8ff235cc7726deaab4d13cc9c72780ba319a6e76702d91cbade56c47099b295f19a07daac8165363ca0f02",
+    "signature_valid": true
+  },
+  "overwriting_attack": {
+    "adversary": "Bob",
+    "snr_db": 28.81,
+    "disputed_audio_sha256": "8aec7464953194f2f3959199f8a1aa2d0d8f37eb184dbd1a89a01c6d89445e76",
+    "alice_surviving_z": 7.79,
+    "bob_adversarial_z": 8.23,
+    "random_intruder_z": 2.42,
+    "dual_collision_confirmed": true,
+    "bob_signature_valid": true
+  },
+  "arbitration_outcome": {
+    "winner": "Alice",
+    "status": "RESOLVED_BY_CHRONOLOGY",
+    "reason": "Dual-watermark collision detected (Z_A=7.79, Z_B=8.23 >= 4.05). Resolved by Verified Genesis Chronology: Alice registered first at 2026-11-13 14:06:38 UTC (0.4s prior to Bob). Full authenticated provenance awarded to Alice.",
+    "order_invariance_verified": true,
+    "anti_backdating_verified": true,
+    "unrelated_record_rejected": true,
+    "authenticated_lineage_verified": true
+  },
+  "authority_notice": "Demonstrated using SecureAudio Trace Local Isolated Ephemeral Authority (RFC 8032 Ed25519 PKI).",
+  "per_run_audio_manifest": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\overwriting\\per_run_artifacts\\RUN-OVERWRITE-1794578798-99d2f5bc\\audio_manifest.json",
+  "per_run_public_key": "C:\\Users\\TechZiz.lk\\Desktop\\secureaudio pro v2.0\\outputs\\overwriting\\per_run_artifacts\\RUN-OVERWRITE-1794578798-99d2f5bc\\isolated_authority_public_key.pem"
+}

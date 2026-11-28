@@ -1,0 +1,117 @@
+{
+  "audit_trail_id": "EXPANDED-18K-CALIBRATION-20261115-GENUINE",
+  "parent_benchmark_run_id": "run_20261114-065856",
+  "execution_timestamp_iso": "2026-11-15 12:20:16 UTC",
+  "command": "python scripts/verify_18000_trial_reproduction.py",
+  "reproduction_verifier_command": "python scripts/verify_18000_trial_reproduction.py",
+  "script_path": "scripts/verify_18000_trial_reproduction.py",
+  "score_generation_method": "GENUINE_AUDIO_KEY_COMPUTATION_WATERMARK_ENGINE_SCORE_FROM_FEATURES",
+  "random_seed_copula_and_bootstrap": 20261113,
+  "speaker_cluster_bootstrap_seed": 20261114,
+  "calibrated_threshold_tau": 4.05,
+  "num_hypotheses_m": 6,
+  "sampling_and_trial_design_clarification": "The 18,000-trial validation consists of 18,000 repeated null/wrong-key trials evaluated across the held-out real-speech recordings (NOT 18,000 independent audio recordings). Every Z-score in expanded_18000_raw_trial_decisions.csv.gz is computed deterministically from the real WAV waveforms and SHA-256 trial keys via watermark_engine.precompute_detection_features and score_from_features. Specifically: (1) Phase 3b-1 evaluates 18,000 repeated trials (9,000 clean + 9,000 wrong-key = 250 clean + 250 wrong-key trials per recording) across the 36-recording stratified held-out cohort (val=12 + test=24 across 21 unseen speakers); and (2) Phase 3b-3 evaluates 18,000 repeated trials (9,000 clean + 9,000 wrong-key = 100 clean + 100 wrong-key trials per recording) across all 90 held-out recordings (val=30 + test=60 across 21 unseen speakers).",
+  "raw_per_trial_decisions_artifact": "outputs/calibration/expanded_18000_raw_trial_decisions.csv.gz",
+  "raw_per_trial_decisions_sha256": "4c787b9d38fdaf25f34a888a95655ea049ec8c26d4cab65c8333dac3e7e8794f",
+  "raw_per_trial_rows_total": 36000,
+  "phases": {
+    "phase_3b_1_stratified_36_recordings": {
+      "cohort_id": "stratified_36_recordings",
+      "cohort_description": "36 stratified held-out recordings across val (12 clips) and test (24 clips), 21 unseen speakers, 100% speaker- and recording-disjoint from train calibration split",
+      "num_recordings": 36,
+      "num_speakers": 21,
+      "clean_trials": 9000,
+      "wrong_key_trials": 9000,
+      "total_trials": 18000,
+      "repeated_trials_per_recording": {
+        "clean_trials_per_recording": 250,
+        "wrong_key_trials_per_recording": 250,
+        "total_trials_per_recording": 500
+      },
+      "key_derivation_domains": {
+        "clean": "SHA256('SecureAudioH08::val18k_clean::' + f'{i:06d}')[:16] for i in 0..8999",
+        "wrong_key": "SHA256('SecureAudioH08::val18k_wrong::' + f'{i:06d}')[:16] for i in 0..8999"
+      },
+      "false_positives_at_tau_4_05": 3,
+      "clean_false_positives": 2,
+      "wrong_key_false_positives": 1,
+      "false_positive_trial_indices": [
+        2958,
+        5732,
+        14515
+      ],
+      "false_positive_z_scores": [
+        4.256425,
+        4.105374,
+        4.090234
+      ],
+      "empirical_fwer": 0.00016666666666666666,
+      "wilson_ci_95": [
+        5.6683289334261546e-05,
+        0.0004899477639997735
+      ],
+      "wilson_upper_bound_meets_0_001_target": true,
+      "utterance_cluster_bootstrap_ci_95": [
+        0.0,
+        0.0003888888888888889
+      ],
+      "speaker_cluster_bootstrap_ci_95": [
+        0.0,
+        0.00028571428571428574
+      ],
+      "elapsed_seconds": 298.25
+    },
+    "phase_3b_3_all_90_heldout_recordings": {
+      "cohort_id": "all_90_heldout_recordings",
+      "cohort_description": "All 90 held-out recordings (val=30 + test=60) across 21 unseen speakers, 100% disjoint from train split",
+      "num_recordings": 90,
+      "num_speakers": 21,
+      "clean_trials": 9000,
+      "wrong_key_trials": 9000,
+      "total_trials": 18000,
+      "repeated_trials_per_recording": {
+        "clean_trials_per_recording": 100,
+        "wrong_key_trials_per_recording": 100,
+        "total_trials_per_recording": 200
+      },
+      "key_derivation_domains": {
+        "clean": "SHA256('SecureAudioH08::heldout90_18k_clean::' + f'{i:06d}')[:16] for i in 0..8999",
+        "wrong_key": "SHA256('SecureAudioH08::heldout90_18k_wrong::' + f'{i:06d}')[:16] for i in 0..8999"
+      },
+      "false_positives_at_tau_4_05": 3,
+      "clean_false_positives": 2,
+      "wrong_key_false_positives": 1,
+      "false_positive_trial_indices": [
+        2815,
+        7806,
+        9816
+      ],
+      "false_positive_z_scores": [
+        4.15239,
+        4.620283,
+        4.068783
+      ],
+      "empirical_fwer": 0.00016666666666666666,
+      "wilson_ci_95": [
+        5.6683289334261546e-05,
+        0.0004899477639997735
+      ],
+      "wilson_upper_bound_meets_0_001_target": true,
+      "utterance_cluster_bootstrap_ci_95": [
+        0.0,
+        0.0003888888888888889
+      ],
+      "speaker_cluster_bootstrap_ci_95": [
+        0.0,
+        0.0003488372093023256
+      ],
+      "elapsed_seconds": 331.32
+    }
+  },
+  "source_report_json": "outputs/calibration/statistical_calibration_report.json",
+  "source_report_sha256": "359a9cd4447aead78534120e3794c8d000983da4717dabcf1813358668147659",
+  "execution_log_path": "outputs/calibration/expanded_18000_trial_execution.log",
+  "execution_log_sha256": "cb633108ecf37fbbe00cf98ebb7ad0b40f516c5c2d802d9f4d96dff0464978f6",
+  "parent_full_run_log_path": "outputs/full_benchmark_execution.log",
+  "parent_full_run_log_sha256": "9bbc7ba32877bb76e1e3141b94928fa62782e95900ba2bdf8db560cc036dbe8b"
+}

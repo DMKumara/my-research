@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureAudio Trace - Viva Presentation Deck, Script & Examiner Q&A Guide</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm 18mm 20mm 18mm;
+            @bottom-right {
+                content: counter(page);
+            }
+        }
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: #1e293b;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #fdfdfd;
+        }
+        .no-print {
+            position: sticky;
+            top: 15px;
+            z-index: 1000;
+            background: #0f172a;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .print-btn {
+            background: #10b981;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        h1, h2, h3, h4 {
+            color: #0f172a;
+            font-weight: 700;
+        }
+        h1 {
+            font-size: 2.1rem;
+            border-bottom: 2px solid #0f172a;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 1.45rem;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 6px;
+            margin-top: 36px;
+            color: #1e3a8a;
+        }
+        h3 {
+            font-size: 1.2rem;
+            margin-top: 20px;
+            color: #0d9488;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.92rem;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 9px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #f1f5f9;
+            font-weight: bold;
+        }
+        blockquote {
+            border-left: 4px solid #2563eb;
+            background: #f0f7ff;
+            color: #1e3a8a;
+            padding: 12px 18px;
+            margin: 16px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        code {
+            background: #f1f5f9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+            font-size: 0.88em;
+            color: #be185d;
+        }
+        pre {
+            background: #1e293b;
+            color: #f8fafc;
+            padding: 14px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 0.85rem;
+        }
+        pre code {
+            background: transparent;
+            color: inherit;
+        }
+        @media print {
+            .no-print { display: none !important; }
+            body { padding: 0; background: white; }
+        }
+    </style>
+</head>
+<body>
+    <div class="no-print">
+        <div>
+            <strong>📄 SecureAudio Trace Viva Script & Q&A Defense Guide</strong>
+        </div>
+        <button class="print-btn" onclick="window.print()">🖨️ Download / Print as PDF</button>
+    </div>
+    <h1>Viva Presentation Deck &amp; Defense Script</h1>
+<div style="background-color: #ebf8ff; border-left: 5px solid #2b6cb0; padding: 14px 18px; margin: 18px 0; border-radius: 4px;">
+    <h4 style="color: #2b6cb0; margin-top: 0; margin-bottom: 6px;">Authoritative Viva-Safe Research Statement (15 November 2026 — Canonical Run <code>run_20261114-065856</code>)</h4>
+    <p style="font-style: italic; color: #2d3748; line-height: 1.5; margin-bottom: 0;">
+        "SecureAudio Trace (<code>v2.3-QA5</code>, canonical fresh run <code>run_20261114-065856</code>) is a calibrated cryptographic audio provenance framework evaluated across 174 total clips (41 disjoint speakers across LibriSpeech, OpenSLR SLR30 Sinhala, and CMU ARCTIC: <code>train=84</code>, <code>val=30</code>, and 60 speaker-disjoint held-out test clips), self-contained offline pretrained external speech enhancement models across 3 neural families (all six tested transformation conditions met the mean detection threshold, alongside one clean reference condition: Meta Demucs DNS64 Z=5.86 [11/12 = 91.7%, fail: <code>ls_4507</code>], SpeechBrain MetricGAN+ Z=5.17 [10/12 = 83.3%, fails: <code>ls_4507</code>, <code>sin_6314</code>], DeepComplexFormantSE Z=6.13 [12/12 = 100%]), and crash-safe SQLite-first WAL RFC 8032 Ed25519 authorities. On the held-out N=60 real-speech test split at &alpha; = 0.010 (<code>closed_loop_target_z</code>, vs. Open-Loop 12/30 = 40.0% in like-for-like N=30 val ablation), the <strong>simultaneous 3-criterion joint pass rate is 42/60 = 70.0%</strong> (95% Wilson CI [57.5%, 80.1%]; 18/60 = 30.0% miss &ge;1 strict target: 16/60 PESQ &ge; 4.50 only, 2/60 Z &ge; 4.05 only, 0/60 multiple), with marginal means PESQ = 4.524 (44/60 = 73.3% &ge; 4.50, 59/60 = 98.3% &ge; 4.30), STOI = 0.9976 (60/60 = 100% &ge; 0.99), SNR = 24.96 dB, and keyed detection sub-metric Z_max = 6.58 (58/60 = 96.7% &ge; 4.05). Calibration over N=5,400 held-out evaluations across 36 pooled val+test clips sets &tau; = 4.05 (1/5,400 = 0.0185% FAR, Wilson CI [0.0033%, 0.1048%]); expanded 18,000 repeated key trials on overlapping cohorts (36 &subset; 90 clips, 21 speakers) record 3/18,000 = 0.0167% each (3/36 = 8.33% &amp; 3/90 = 3.33% clips and 3/21 = 14.29% speakers had &ge;1 FP; trial Wilson CI [0.0057%, 0.0490%], utterance CI [0.0000%, 0.0389%], speaker CI [0.0000%, 0.0286%]/[0.0000%, 0.0349%]; external speakers remain open future work). On the 14-condition IEEE DeepMark suite (N=15 clips), 178/210 (84.8%) individual clip trials pass (13/14 condition means &ge; 4.05): 14/15 on 10 conditions, 10/15 on AWGN 25 dB and Pitch &plusmn;1 semitones, and 8/15 (53.3%, mean Z=3.97 FAIL) on AWGN 15 dB."
+    </p>
+</div>
+
+<h2><strong>SecureAudio Trace for Reliable Audio Ownership Verification Against Watermark Overwriting and Neural Speech Enhancement Attacks</strong></h2>
+<ul>
+<li><strong>Candidate:</strong> M. I. Ahamed (<code>Reg. No: SEU/IS/20/BS/084</code>, <code>Index No: BSCS-2020-084</code>)</li>
+<li><strong>Research Supervisor:</strong> Dr. M. A. M. Mohamed (Senior Lecturer in Computer Science, Dept. of Computer Science, SEUSL)</li>
+<li><strong>Head of Department:</strong> Dr. A. L. Hanees (Head, Department of Computer Science, Faculty of Applied Sciences, SEUSL)</li>
+<li><strong>Academic Degree:</strong> Final Year Bachelor of Science Honours in Computer Science (B.Sc. Hons, Academic Year 2026/2027)</li>
+<li><strong>Institutional Department:</strong> Department of Computer Science, Faculty of Applied Sciences, South Eastern University of Sri Lanka (SEUSL)</li>
+<li><strong>Presentation Duration:</strong> 15 – 20 Minutes (+ 10 Minutes Q&amp;A)</li>
+<li><strong>Target Audience:</strong> University Final Year Viva Evaluation Panel, Academic Supervisors, and External Examiners</li>
+</ul>
+<hr />
+<h2>Slide 1: Title Slide (ආරම්භක විනිවිදකය)</h2>
+<pre><code>+---------------------------------------------------------------------------------------------------+
+|                                                                                                   |
+|                                    SECUREAUDIO TRACE                                              |
+|            Reliable Audio Ownership Verification Against Watermark Overwriting                   |
+|                        and Neural Speech Enhancement Attacks                                      |
+|                                                                                                   |
+|             Final Year Undergraduate Honours Research Dissertation Defense                        |
+|        Department of Computer Science, Faculty of Applied Sciences, SEUSL                         |
+|                                                                                                   |
+|   Candidate: M. I. Ahamed (Reg. No: SEU/IS/20/BS/084 | Index No: BSCS-2020-084)                   |
+|   Supervised by: Dr. M. A. M. Mohamed, Senior Lecturer, Department of Computer Science            |
+|   Academic Year: 2026 / 2027                                                                      |
++---------------------------------------------------------------------------------------------------+
+</code></pre>
+<h3>🎙️ Speaker Script (දේශන සටහන):</h3>
+<blockquote>
+<p><strong>English:</strong><br />
+"Good morning, respected members of the evaluation panel, external examiners, and academic staff. I am M. I. Ahamed (Registration No. SEU/IS/20/BS/084), and under the supervision of Dr. M. A. M. Mohamed, I am proud to present my undergraduate honours research titled <strong>'SecureAudio Trace: Reliable Audio Ownership Verification Against Watermark Overwriting and Neural Speech Enhancement Attacks'</strong>."</p>
+<p><strong>Sinhala:</strong><br />
+"ගරු විනිශ්චය මණ්ඩලයේ සභාපතිතුමනි, ආචාර්ය මහාචාර්යවරුනි, මම M. I. Ahamed (SEU/IS/20/BS/084). ආචාර්ය M. A. M. Mohamed මහතාගේ අධීක්ෂණය යටතේ, කෘත්‍රිම බුද්ධිය (AI) මඟින් නිපදවන හඬ ක්ලෝන සහ ශ්‍රව්‍ය ප්‍රහාරයන් හමුවේ ඩිජිටල් ජල සලකුණු හා ලියාපදිංචි ප්‍රමුඛතාවය පරීක්ෂා කිරීම සඳහා මා විසින් නිර්මාණය කරන ලද <strong>SecureAudio Trace</strong> පර්යේෂණ ව්‍යාපෘතිය අද ඉදිරිපත් කරමි."</p>
+</blockquote>
+<hr />
+<h2>Slide 2: Background &amp; Research Motivation (පසුබිම සහ අවශ්‍යතාව)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>The Generative Audio Revolution:</strong> Zero-shot voice cloning, diffusion-based text-to-audio synthesis (AudioLDM, Tango), and neural vocoders can clone human speakers from $&lt; 3\text{ seconds}$ of reference speech.</li>
+<li><strong>Escalating Threat Landscape:</strong> Audio deepfakes fuel identity theft, CEO fraud, political disinformation, and creative copyright infringement.</li>
+<li><strong>The Failure of Passive Forensics:</strong> Traditional passive spectral detectors fail on unseen generative models and suffer severe false-alarm rates after standard compression.</li>
+<li><strong>Proactive Provenance &amp; Bounded Scope:</strong> Proactive watermarking embeds an imperceptible, cryptographically keyed signature into the audio waveform prior to release; signed provenance records support laboratory registration-priority verification, while legal ownership requires independent identity and trusted-time validation.</li>
+</ul>
+<h3>🎙️ Speaker Script:</h3>
+<blockquote>
+<p><strong>English:</strong><br />
+"The democratization of deep generative audio models has created a critical forensic crisis. We can no longer distinguish between genuine human speech and AI-cloned audio through passive listening or traditional spectral detectors. Proactive watermarking provides machine-checkable evidence of watermark presence. Our signed provenance records support laboratory registration-priority verification, but legal ownership needs independent identity and trusted-time validation."</p>
+<p><strong>Sinhala:</strong><br />
+"දැනට පවතින Generative AI මඟින් තත්පර 3 ක ශබ්ද සාම්පලයකින් ඕනෑම අයෙකුගේ කටහඬ ක්ලෝන කළ හැක. සාම්ප්‍රදායික Passive detectors මඟින් මෙය විශ්වාසදායක ලෙස හඳුනාගත නොහැකි බැවින්, Proactive watermarking මඟින් ජල සලකුණක් පවතින බවට යන්ත්‍රයෙන් පරීක්ෂා කළ හැකි සාක්ෂි ලබා දෙයි. අපගේ අත්සන් කරන ලද provenance වාර්තා මඟින් විද්‍යාගාර මට්ටමේ ලියාපදිංචි ප්‍රමුඛතාවය (registration-priority) තහවුරු කරන අතර, නීතිමය හිමිකාරිත්වය සඳහා ස්වාධීන අනන්‍යතා (KYC) සහ බාහිර විශ්වාසදායක කාල මුද්‍රා (trusted-time) සත්‍යාපනය අවශ්‍ය වේ."</p>
+</blockquote>
+<hr />
+<h2>Slide 3: Critical Problem Statement (පර්යේෂණ ගැටලුව)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>The Fatal Flaw of SOTA Neural Watermarking (AudioSeal, WavMark, Timbre):</strong></li>
+<li><strong>Adversarial Overwriting Attacks (AAAI-26):</strong><ul>
+<li>Current models embed signatures into continuous, unkeyed latent spaces.</li>
+<li>An adversary (Bob) simply embeds a secondary watermark on top of Alice’s media.</li>
+<li>Result: Alice’s original watermark is completely extinguished ($\text{BER} \to 50\%$), enabling Bob to hijack ownership with an Attack Success Rate (ASR) of nearly $100\%$.</li>
+</ul>
+</li>
+<li><strong>Neural Speech Enhancement Attacks (IEEE TMM 2026):</strong><ul>
+<li>Deep denoisers (DCCRN, DB-AIAT, Demucs) treat high-frequency additive watermarks as unwanted acoustic background noise, filtering out the watermark while preserving speech clarity.</li>
+</ul>
+</li>
+<li><strong>Violation of Kerckhoffs's Principle:</strong><ul>
+<li>Neural systems rely on obscure neural network weights. Once the model checkpoint or API is accessed, security collapses. True security must rely on a private secret key.</li>
+</ul>
+</li>
+</ul>
+<h3>🎙️ Speaker Script:</h3>
+<blockquote>
+<p><strong>English:</strong><br />
+"Although state-of-the-art models like Meta AI's AudioSeal and WavMark perform well under benign compression, breakthrough papers published this year in AAAI-2026 and IEEE Transactions on Multimedia expose two catastrophic vulnerabilities. First, an adversary can overwrite an existing watermark, destroying the original author's claim. Second, deep speech enhancement denoisers strip the watermark away as background noise. Furthermore, existing models violate Kerckhoffs's principle because they lack cryptographic secret keys."</p>
+<p><strong>Sinhala:</strong><br />
+"Meta සමාගමේ AudioSeal සහ WavMark වැනි ලොව ඉහළම AI Watermarking පද්ධතිවල පවා බරපතල දුර්වලතා දෙකක් මෑතකදී AAAI-26 සහ IEEE TMM 2026 පර්යේෂණ පත්‍රිකා මඟින් පෙන්වා දී තිබේ. ප්‍රහාරකයෙකු තමන්ගේ ජල සලකුණක් උඩින් දැමූ විට මුල් හිමිකරුගේ සලකුණ 100% ක්ම මැකී යයි (Overwriting Attack). එමෙන්ම Neural Speech Denoisers මඟින් ජල සලකුණ සාමාන්‍ය ඝෝෂාවක් ලෙස සලකා ඉවත් කරයි. අපගේ පර්යේෂණය විසඳන්නේ මෙම ප්‍රධාන ගැටලු ද්විත්වයයි."</p>
+</blockquote>
+<hr />
+<h2>Slide 4: Research Questions &amp; Core Hypotheses (පර්යේෂණ ප්‍රශ්න සහ උපකල්පන)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>RQ1 (Statistical Key Separation under Bounded Overwriting):</strong><br />
+<em>Can cryptographic PBKDF2 + counter-mode HMAC-SHA256 sequences produce near-orthogonal subspaces that survive bounded overwriting under transactional Ed25519 provenance?</em><br />
+  $\to$ <strong>Hypothesis 1:</strong> Because $\mathbb{E}[\rho_{AB}] \approx 0$ under independent secure keys (while actual finite-length correlations vary with $\text{Var}(\rho) \approx 1/M$), distinct keys maintain Alice's correlation above the calibrated threshold ($Z_A \ge 4.05$) under empirical bounded attacks ($K=1..5$ and 100-key search).</li>
+<li><strong>RQ2 (External Neural Speech Formant Masking):</strong><br />
+<em>Can embedding in the mid-frequency wavelet detail subband ($cD_3$: $1000 - 2000\text{ Hz}$) survive frozen pretrained neural denoisers?</em><br />
+  $\to$ <strong>Hypothesis 2:</strong> Formant-aligned $cD_3$ embedding forces Demucs DNS64 and MetricGAN+ to retain the watermark while preserving speech intelligibility.</li>
+<li><strong>RQ3 (Perceptual Pareto Optimality):</strong><br />
+<em>What embedding strength $\alpha$ maximizes imperceptibility ($\text{PESQ} \ge 4.50$, $\text{STOI} \ge 0.99$, $\text{SNR} \approx 25\text{ dB}$ on held-out real speech) at calibrated certainty ($Z \ge 4.05$)?</em></li>
+</ul>
+<hr />
+<h2>Slide 5: Research Aims &amp; Objectives (පර්යේෂණ අරමුණු)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Primary Aim:</strong> To design, build, and benchmark <strong>SecureAudio Trace</strong>, an end-to-end multi-domain cryptographic audio watermarking and provenance framework resistant to overwriting and neural speech enhancement attacks.</li>
+<li><strong>Specific Objectives:</strong></li>
+<li>Formulate Stage-1 <code>BPO=12</code> log-frequency STFT synchronization + Stage-2 Level-4 DWT (<code>db4</code>, <code>cD3 90% + cD2 55%</code>) + Type-II DCT time-gated modulation.</li>
+<li>Implement 512-bit (<code>dklen=64</code>B) PBKDF2-HMAC-SHA256 + Counter-Mode HMAC-SHA256 cryptographic key derivation.</li>
+<li>Evaluate 3-role verification ablations (Frozen/Fine-tuned STFT ResNet-18 probes vs. Keyed Matched Filter calibrated at $\tau = 4.05$, $M = 6$).</li>
+<li>Develop a Transactional SQLite WAL + RFC 8032 Ed25519 Dispute Arbiter enforcing registered public-key pinning.</li>
+<li>Benchmark with BPO=12 pitch invariance across all 14 IEEE DeepMark conditions and frozen external Meta Demucs DNS64 / SpeechBrain MetricGAN+ neural denoisers.</li>
+</ul>
+<hr />
+<h2>Slide 6: Literature Review &amp; Critical Gap (සාහිත්‍ය සමාලෝචනය)</h2>
+<h3>Slide Content:</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Framework / Paradigm</th>
+<th style="text-align: center;">Embedding Space</th>
+<th style="text-align: center;">Private Key?</th>
+<th style="text-align: center;">Overwriting Resilience (AAAI-26)</th>
+<th style="text-align: center;">Neural Denoising Resilience (IEEE TMM)</th>
+<th style="text-align: center;">DeepMark Distortion Survival</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>AudioSeal (Meta AI, 2024)</strong></td>
+<td style="text-align: center;">Latent EnCodec</td>
+<td style="text-align: center;">❌ None</td>
+<td style="text-align: center;">❌ Reported vulnerable under Yao et al. (2026) evaluated settings (near-100% ASR)</td>
+<td style="text-align: center;">❌ Severely Degraded</td>
+<td style="text-align: center;">Moderate</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>WavMark (Interspeech, 2024)</strong></td>
+<td style="text-align: center;">Invertible Net</td>
+<td style="text-align: center;">❌ None</td>
+<td style="text-align: center;">❌ Reported vulnerable under Yao et al. (2026) evaluated settings</td>
+<td style="text-align: center;">❌ Severely Degraded</td>
+<td style="text-align: center;">Moderate</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>DeepMark Benchmark (2026)</strong></td>
+<td style="text-align: center;">Survey Benchmark</td>
+<td style="text-align: center;">❌ None</td>
+<td style="text-align: center;">❌ Vulnerable</td>
+<td style="text-align: center;">❌ Vulnerable</td>
+<td style="text-align: center;">Reference Benchmark</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>SecureAudio Trace (Proposed)</strong></td>
+<td style="text-align: center;"><strong>Hybrid DWT-DCT ($cD_3$)</strong></td>
+<td style="text-align: center;">✅ <strong>HMAC-SHA256</strong></td>
+<td style="text-align: center;">🛡️ <strong>Survived ($Z_A = 7.79 \ge 4.05$)</strong></td>
+<td style="text-align: center;">🛡️ <strong>Demucs ($5.86$), MetricGAN+ ($5.17$)</strong></td>
+<td style="text-align: center;">🛡️ <strong>13 / 14 Passed (Incl. Pitch &plusmn;1)</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>The Research Gap:</strong> Prior systems forced a compromise between deep learning capacity and cryptographic security. <strong>SecureAudio Trace</strong> is the first system to unify Kerckhoffs-compliant cryptographic key orthogonality with deep convolutional STFT detection.</p>
+</blockquote>
+<hr />
+<h2>Slide 7: System Architecture: Multi-Domain Embedding Pipeline (ක්‍රමවේදය)</h2>
+<h3>Slide Content:</h3>
+<pre><code>Raw Audio (16 kHz) ---&gt; [Stage 1: BPO=12 Log-Freq STFT Gain (400-3392 Hz)] ---&gt; x_1
+                                                                                     |
+                        [Stage 2: Level-4 db4 DWT] ---&gt; {cA4, cD4, cD3, cD2, cD1} &lt;-+
+                                                             |
+                        Extract cD3 [0.05..0.95] &amp; Weighted cD2 [0..0.55]
+                                                             |
+                                                             v
+Secret Key (K_A) ---&gt; [512-bit PBKDF2 + Counter HMAC] -&gt; [Time-Gated Envelope Type-II DCT]
+                                                             |
+                                                             v
+                                      [IDCT] -&gt; [Level-4 Inverse DWT ('db4')]
+                                                             |
+                                                             v
+                                      Watermarked Audio x_w (Held-out PESQ: 4.524 | Joint: 42/60 = 70.0%)
+</code></pre>
+<h3>🎙️ Speaker Script:</h3>
+<blockquote>
+<p><strong>English:</strong><br />
+"Our embedding pipeline operates across two frequency stages. Stage 1 applies BPO=12 log-frequency STFT magnitude scaling across 400 to 3392 Hz. Stage 2 uses a Level-4 'db4' Discrete Wavelet Transform to isolate the $cD_3$ (1–2 kHz) and energy-weighted $cD_2$ (2–4 kHz) formant bands. Next, orthogonal Type-II DCT modulates the middle 90% of $cD_3$ and lower 55% of $cD_2$ using spectral envelopes and smooth activity gates driven by a 512-bit PBKDF2 + Counter-Mode HMAC-SHA256 sequence."</p>
+<p><strong>Sinhala:</strong><br />
+"අපගේ Embedding ක්‍රියාවලිය අදියර දෙකකින් ක්‍රියාත්මක වේ. පළමුව Stage-1 BPO=12 Log-Frequency STFT synchronization මගින් 400–3392 Hz කලාපය සකසා, දෙවනුව Level-4 'db4' DWT හරහා මිනිස් කටහඬේ ප්‍රධාන Formants පිහිටි $cD_3$ ($1000-2000\text{ Hz}$, 90%) සහ ශක්තිය මත බර කළ $cD_2$ ($2000-4000\text{ Hz}$, 55%) කලාප වෙත Type-II DCT, time-gating සහ 512-bit PBKDF2-HMAC-SHA256 අනුක්‍රමය කාවද්දනු ලැබේ."</p>
+</blockquote>
+<hr />
+<h2>Slide 8: Mathematical Formulation &amp; Statistical Key Separation under Bounded Overwriting (ගණිතමය සූත්‍රකරණය)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Domain-Separated PBKDF2-HMAC-SHA256 + Custom Counter-Based HMAC-SHA256 Bitstream Expansion (64-Byte Derived Key Output; Effective Security Bounded by Passphrase Entropy; Custom Zero-Based Counter Without SP 800-108 Fixed-Input Framing or RFC 5869 Chaining):</strong><br />
+   $$K_{\text{derived}} = \text{PBKDF2-HMAC-SHA256}(K, \text{Tag} \| \eta, 10^4, \text{dklen}=64), \quad \mathcal{B}_i = \text{HMAC-SHA256}(K_{\text{derived}}, \eta \| \text{uint32}_{\text{be}}(i)), \; i=0\dots\lceil M/256\rceil-1$$</li>
+<li><strong>Statistical Key Separation under Bounded Overwriting (H07 / M01):</strong><br />
+   $$\text{For independent secure keys } K_A \neq K_B: \quad \mathbb{E}[\rho_{AB}] \approx 0, \; \text{while finite-sample correlations vary with } \text{Var}(\rho) \approx 1/M$$
+   <em>(The 100-key adversarial search range $[-0.0399, +0.0606]$ with $\min Z_A = 7.31 \ge 4.05$ and bounded $K=1..5$ attacks are empirical observations, not an unconditional universal security proof.)</em></li>
+<li><strong>BPO=12 Pitch-Compensated Unit-Variance Matched Filter ($M=6$):</strong><br />
+   $$Z_{\max} = \max\big(Z_{\text{dct}}, \max_{\Delta s \in \{-2,\dots,+2\}} Z_{\text{sync}}(\Delta s)\big), \quad Z_{\max} \ge \tau = 4.05 \; (\text{Held-out FAR } = 1/5{,}400 = 0.0185\%; \; \text{Expanded } N=18{,}000: \; 3/18{,}000 = 0.0167\% \text{ trial-level rate})$$</li>
+</ul>
+<hr />
+<h2>Slide 9: Keyed Verification vs. Passive AI Probe Ablation (සත්‍යාපන විශ්ලේෂණය)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Three-Role Classifier Evaluation ($N=120$ held-out test clips, $\tau=4.05$):</strong></li>
+<li><strong>Frozen ResNet-18 STFT Probe (Zero-Shot):</strong> $\text{Acc}=50.00\%$, $\text{AUC}=0.5094$ ($\text{TP}=0, \text{TN}=60$) — not detected above chance by the evaluated frozen CNN probe (does not prove universal stealth).</li>
+<li><strong>Fine-Tuned ResNet-18 STFT Probe (3 epochs):</strong> $\text{Acc}=46.67\%$, $\text{AUC}=0.4775$ (val $\text{AUC}=0.5567$, $\text{FP}=16, \text{FN}=48$) — near-chance performance under the evaluated 3-epoch STFT ResNet-18 probe only.</li>
+<li><strong>Unkeyed Time-Domain Energy Baseline:</strong> $\text{Acc}=50.83\%$, $\text{AUC}=0.6078$.</li>
+<li><strong>Calibrated Keyed Matched Filter ($\tau = 4.05, M=6$):</strong> <strong>$\text{Acc}=98.33\%$, $\text{TPR}=96.67\%$, $\text{FPR}=0.00\%$, $\text{F1}=0.9831$, $\text{AUC}=1.00000$</strong> ($\text{TP}=58, \text{TN}=60, \text{FP}=0, \text{FN}=2$).</li>
+<li>🟢 <strong>Authentic Owner:</strong> $Z_{\max} \ge 4.05$ with secret key $K$ (plus optional Ed25519 genesis record). Passive AI probabilities are non-gating diagnostics only.</li>
+</ul>
+<hr />
+<h2>Slide 10: Empirical Result 1: Held-Out Multi-Corpus Quality &amp; Pareto Sweep (තත්ත්ව පරීක්ෂණ)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Validation-Split Operating-Point Selection ($N=30$ <code>val</code> clips, $7$ speakers):</strong> $\alpha = 0.010$ selected on speaker-disjoint <code>val</code> split ($21/30 = 70.0\%$ simultaneous joint pass) before locking held-out <code>test</code> evaluation.</li>
+<li><strong>Held-Out Real Speech Evaluation ($N=60$ test clips, $14$ unseen speakers, $\alpha=0.010, \tau=4.05$):</strong></li>
+<li><strong>Simultaneous 3-Criterion Joint Pass (Primary Outcome, $\text{PESQ}\ge 4.50 \land \text{STOI}\ge 0.99 \land Z\ge 4.05$):</strong> <strong>$42/60 = 70.0\%$</strong> ($95\%$ Wilson CI $[57.5\%, 80.1\%]$; LibriSpeech $26/32 = 81.25\%$, Sinhala SLR30 $11/16 = 68.75\%$, CMU ARCTIC $5/12 = 41.67\%$); <strong>$18/60$ ($30.0\%$) miss $\ge 1$ strict target</strong> ($16$ PESQ-only $[4.2549, 4.4963]$, $2$ Z-only, $0$ multiple).</li>
+<li><strong>Marginal Sub-Metrics:</strong> Mean $\text{PESQ} = 4.524$ ($44/60 = 73.3\% \ge 4.50$), $\text{STOI} = 0.9976$ ($60/60 = 100\% \ge 0.99$), $\text{SNR} = 24.96\text{ dB}$, keyed $Z_{\max} = 6.58$ ($58/60 = 96.7\% \ge 4.05$ detection sub-metric).</li>
+<li><strong>Like-for-Like Operating-Mode Ablation on <code>val</code> ($N=30$ @ $\alpha=0.010$):</strong> Open-Loop Scalar ($1.0\times$) achieves $12/30 = 40.0\%$ joint pass ($\text{SNR}=34.45\text{ dB}, Z=3.63$) vs. Closed-Loop Target-$Z$ $21/30 = 70.0\%$ ($\text{SNR}=27.47\text{ dB}, Z=7.14$).</li>
+<li><strong>Separated Baselines — Equal-SNR (~$26.25\text{ dB}$) vs. Equal-Quality ($\text{PESQ}\ge 4.45$):</strong> At equal SNR (~$26.25\text{ dB}$), Hybrid $cD_3$ keeps $\text{PESQ} = 4.482$ vs. $cD_1$ ($2.262$) and Time-domain ($2.189$); at equal transparent quality ($\text{PESQ}\ge 4.45$), $cD_1$ post-LPF $Z$ collapses to $0.349$ ($0/12$) and Time-domain post-Demucs drops to $7/12 = 58.3\%$.</li>
+</ul>
+<pre><code>[Open-Loop Sweep vs. Closed-Loop @ alpha=0.010: spk01..10 &amp; Anchor test_synth.wav]
+- [Open-Loop]   Alpha = 0.005 : SNR = 40.65 dB | STOI = 0.9994 | PESQ = 4.643 | Z = 2.86
+- [Open-Loop]   Alpha = 0.007 : SNR = 37.73 dB | STOI = 0.9988 | PESQ = 4.643 | Z = 3.79
+- [Open-Loop]   Alpha = 0.010 : SNR = 34.63 dB | STOI = 0.9976 | PESQ = 4.641 | Z = 5.20
+- [Closed-Loop] Alpha = 0.010 : SNR = 30.89 dB | STOI = 0.9945 | PESQ = 4.638 | Z = 7.82  &lt;-- SELECTED OPERATING MODE
+- [Open-Loop]   Alpha = 0.020 : SNR = 28.58 dB | STOI = 0.9906 | PESQ = 4.633 | Z = 9.92
+- [Open-Loop]   Alpha = 0.050 : SNR = 20.49 dB | STOI = 0.9510 | PESQ = 4.585 | Z = 21.02
+- Anchor test_synth.wav (Closed-Loop alpha=0.010): SNR = 33.59 dB | PESQ = 4.637 | STOI = 0.9631 | Z_max = 7.79
+</code></pre>
+<blockquote>
+<p><strong>Conclusion:</strong> Leading with the $42/60$ ($70.0\%$) simultaneous joint pass rate and $30\%$ failure analysis, Closed-Loop Target-$Z$ at $\alpha = 0.010$ improves real-speech validation compliance from $40.0\%$ (Open-Loop) to $70.0\%$ while maintaining $4.524$ mean PESQ-WB.</p>
+</blockquote>
+<hr />
+<h2>Slide 11: Empirical Result 2: IEEE DeepMark Benchmark &amp; BPO=12 Pitch Recovery (ප්‍රහාර 14 හී පරීක්ෂාව)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Tested across all 14 IEEE Access DeepMark conditions on held-out real speech ($N=15$, $11$ speakers, $\tau=4.05$):</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Distortion / Attack</th>
+<th style="text-align: center;">Mean PESQ</th>
+<th style="text-align: center;">Mean STOI</th>
+<th style="text-align: center;">Mean SNR</th>
+<th style="text-align: center;">Mean $Z_{\max}$ (Med)</th>
+<th style="text-align: center;">Passed ($\ge 4.05$)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="text-align: left;"><strong>No Attack (Clean)</strong></td><td style="text-align: center;">4.64</td><td style="text-align: center;">1.000</td><td style="text-align: center;">96.5 dB</td><td style="text-align: center;"><strong>6.27</strong> (7.26)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>AWGN Noise (25 dB)</strong></td><td style="text-align: center;">2.05</td><td style="text-align: center;">0.990</td><td style="text-align: center;">25.0 dB</td><td style="text-align: center;"><strong>5.03</strong> (5.72)</td><td style="text-align: center;">🛡️ 10 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Heavy AWGN Noise (15 dB)</strong></td><td style="text-align: center;">1.26</td><td style="text-align: center;">0.944</td><td style="text-align: center;">15.0 dB</td><td style="text-align: center;"><strong>3.97</strong> (4.27)</td><td style="text-align: center;">⚠️ 8 / 15 FAIL (Mean &lt; 4.05)</td></tr>
+<tr><td style="text-align: left;"><strong>MP3 Compression (192 kbps)</strong></td><td style="text-align: center;">4.50</td><td style="text-align: center;">1.000</td><td style="text-align: center;">24.7 dB</td><td style="text-align: center;"><strong>6.28</strong> (7.28)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>MP3 Compression (128 kbps)</strong></td><td style="text-align: center;">4.50</td><td style="text-align: center;">1.000</td><td style="text-align: center;">24.7 dB</td><td style="text-align: center;"><strong>6.28</strong> (7.28)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Aggressive MP3 (64 kbps)</strong></td><td style="text-align: center;">4.40</td><td style="text-align: center;">1.000</td><td style="text-align: center;">24.3 dB</td><td style="text-align: center;"><strong>6.21</strong> (7.10)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Resampling (16k $\to$ 8k $\to$ 16k)</strong></td><td style="text-align: center;">3.85</td><td style="text-align: center;">0.998</td><td style="text-align: center;">21.2 dB</td><td style="text-align: center;"><strong>6.27</strong> (7.27)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Zero-Phase LPF (4000 Hz)</strong></td><td style="text-align: center;">4.01</td><td style="text-align: center;">0.998</td><td style="text-align: center;">22.0 dB</td><td style="text-align: center;"><strong>6.27</strong> (7.26)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Zero-Phase LPF (3000 Hz)</strong></td><td style="text-align: center;">3.73</td><td style="text-align: center;">0.989</td><td style="text-align: center;">19.5 dB</td><td style="text-align: center;"><strong>6.26</strong> (7.25)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Volume Scaling (0.5x / 1.5x)</strong></td><td style="text-align: center;">4.64</td><td style="text-align: center;">1.000</td><td style="text-align: center;">6.0 dB</td><td style="text-align: center;"><strong>6.27</strong> (7.26)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Dynamic Range Clipping (80%)</strong></td><td style="text-align: center;">4.41</td><td style="text-align: center;">0.998</td><td style="text-align: center;">37.5 dB</td><td style="text-align: center;"><strong>6.29</strong> (7.31)</td><td style="text-align: center;">🛡️ 14 / 15 PASS</td></tr>
+<tr><td style="text-align: left;"><strong>Pitch Shift (+1 Semitone)</strong></td><td style="text-align: center;">1.29</td><td style="text-align: center;">0.847</td><td style="text-align: center;">-1.7 dB</td><td style="text-align: center;"><strong>4.49</strong> (4.69)</td><td style="text-align: center;">🛡️ 10 / 15 PASS (H09!)</td></tr>
+<tr><td style="text-align: left;"><strong>Pitch Shift (-1 Semitone)</strong></td><td style="text-align: center;">1.32</td><td style="text-align: center;">0.859</td><td style="text-align: center;">-1.8 dB</td><td style="text-align: center;"><strong>4.52</strong> (4.78)</td><td style="text-align: center;">🛡️ 10 / 15 PASS (H09!)</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Benchmark Summary (H03 Dual-Level &amp; $14\times 15$ Matrix):</strong> <strong>13 out of 14 conditions PASS ($\text{mean } Z_{\max} \ge 4.05$)</strong> and <strong>$178 / 210$ ($84.8\%$, $95\%$ CI $[79.3\%, 89.0\%]$) individual clip evaluations PASS</strong> across the published $14\times 15$ attack-by-recording matrix on held-out real speech (including both $\pm 1$ semitone pitch shifts at $10/15 = 66.7\%$ with $93.3\%$ exact shift recovery over uncompensated $-0.04 / 0.11$), and <strong>14/14 PASS on <code>test_synth.wav</code></strong> ($\text{AWGN } 15\text{ dB } 4.86$, $\text{Pitch } +1\text{ } 5.80$, $\text{Pitch } -1\text{ } 7.66$).</li>
+</ul>
+<hr />
+<h2>Slide 12: Empirical Result 3: Overwriting Defense &amp; Transactional Arbiter (AAAI-26 සාක්ෂිය)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Experimental Execution (<code>RUN-OVERWRITE-1794637919-9b9a2c63</code>, Isolated Ephemeral Authority):</strong></li>
+<li><strong>Step 1:</strong> Alice embeds clean audio ($\text{SNR} = 32.14\text{ dB}$, $Z_A = 8.09 \ge 4.05$, RFC 8032 Ed25519 signature valid).</li>
+<li><strong>Step 2:</strong> Adversary Bob intercepts Alice's media and applies an overwriting attack ($\text{SNR} = 28.81\text{ dB}$).</li>
+<li><strong>Step 3:</strong> Submitted to the Transactional SQLite WAL Dispute Arbiter.</li>
+<li><strong>Arbiter Empirical Verdict ($\tau = 4.05$):</strong></li>
+<li><strong>Alice's Key Verification:</strong> $Z_A = 7.79 \ge 4.05$ $\implies$ <strong>Alice's signature survived above $\tau=4.05$!</strong></li>
+<li><strong>Bob's Key Verification:</strong> $Z_B = 8.23 \ge 4.05$ $\implies$ Secondary collision detected.</li>
+<li><strong>Random Imposter Key:</strong> $Z_{\text{random}} = 2.42 &lt; 4.05$ $\implies$ Rejected.</li>
+<li><strong>Overwriting Stress Scope (H07):</strong> Survives $K=1..5$ sequential attackers ($Z_A = 7.80 \to 6.95$), $\alpha_{\text{Bob}} \in [0.010, 0.050]$ ($Z_A = 7.79 \to 6.45$), a 100-key adversarial search (worst-case $Z_A = 7.31$), and $12/12$ real speech clips ($11/12 = 91.7\%$ dual collision).</li>
+<li><strong>Outcome (M01):</strong> Genesis chronology ($0.7\text{ s}$ earlier) + Ed25519 key-pinning identify Alice as the earliest verified local registrant (laboratory provenance arbitration); $9/9$ ($100\%$) arbiter collision cases resolved with order invariance, anti-backdating, and tamper rejection verified.</li>
+</ul>
+<hr />
+<h2>Slide 13: Empirical Result 4: External Neural Speech Enhancement Defense (IEEE TMM 2026)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Evaluated Across Classical Filters, Surrogate, &amp; Frozen Pretrained External Neural SE ($N=12$ Real Speech, $10$ Speakers, $\tau=4.05$):</strong></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Speech Enhancer / Attack</th>
+<th style="text-align: center;">Hybrid ($cD_3$) Mean $Z$</th>
+<th style="text-align: center;">Passed ($\ge 4.05$)</th>
+<th style="text-align: center;">PESQ (vs. WM)</th>
+<th style="text-align: center;">STOI (vs. WM)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td style="text-align: left;"><strong>Clean Watermarked (Baseline)</strong></td><td style="text-align: center;"><strong>6.16</strong></td><td style="text-align: center;">12 / 12 (100%)</td><td style="text-align: center;">4.64</td><td style="text-align: center;">1.000</td></tr>
+<tr><td style="text-align: left;"><strong>Spectral Subtraction (Berouti SE)</strong></td><td style="text-align: center;"><strong>5.70</strong></td><td style="text-align: center;">11 / 12 (91.7%)</td><td style="text-align: center;">4.09</td><td style="text-align: center;">0.999</td></tr>
+<tr><td style="text-align: left;"><strong>Optimal Wiener Filter (MMSE)</strong></td><td style="text-align: center;"><strong>6.01</strong></td><td style="text-align: center;">11 / 12 (91.7%)</td><td style="text-align: center;">4.37</td><td style="text-align: center;">1.000</td></tr>
+<tr><td style="text-align: left;"><strong>Low-Pass Filter (3.5 kHz Cutoff)</strong></td><td style="text-align: center;"><strong>6.16</strong></td><td style="text-align: center;">12 / 12 (100%)</td><td style="text-align: center;">3.84</td><td style="text-align: center;">0.994</td></tr>
+<tr><td style="text-align: left;"><strong>DeepComplexFormantSE (Surrogate)</strong></td><td style="text-align: center;"><strong>6.13</strong></td><td style="text-align: center;">12 / 12 (100%)</td><td style="text-align: center;">4.63</td><td style="text-align: center;">1.000</td></tr>
+<tr><td style="text-align: left;"><strong>Meta Demucs DNS64 (External Neural SE)</strong></td><td style="text-align: center;"><strong>5.86</strong></td><td style="text-align: center;">11 / 12 (91.7%)</td><td style="text-align: center;">4.13</td><td style="text-align: center;">0.998</td></tr>
+<tr><td style="text-align: left;"><strong>SpeechBrain MetricGAN+ (External Neural SE)</strong></td><td style="text-align: center;"><strong>5.17</strong></td><td style="text-align: center;">10 / 12 (83.3%)</td><td style="text-align: center;">3.65</td><td style="text-align: center;">0.983</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Separated Equal-SNR vs. Equal-Quality Baselines ($N=12$):</strong> At Equal-SNR (~$26.25\text{ dB}$), Hybrid $cD_3$ preserves $\text{PESQ} = 4.482$, whereas $cD_1$ degrades to $\text{PESQ} = 2.262$ and Time-domain to $\text{PESQ} = 2.189$. At Equal-Quality ($\text{PESQ}\ge 4.45$), $cD_1$ post-LPF $3.5\text{ kHz}$ collapses to $0/12$ ($Z=0.35$) and Time-domain post-Demucs drops to $7/12 = 58.3\%$ vs. Hybrid $12/12$ LPF, $11/12$ Demucs (fail: <code>ls_4507</code>), and $10/12$ MetricGAN+ (fails: <code>ls_4507</code>, <code>sin_6314</code>). ($18$ paired WAV files hashed for inspection.)</li>
+</ul>
+<hr />
+<h2>Slide 14: Demonstration &amp; Functional UI (පද්ධති අතුරුමුහුණත)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>4-Tab Research Workbench Deployed via Gradio 6.x:</strong></li>
+<li><strong>Creator Tab:</strong> SP 800-132 PBKDF2 + custom Counter-Mode HMAC-SHA256 embedding (with un-prefilled password inputs and explicit <code>DEMO-ONLY</code> Viva presets), 3-panel spectrogram diff, transactional SQLite WAL Ed25519 genesis registration, and real-time PESQ/STOI quality scorecard.</li>
+<li><strong>Verifier Tab:</strong> Calibrated BPO=12 pitch-compensated matched filter ($\tau = 4.05$), registered Ed25519 public-key pinning check, and non-gating passive ResNet-18 diagnostic display.</li>
+<li><strong>Metrics Lab Tab:</strong> Open- vs. Closed-Loop $\alpha$ sweeps, 14-condition IEEE DeepMark runner, and frozen external neural SE benchmarking.</li>
+<li><strong>Arbiter Lab &amp; Live Demo Boundary (Functionality Demo Only):</strong> Isolated ephemeral Ed25519 overwriting simulation ensuring zero mutation of persistent local authority PKI logs. The repeatable live demo is explicitly a <strong>functionality demo only</strong> passing <strong>4/4 functional demo stages</strong> on <code>demo_clean_speech.wav</code>, while noting its <code>STOI = 0.9476</code> misses the <code>0.990</code> perceptual target. The separate high-fidelity held-out speech example, <code>ls_3729_3729-6852-0000.wav</code>, achieves <code>PESQ = 4.6074</code>, <code>STOI = 0.9984</code>, <code>Z = 8.296</code>, displayed independently of the $42/60$ ($70.0\%$) test joint pass rate.</li>
+</ul>
+<hr />
+<h2>Slide 15: Key Academic Contributions (පර්යේෂණාත්මක දායකත්වය)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Transactional Overwriting-Resilient Provenance:</strong> Mitigates bounded AAAI-26 overwriting via HMAC-SHA256 statistical key separation + SQLite WAL RFC 8032 Ed25519 key pinning ($9/9 = 100\%$ local dispute resolution).</li>
+<li><strong>External Neural Speech Enhancement Validation:</strong> All six tested transformation conditions met the mean detection threshold ($\ge 4.05$), alongside one clean reference condition, including frozen pretrained Meta Demucs DNS64 ($Z=5.86$, $11/12 = 91.7\%$) and SpeechBrain MetricGAN+ ($Z=5.17$, $10/12 = 83.3\%$) over $N=12$ held-out clips ($10$ speakers).</li>
+<li><strong>Empirical Calibration &amp; Keyed vs. Passive Ablation:</strong> $N=5{,}400$ held-out calibration ($\tau=4.05$, $0.0185\%$ FAR) and separate expanded $N=18{,}000$ repeated key trials on two overlapping held-out cohorts ($36 \subset 90$ recordings, $21$ speakers; $3/18{,}000 = 0.0167\%$: descriptive trial-level $95\%$ Wilson CI $[0.0057\%, 0.0490\%]$ alongside utterance-cluster CI $[0.0000\%, 0.0389\%]$ and speaker-cluster CI $[0.0000\%, 0.0286\%] / [0.0000\%, 0.0349\%]$; not independent recording-level proof, bounded external generalization); keyed detector reaches $\text{AUC}=1.0000$ ($98.33\%$ Acc) while fine-tuned ResNet-18 STFT probes remain near chance ($\text{AUC}=0.4775$).</li>
+<li><strong>BPO=12 Pitch Invariance &amp; 174-Clip Multi-Corpus Validation:</strong> $174$ total clips across the dataset ($41$ speakers across LibriSpeech, Sinhala SLR30, and CMU ARCTIC; $60$ speaker-disjoint held-out test clips with $42/60 = 70.0\%$ simultaneous joint pass); raises DeepMark pass rate to <strong>$13/14$ conditions ($178/210 = 84.8\%$ clip evaluations across the $14\times 15$ matrix)</strong>.</li>
+</ul>
+<hr />
+<h2>Slide 16: Research Implementation Timeline &amp; Milestones (සැලැස්ම)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Phase 1 (Jun – Jul 2026):</strong> Threat modeling, theoretical formalization, and statistical key-separation formulation. <em>(COMPLETED)</em></li>
+<li><strong>Phase 2 (Aug – Sep 2026):</strong> Wavelet-DCT embedding engine, PBKDF2-HMAC-SHA256 PRF, BPO=12 pitch invariance, and transactional SQLite Ed25519 authority. <em>(COMPLETED)</em></li>
+<li><strong>Phase 3 (Oct – 14 Nov 2026):</strong> 174-clip 3-corpus curation ($60$ held-out test clips), Meta Demucs DNS64 &amp; SpeechBrain MetricGAN+ neural SE, N=18,000 repeated-trial calibration, 2,082.56s fresh run (<code>run_20261114-065856</code>), and 35/35 pytest verification passed in the recorded project environment. <em>(COMPLETED)</em></li>
+<li><strong>Phase 4 (Late Nov 2026 – Feb 2027):</strong> Final Viva defense presentation, external RFC 3161 TSA federation, and IEEE journal/conference submission. <em>(PLANNED / IN PROGRESS)</em></li>
+</ul>
+<hr />
+<h2>Slide 17: Empirical Limitations, Per-Clip Failures &amp; Boundaries (සීමාවන් සහ අවදානම්)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Joint Quality + Detection ($N=60$):</strong> $42/60$ ($70.0\%$) joint pass; $18/60$ ($30.0\%$) miss $\ge 1$ target ($16$ PESQ-only $[4.2549, 4.4963]$, $2$ Z-only <code>sin_6314</code>/<code>sin_7183</code>).</li>
+<li><strong>DeepMark Attack Failures ($N=15$):</strong> $178/210$ ($84.8\%$) clip pass ($13/14$ condition means); <code>AWGN 15 dB</code> fails ($8/15 = 53.3\%$, mean $Z=3.97$); <code>Pitch &plusmn;1 st</code> ($10/15 = 66.7\%$ each); <code>ls_4970_4970-29093-0000</code> misses baseline Clean ($Z=2.548 \implies 14/15$).</li>
+<li><strong>External Neural SE ($N=12$):</strong> <code>Demucs DNS64</code> $11/12$ ($91.7\%$, fail: <code>ls_4507</code>); <code>MetricGAN+</code> $10/12$ ($83.3\%$, fails: <code>ls_4507</code>, <code>sin_6314</code>) — model-specific, not universal.</li>
+<li><strong>Null Calibration &amp; Alpha Mode:</strong> $3/18{,}000$ ($0.0167\%$) per overlapping cohort ($36 \subset 90$ clips, $21$ speakers; $3/36 = 8.33\%$ &amp; $3/90 = 3.33\%$ recordings and $3/21 = 14.29\%$ speakers had $\ge 1$ FP; external unseen speakers remain future work); $\alpha=0.010$ Closed-Loop ($21/30$) vs. Open-Loop ($12/30$).</li>
+</ul>
+<hr />
+<h2>Slide 18: Conclusion &amp; Future Research Directions (නිගමනය)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Verified Headline Conclusions (Leading with Joint Pass &amp; Honest Limits):</strong></li>
+<li>Held-out 60-clip multilingual evaluation achieves a <strong>$42/60$ ($70.0\%$) simultaneous joint pass rate</strong> ($18/60 = 30.0\%$ miss $\ge 1$ target: $16$ PESQ, $2$ Z), with marginal means $\text{PESQ} = 4.524$, $\text{STOI} = 0.9976$, $\text{SNR} = 24.96\text{ dB}$, and $58/60$ ($96.7\%$) keyed detection sub-metric at $\tau = 4.05$.</li>
+<li>All six tested speech-enhancement transformation conditions met the mean detection threshold alongside one clean reference condition (Meta Demucs $Z=5.86$, $11/12$; MetricGAN+ $Z=5.17$, $10/12$ on $N=12$ clips), $178/210$ ($84.8\%$) DeepMark clip trials pass ($13/14$ condition means), and AAAI-26 overwriting survives ($Z_A = 7.79, Z_B = 8.23$).</li>
+<li><strong>Future Work:</strong> Testing on new external unseen speakers beyond $21$ held-out corpus speakers, continuous WSOLA pitch-warp search, ECC coding gain for $\le 15\text{ dB}$ AWGN, and external RFC 3161 TSA federation.</li>
+</ul>
+<hr />
+<h2>Slide 19: References &amp; Q&amp;A (ප්‍රශ්නෝත්තර සහ මූලාශ්‍ර)</h2>
+<h3>Slide Content:</h3>
+<ul>
+<li><strong>Key References:</strong></li>
+<li><strong>L. Yao, C. Huang, S. Wang, et al. (AAAI-26, 2026):</strong> <em>"Yours or Mine? Overwriting Attacks Against Neural Audio Watermarking,"</em> Proc. AAAI-26, 2026, doi: <code>10.1609/aaai.v40i33.39997</code> (<code>https://ojs.aaai.org/index.php/AAAI/article/view/39997</code>).</li>
+<li><strong>A. M. Gomez, J. M. Martín-Doñas, and A. M. Peinado (IEEE TMM, 2026):</strong> <em>"Exploiting Neural Speech Enhancement Models to Undermine Voice Watermarking,"</em> IEEE Transactions on Multimedia, 2026 (author software/dataset releases: <code>https://gitlab.com/amgg/speech-watermark-identification-and-attacks</code> and <code>https://zenodo.org/records/19954829</code>; final volume/page numbers pending publisher assignment).</li>
+<li><strong>S. Kovačević, E. Nešović, K. Pavlović, P. Nedić, and I. Djurović (IEEE Access, 2026):</strong> <em>"DeepMark Benchmark: Redefining Audio Watermarking Robustness,"</em> IEEE Access, vol. 14, pp. 62031–62044, 2026, doi: <code>10.1109/ACCESS.2026.3685903</code> (<code>https://dblp.org/rec/journals/access/KovacevicNPND26.html</code>).</li>
+<li><strong>R. S. Roman, et al. (ICML 2024):</strong> <em>"Proactive Detection of Voice Cloning (AudioSeal)."</em></li>
+<li><strong>G. Chen, et al. (Interspeech 2024):</strong> <em>"WavMark: Watermarking for Audio Generation."</em></li>
+</ul>
+<pre><code>========================================================================================
+                                THANK YOU!
+             Questions, Comments, and Examiner Inquiries are Welcome.
+========================================================================================
+</code></pre>
+<h3>🎙️ Speaker Script:</h3>
+<blockquote>
+<p><strong>English:</strong><br />
+"Thank you very much for your time and attention. I am now open to questions, feedback, and discussion from the evaluation panel."</p>
+<p><strong>Sinhala:</strong><br />
+"මගේ ඉදිරිපත් කිරීමට සවන් දුන් ගරු විනිශ්චය මණ්ඩලයට බෙහෙවින්ම ස්තූතියි. ඔබතුමන්ලාගේ ප්‍රශ්න සහ විමසීම් සඳහා මා දැන් සූදානම්."</p>
+</blockquote>
+<hr />
+<h2>🎯 Anticipated Examiner Questions &amp; Model Answers (විභාග මණ්ඩලයෙන් ඇසිය හැකි ප්‍රශ්න සහ පිළිතුරු)</h2>
+<h3>Q1: "Why did you choose the $cD_3$ subband rather than $cA_3$ (Approximation) or $cD_1$?"</h3>
+<ul>
+<li><strong>Answer:</strong><br />
+  "In a 16 kHz sampling system, $cD_1$ spans $4000 - 8000\text{ Hz}$, which is easily stripped by standard telephony downsampling (8 kHz) and low-pass filtering. On the other hand, $cA_3$ spans $0 - 1000\text{ Hz}$, where primary acoustic energy resides; modifying $cA_3$ creates noticeable perceptual distortion and drops PESQ scores. The $cD_3$ subband spans $1000 - 2000\text{ Hz}$, which matches the vowel formant region ($F_1, F_2$). This exploits human psychoacoustic masking while surviving both 8 kHz downsampling and neural speech enhancement filters."</li>
+</ul>
+<h3>Q2: "How does your system prove Alice owned the file first if Bob's watermark is also present?"</h3>
+<ul>
+<li><strong>Answer:</strong><br />
+  "Because distinct PBKDF2 + counter-mode HMAC-SHA256 keys generate statistically near-orthogonal sequences ($\mathbb{E}[\rho_{AB}] \approx 0$, while finite-length sample correlations vary with $\text{Var}(\rho) \approx 1/M$), Bob's overwrite at $28.81\text{ dB}$ SNR ($Z_B = 8.23$) does not erase Alice's signature ($Z_A = 7.79 \ge 4.05$), whereas a random key scores $2.42 &lt; 4.05$. Our Transactional SQLite WAL &amp; RFC 8032 Ed25519 Authority enforces owner-key pinning and verifies Alice's earlier Genesis Record ($0.4\text{ s}$ prior to Bob in isolated run <code>RUN-OVERWRITE-1794637919-9b9a2c63</code>), identifying Alice as the earliest verified local registrant across $9/9$ ($100\%$) collision tests."</li>
+</ul>
+<h3>Q3: "How did you resolve the Pitch-Shifting weakness, and what limitations remain in DeepMark?"</h3>
+<ul>
+<li><strong>Answer:</strong><br />
+  "Raw DWT-DCT coefficients shift across frequency bins under uniform pitch scaling, dropping uncompensated correlation to $-0.04$ and $0.11$. We implemented a BPO=12 discrete semitone search grid with central-band pilot anchoring (taking the max statistic over $M = 6$ candidate hypotheses and recalibrating $\tau = 4.05$ via Copula/Empirical FWER). This improved real-speech survival ($N=15$) to <strong>$10/15$ passing on both $+1$ and $-1$ semitones</strong> (mean $Z = 4.49 / 4.52$, median $4.69 / 4.78$, $93.3\%$ exact shift estimation), bringing DeepMark condition-level pass rate to <strong>$13/14$ conditions</strong> and individual clip-level pass rate across our published $14\times 15$ attack-by-recording matrix to <strong>$178/210$ ($84.8\%$)</strong>. Our remaining failure condition is heavy AWGN at $15\text{ dB}$ ($8/15$ pass, mean $Z = 3.97 &lt; 4.05$), and arbitrary fractional non-grid WSOLA warps remain an open extension."</li>
+</ul>
+<h3>Q4: "Why use Hybrid DWT-DCT ($cD_3$) instead of High-Band ($cD_1$), Time-Domain, or a Fine-Tuned ResNet-18 Classifier?"</h3>
+<ul>
+<li><strong>Answer:</strong><br />
+  "Two quantitative ablations establish why both components are necessary:
+  <ol>
+    <li><strong>Separated Equal-SNR vs. Equal-Quality Baselines ($N=12$):</strong> At Equal-SNR (~$26.25\text{ dB}$), Hybrid $cD_3$ retains transparent speech quality ($\text{PESQ} = 4.482$), whereas $cD_1$ collapses to $\text{PESQ} = 2.262$ and Time-domain drops to $\text{PESQ} = 2.189$. Conversely, at Equal-Quality ($\text{PESQ}\ge 4.45$), $cD_1$ post-LPF $3.5\text{ kHz}$ collapses to $0/12$ ($0\%$, $Z=0.349$) and Time-domain post-Demucs drops to $7/12 = 58.3\%$ vs. Hybrid $12/12$ LPF and $11/12$ Demucs.</li>
+    <li><strong>Three-Role Classifier Ablation ($N=120$ Held-Out Test Clips):</strong> Because low-amplitude $cD_3+cD_2$ embedding introduces minimal STFT distortion, both zero-shot Frozen ResNet-18 ($\text{AUC}=0.5094, \text{Acc}=50.00\%$) and a 3-epoch Fine-Tuned ResNet-18 STFT Probe ($\text{AUC}=0.4775, \text{Acc}=46.67\%$) perform near random guessing under the evaluated passive probes (demonstrating non-detection by these tested STFT ResNet-18 probes rather than claiming complete universal stealth), and an unkeyed Time-domain baseline reaches only $\text{AUC}=0.6078$. In contrast, our Keyed Matched Filter achieves <strong>$\text{Acc}=98.33\%, \text{TPR}=96.67\%, \text{FPR}=0.00\%, \text{AUC}=1.00000$</strong> ($58/60$ TP, $60/60$ TN)."</li>
+  </ol>
+</li>
+</ul>
+<h3>Q5: "Does the formant-band defense still survive real external neural speech enhancement models like Demucs or MetricGAN+?"</h3>
+<ul>
+<li><strong>Answer:</strong><br />
+  "Yes. In addition to classical DSP filters and DeepComplexFormantSE, we packaged two self-contained offline pretrained neural models inside <code>models/external_se/</code> (pinned in <code>outputs/speech_enhancement/external_models_freeze.json</code> and loaded via our standalone offline loader <code>models/external_se/demucs_dns64_offline.py</code> with zero external hub dependency) and evaluated them on $N=12$ held-out natural utterances ($10$ speakers). Meta Demucs DNS64 achieved mean $Z = 5.86$ ($11/12 = 91.7\%$ passing $\tau = 4.05$, $95\%$ Wilson CI $[64.6\%, 98.5\%]$, $\text{PESQ} = 4.13$, $\text{STOI} = 0.998$), and SpeechBrain MetricGAN+ achieved mean $Z = 5.17$ ($10/12 = 83.3\%$ passing, $95\%$ Wilson CI $[55.2\%, 95.3\%]$, $\text{PESQ} = 3.65$, $\text{STOI} = 0.983$). All six tested transformation conditions met the mean detection threshold ($\ge 4.05$), alongside one clean reference condition, with $18$ paired clean/watermarked/enhanced WAV files SHA-256-hashed for listening inspection."</li>
+</ul>
+<h3>Q6: "How did you select $\tau = 4.05$ without overfitting, and how is false-alarm rate controlled under multiple pitch hypotheses ($M=6$)?"</h3>
+<ul>
+<li><strong>Answer:</strong><br />
+  "Because taking the maximum over $M=6$ pitch hypotheses inflates null false positives, we strictly separated calibration ($N=1,200$ null evaluations on $15$ training utterances: Gaussian Copula MC FWER $= 0.00020$, $0/1,200$ FP) from an untouched held-out validation+test set ($N=5,400 = 2,700$ clean + $2,700$ wrong-key trials across $36$ pooled <code>val+test</code> clips from $21$ disjoint speakers: $12$ <code>val</code> clips [$0/1,800 = 0.0000\%$] and $24$ <code>test</code> clips [$1/3,600 = 0.0278\%$]). On that held-out $N=5,400$ benchmark (<code>run_20261114-065856</code>), legacy $\tau = 3.45$ failed with $10/5,400$ ($0.185\%$) false accepts, whereas calibrated $\tau = 4.05$ reduced held-out false acceptance by $10\times$ to a <strong>point estimate of $1/5,400 = 0.0185\%$</strong> ($95\%$ Wilson CI $[0.0033\%, 0.1048\%]$). At $\tau = 4.05$, the separate expanded key-trial validation (<code>EXPANDED-18K-CALIBRATION-20261115-GENUINE</code>) observed <strong>3 false alarms in 18,000 trials ($0.0167\%$) on each of two overlapping held-out recording cohorts ($36 \subset 90$ recordings across $21$ unseen speakers)</strong>. Repeated trials are clustered within $36$ or $90$ recordings; Wilson trial-level intervals ($[0.0057\%, 0.0490\%]$) are descriptive and must be interpreted alongside recording/speaker-cluster analyses ($B=10,000$ empirical 2.5th–97.5th percentile cluster bootstrap: utterance-cluster CI $[0.0000\%, 0.0389\%]$ [<code>seed=20261113</code>], speaker-cluster CI $[0.0000\%, 0.0286\%]$ on $36$ clips and $[0.0000\%, 0.0349\%]$ on $90$ clips [<code>seed=20261114</code>])."</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "generated_at_iso": "2026-11-13 09:44:00 UTC",
+  "torch_version": "2.14.1+cpu",
+  "models": {
+    "Demucs_DNS64": {
+      "provider": "Meta Research (facebookresearch/denoiser)",
+      "variant": "dns64",
+      "sample_rate": 16000,
+      "checkpoint_source": "dns64-a7761ff99a7d5bb6.th",
+      "checkpoint_raw_sha256": "a7761ff99a7d5bb69c16a61b3089469805cf3afd82e128103f0f77e79dfead5f",
+      "frozen_state_dict_path": "models/external_se/meta_denoiser_dns64_state.pt",
+      "frozen_state_dict_sha256": "66a1bdc102d5ca4e0df0fe4b612c78457054f7ce42769389c16f582a34fa9e20",
+      "status": "READY"
+    },
+    "SpeechBrain_MetricGAN_Plus": {
+      "provider": "SpeechBrain (speechbrain/metricgan-plus-voicebank)",
+      "speechbrain_version": "1.1.2",
+      "sample_rate": 16000,
+      "savedir": "models/external_se/metricgan_plus_voicebank",
+      "checkpoint_sha256": {
+        "enhance_model.ckpt": "147bfb866bac8264603546e035bf283370e716ed2f4b7412d308d2bcee88304f"
+      },
+      "status": "READY"
+    }
+  }
+}

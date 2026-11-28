@@ -1,0 +1,66 @@
+{
+  "benchmark_execution_mode": "PRECOMPUTED_AGGREGATION",
+  "execution_timestamp_iso": "2026-11-16 20:37:50 UTC",
+  "total_elapsed_seconds": 1.04,
+  "runtime_environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python_version": "3.13.5",
+    "python_executable": "C:\\Users\\TechZiz.lk\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+  },
+  "critical_package_versions": {
+    "torch": "2.14.1",
+    "torchaudio": "2.11.0",
+    "speechbrain": "1.1.2",
+    "julius": "0.2.8",
+    "pywt": "1.10.0",
+    "pesq": "0.0.4",
+    "pystoi": "0.4.1",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "numpy": "2.5.5",
+    "cryptography": "50.0.0",
+    "filelock": "3.32.3"
+  },
+  "source_code_checksums": {
+    "app.py": "c7a89a98f0b59c1e9c51d5848f1b618eda68203487d8e4d6f4d2694a21ddf999",
+    "authority_service.py": "251163afeac35ed64fa5331a636fdcf2afe6056359447d0fa32ebefea0ffc0e0",
+    "crypto_prf.py": "e36cf57eea4d5b5d7622d67583a8acd25611087fa0196444fdd6a191a40511e7",
+    "crypto_provenance.py": "4becfb65d79ba7756f09c8598b035640b7b9a5bbac3cfa56a31582ad6e74aac3",
+    "neural_denoiser.py": "a14e864715283d2f22208900081a1e13191ed67ed40d354c22c06205ebcf7a65",
+    "watermark_engine.py": "71828d380683410ee86501f0928661483f462941cd7041d9c616a371acba5b70"
+  },
+  "external_checkpoint_checksums": {
+    "clean_best_watermark_model.pt": "01c54d3ae5db64efb464472669b2f2e5fd4c3538027425a6cc83548b72a62ad4",
+    "neural_se_model_checkpoint.pt": "e0f9bb22a607d4fa997f93c46132b8a8894aeb5999151ed2856141db8034d53f",
+    "models/external_se/meta_denoiser_dns64_state.pt": "66a1bdc102d5ca4e0df0fe4b612c78457054f7ce42769389c16f582a34fa9e20",
+    "models/external_se/metricgan_plus_voicebank/enhance_model.ckpt": "147bfb866bac8264603546e035bf283370e716ed2f4b7412d308d2bcee88304f",
+    "models/external_se/metricgan_plus_voicebank/hyperparams.yaml": "7bcc0835243c27f78907de0df27bc5f33d533a675787ab2eff34188404ea225a"
+  },
+  "real_speech_inventory_verification": {
+    "manifest_path": "data/real_speech_manifest.csv",
+    "manifest_sha256": "de357dd0ad8b98f0b5d4699ef6b534c0f7f984c89bda2042160c97539320198d",
+    "manifested_wav_count": 174,
+    "on_disk_wav_count": 174
+  },
+  "output_artifacts_checksums": {
+    "results_quality_sweep.json": "fd885bc2741f6eb33895950606471f9e355a4d249961233dd1f558ef5ef6b730",
+    "results_deepmark.json": "afddc9746413ac17018c5e1bf48383c9cf52cdcfc1129497a0d9c6db68f57c25",
+    "results_speech_enhancement.json": "09246bacd571f208f08c02b9c97166b45f5d9144725a1c490e58685f6d80c015",
+    "results_overwriting.json": "5552b1462c82b06ef4827c91018e503d3ad88285b34d2f60fe50f55ef5f60045",
+    "statistical_calibration_report.json": "359a9cd4447aead78534120e3794c8d000983da4717dabcf1813358668147659",
+    "classifier_evaluation_report.json": "d8e05b16440498aeea52ac3ac29ba88e7d0fb1d1b86acc3f49547a4b983fb891"
+  },
+  "execution_log_path": "outputs/full_benchmark_execution.log",
+  "execution_log_sha256": "9bbc7ba32877bb76e1e3141b94928fa62782e95900ba2bdf8db560cc036dbe8b",
+  "total_benchmarked_rows": 36,
+  "total_classifier_metric_rows": 44,
+  "data_provenance_label": "FRESH_EXECUTION",
+  "status": "PRECOMPUTED_AGGREGATION_VERIFIED",
+  "reexecution_status": "AGGREGATION_ONLY_NOT_REEXECUTED",
+  "manifest_certification_note": "Aggregated precomputed benchmark JSON artifacts without overwriting the fresh full-run manifest.",
+  "aggregation_id": "agg_20261116-203750",
+  "measurement_run_id": "run_20261114-065856",
+  "verified_against_fresh_manifest": true,
+  "preserved_full_run_manifest_path": "outputs/execution_environment_manifest.json",
+  "preserved_full_run_manifest_sha256": "effc315ad5f4d1d0add509fe43a039d54b47548b09a581c5b66c740d8f4222dd"
+}
