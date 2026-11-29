@@ -1,10 +1,10 @@
 {
   "smoke_test_id": "CLEAN-ZIP-SMOKE-TEST-20261115",
-  "timestamp_utc": "2026-11-20 18:12:21 UTC",
+  "timestamp_utc": "2026-11-29 12:35:00 UTC",
   "target_archive": "SecureAudio_Pro_v2.0.zip",
-  "target_archive_size_bytes": 225930692,
-  "target_archive_sha256": "e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf",
-  "extracted_entries": 436,
+  "target_archive_size_bytes": 244267464,
+  "target_archive_sha256": "f1475004f7b0ecfdd69df7b3de8f2d9c55c0c934fc2b0408bc01536b052515aa",
+  "extracted_entries": 465,
   "dependencies_verified": {
     "torch": "2.14.1",
     "torchaudio": "2.11.0",
@@ -37,6 +37,6 @@
     "demucs_dns64_tensors_loaded": 48,
     "all_checks_passed": true
   },
-  "execution_seconds": 61.68,
+  "execution_seconds": 93.57,
   "status": "PASSED"
 }

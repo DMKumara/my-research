@@ -54,3 +54,14 @@ To inspect precomputed verified artifacts without re-running long neural suites:
 ```bash
 python scripts/run_all_benchmarks.py --skip-run
 ```
+
+---
+
+## Final Release Verification & Provenance Status (`v2.3-QA5`)
+
+1. **Statistical Calibration Wording (`app.py`):** All legacy `FWER <= 0.001` guarantee strings and `>99.9% confidence` individual ownership claims are removed. `app.py` reports `Statistical Detection Pass (Z >= 4.05 — not standalone legal ownership proof)` alongside the empirically observed primary held-out false-positive rate `1/5,400 = 0.0185%` (95% Wilson CI `[0.0033%, 0.1048%]`, noting that the upper 95% bound slightly exceeds the nominal `0.1%` target) and separate expanded repeated-key trials (`3/18,000 = 0.0167%`).
+2. **Historical Measurement vs. Final Release Hash Separation:** Original **14 November 2026** canonical measurement-run hashes (`run_20261114-065856`: `app.py = c7a89a98...`, `crypto_prf.py = e36cf57e...`, `watermark_engine.py = 71828d38...`) are archived immutably in `outputs/runs/run_20261114-065856/manifest_full.json` and listed separately from the **20 November 2026** final-release hashes (`app.py = a9a73d7d...`, `crypto_prf.py = 8f55b8d5...`, `watermark_engine.py = cd2c3d6e...`) in `outputs/execution_environment_manifest.json`, `outputs/SHA256SUMS.txt` (`17/17 PASS`), and `FINAL_SUBMISSION_MANIFEST.json`.
+3. **Document Page-Count Alignment:** `RESEARCH_QA_REPORT.pdf` (`95 pages`) and `QA_EXECUTIVE_SUMMARY.pdf` (`5 pages`, explicitly referencing `RESEARCH_QA_REPORT.pdf (95 pages)`) are synchronized identically across workspace root and frozen release archives. The SEUSL-formatted Honours Thesis (`SEUSL_Honours_Thesis_SecureAudio_Trace.docx/.pdf`) is synchronized at `66 pages` (`0` blank pages).
+4. **SciPy Environment Version Difference (`1.17.0` vs. `1.18.1`):** Canonical 6-suite benchmarks (`run_20261114-065856`) and `requirements_lock.txt` used **SciPy `1.17.0`**, whereas clean-ZIP smoke-test validation (`outputs/clean_zip_smoke_test_report.json`) executed on a verification host with **SciPy `1.18.1`**. Cross-version bit-level SHA-256 parity (`e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf`) and `35/35` passing `pytest` tests confirm zero behavioral divergence.
+5. **Single Synchronized Release (`v2.3-QA5`):** Source modules, `outputs/SHA256SUMS.txt` (`17/17 PASS`), `FINAL_SUBMISSION_MANIFEST.json`, all 4 frozen archives in `FINAL_DOWNLOADS/`, and the automated `35/35` `pytest` suite all match the exact `v2.3-QA5` release.
+

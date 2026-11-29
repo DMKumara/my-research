@@ -138,7 +138,7 @@ def process_embedding(audio_path, secret_key, strength, domain):
     if audio_path is None: 
         return None, "", None, None, ""
     if not secret_key: 
-        raise gr.Error("කරුණාකර රහස් යතුරක් (Password) ලබා දෙන්න.")
+        raise gr.Error("Please enter a secret key (password).")
     if secret_key.strip() in DEMO_ONLY_PRESET_KEYS and os.path.basename(str(audio_path)).lower() not in DEMO_AUDIO_BASENAMES:
         raise gr.Error("DEMO ONLY passphrase detected! Prefilled demonstration keys are restricted to DEMO ONLY presets. Please enter a fresh, unique passphrase for non-demo audio.")
     
@@ -181,9 +181,9 @@ def process_embedding(audio_path, secret_key, strength, domain):
         # Dynamic Badges
         pesq_str = f"{pesq_score:.2f} / 4.50" if pesq_score is not None else "N/A (Calculation Error)"
         stoi_str = f"{stoi_score:.4f} / 1.0000" if stoi_score is not None else "N/A (Calculation Error)"
-        pesq_badge = "🌟 විශිෂ්ටයි (Studio Quality - Imperceptible)" if (pesq_score and pesq_score >= 4.2) else ("🟢 හොඳයි (High Quality)" if (pesq_score and pesq_score >= 3.8) else "🟡 මධ්‍යස්ථයි (Fair)")
-        stoi_badge = "🌟 උපරිම පැහැදිලි බව (Crystal Clear)" if (stoi_score and stoi_score >= 0.98) else ("🟢 ඉහළ අවබෝධ්‍යතාවය (High)" if (stoi_score and stoi_score >= 0.90) else "🔴 දුර්වලයි (Degraded)")
-        snr_badge = "🌟 ඉතා පැහැදිලි (High Steganography)" if snr >= 30.0 else ("🟢 සාමාන්‍ය (Acceptable)" if snr >= 20.0 else "🟡 ඝෝෂාකාරී (Noisy)")
+        pesq_badge = "🌟 Excellent (Studio Quality - Imperceptible)" if (pesq_score and pesq_score >= 4.2) else ("🟢 Good (High Quality)" if (pesq_score and pesq_score >= 3.8) else "🟡 Moderate (Fair)")
+        stoi_badge = "🌟 Maximum Clarity (Crystal Clear)" if (stoi_score and stoi_score >= 0.98) else ("🟢 High Intelligibility" if (stoi_score and stoi_score >= 0.90) else "🔴 Degraded")
+        snr_badge = "🌟 Very Clean (High Imperceptibility)" if snr >= 30.0 else ("🟢 Acceptable" if snr >= 20.0 else "🟡 Noisy")
         
         quality_scorecard = f"""
         <div style="background-color: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 14px; margin-bottom: 10px;">
@@ -228,7 +228,7 @@ def process_embedding(audio_path, secret_key, strength, domain):
         
         return session_output_path, quality_scorecard, fig, session_output_path, secret_key
     except Exception as e:
-        raise gr.Error(f"Embedding දෝෂයක්: {str(e)}")
+        raise gr.Error(f"Embedding error: {str(e)}")
 
 # 10. Multi-Domain Correlation Analysis Engine (Wired to Canonical watermark_engine.py)
 def analyze_domains(suspect_np, claimed_key):
@@ -260,7 +260,7 @@ def analyze_domains(suspect_np, claimed_key):
 # 11. Hybrid Multi-Factor Ownership Verification (Verifier Side)
 def process_hybrid_verification(audio_path, claimed_key=""):
     if audio_path is None: 
-        raise gr.Error("කරුණාකර පරීක්ෂා කළ යුතු ශ්‍රව්‍ය ගොනුවක් ලබා දෙන්න.")
+        raise gr.Error("Please provide an audio file to verify.")
     
     try:
         waveform = get_clean_waveform(audio_path)
@@ -297,50 +297,50 @@ def process_hybrid_verification(audio_path, claimed_key=""):
         ai_detected = bool(ai_model_loaded and water_prob >= 0.50)
         
         # 2. Decision Logic (Finding H01, H02, H03, M01 Resolution)
-        masked_claimed_key = cprf.mask_secret_key(claimed_key) if has_key else '(නොමැත)'
+        masked_claimed_key = cprf.mask_secret_key(claimed_key) if has_key else "(None)"
 
         if has_key:
             if key_matched:
-                verdict_badge = f"✅ ජල සළකුණු සහසම්බන්ධතාව තහවුරු විය ({best_domain} කලාපය)"
+                verdict_badge = f"✅ Watermark Correlation Verified ({best_domain} Domain)"
                 card_color = "#27ae60"
                 bg_color = "#eafaf1"
                 verdict_text = (
-                    f"**සංඛ්‍යානමය සහසම්බන්ධතාව තහවුරු විය (Z-score: {z_score:.2f} >= {CALIBRATED_DETECTION_THRESHOLD:.2f}, r: {corr:.4f})!** "
-                    f"`{best_domain}` කලාපයෙන් රහස්‍ය යතුරට අනුරූප සංඥාව සාර්ථකව අනාවරණය විය. "
-                    f"(සටහන: ජල සළකුණක් අනාවරණය වීමෙන් තහවුරු වන්නේ අපේක්ෂිත යතුර සමඟ ඇති සංඛ්‍යානමය සහසම්බන්ධතාවය පමණි; "
-                    f"නීත්‍යානුකූල හිමිකාරිත්වය තහවුරු කිරීම සඳහා වලංගු ගුප්තකේතන ප්‍රවේණි ලේඛනයක් [Cryptographic Genesis Provenance] අවශ්‍ය වේ.)"
+                    f"**Statistical Detection Pass (Z-score: {z_score:.2f} >= {CALIBRATED_DETECTION_THRESHOLD:.2f}, r: {corr:.4f})!** "
+                    f"The signal corresponding to the secret key was detected in the `{best_domain}` domain. "
+                    f"(Note: Watermark detection confirms statistical correlation with the supplied key only; "
+                    f"establishing legal ownership requires a valid Cryptographic Genesis Provenance record and external TSA/KYC.)"
                 )
             else:
                 card_color = "#c0392b"
                 bg_color = "#fdedec"
                 if ai_detected:
-                    verdict_badge = "⛔ ජල සළකුණ අනාවරණය නොවීය / යතුර නොගැලපේ (Key Mismatch)"
+                    verdict_badge = "⛔ Watermark Not Detected / Key Mismatch"
                     verdict_text = (
-                        f"**සහසම්බන්ධතාවක් හමු නොවීය!** බාහිර Passive Steganalysis ස්නිෆර් මඟින් විභව විෂමතාවක් පෙන්වුවද, "
-                        f"ලබාදුන් රහස්‍ය යතුර (`{masked_claimed_key}`) සඳහා සංඛ්‍යානමය සහසම්බන්ධතාවක් වාර්තා නොවීය "
-                        f"(Z-score: {z_score:.2f} < {CALIBRATED_DETECTION_THRESHOLD:.2f}). යතුර වැරදි විය හැක."
+                        f"**No Matching Correlation Found!** Although the advisory Passive Steganalysis Probe flagged a potential spectral anomaly, "
+                        f"no statistical correlation was detected for the supplied secret key (`{masked_claimed_key}`) "
+                        f"(Z-score: {z_score:.2f} < {CALIBRATED_DETECTION_THRESHOLD:.2f}). The key may be incorrect."
                     )
                 else:
-                    verdict_badge = "⛔ සත්‍යාපනය අසාර්ථකයි (Verification Failed)"
+                    verdict_badge = "⛔ Verification Failed (No Key Match)"
                     verdict_text = (
-                        f"**ප්‍රවේශය ප්‍රතික්ෂේපයි!** ලබාදුන් රහස්‍ය යතුර (`{masked_claimed_key}`) මෙම ශ්‍රව්‍ය ගොනුවට "
-                        f"නොගැලපේ (Z-score: {z_score:.2f} < {CALIBRATED_DETECTION_THRESHOLD:.2f}, Correlation: {corr:.5f} - Baseline Noise). "
-                        f"මෙම ශ්‍රව්‍ය ගොනුවේ අදාළ යතුරට අනුරූප ජල සළකුණක් නොමැත."
+                        f"**Verification Rejected!** The supplied secret key (`{masked_claimed_key}`) does not match this audio recording "
+                        f"(Z-score: {z_score:.2f} < {CALIBRATED_DETECTION_THRESHOLD:.2f}, Correlation: {corr:.5f} - Baseline Noise). "
+                        f"No watermark corresponding to this key was detected in the audio file."
                     )
         else:
             if ai_detected:
-                verdict_badge = "ℹ️ විභව සංඥා විෂමතාවක් අනාවරණය විය (Passive Steganalysis Probe)"
+                verdict_badge = "ℹ️ Potential Spectral Anomaly Detected (Passive Steganalysis Probe)"
                 card_color = "#d35400"
                 bg_color = "#fef5e7"
                 verdict_text = (
-                    "බාහිර ස්ටෙගනැලිසිස් ස්නිෆර් මඟින් සැකකටයුතු විෂමතාවක් නිරීක්ෂණය විය (Covertness Probe Score >= 0.50). "
-                    "නියමිත ජල සළකුණු සත්‍යාපනය සඳහා කරුණාකර **අනුරූප රහස්‍ය යතුර (Secret Key)** ඇතුළත් කරන්න."
+                    "The advisory Passive Steganalysis Probe observed a spectral anomaly score >= 0.50. "
+                    "Please enter the corresponding **Secret Key** to perform affirmative keyed watermark verification."
                 )
             else:
-                verdict_badge = "ℹ️ විෂමතාවක් හමු නොවීය (Passive Sniffer: Baseline Clean)"
+                verdict_badge = "ℹ️ No Anomaly Detected (Passive Sniffer: Baseline Clean)"
                 card_color = "#2980b9"
                 bg_color = "#ebf5fb"
-                verdict_text = "බාහිර ස්ටෙගනැලිසිස් ස්නිෆර් මඟින් කිසිදු සංඥා විෂමතාවක් හඳුනාගෙන නොමැත. සත්‍යාපනය සඳහා රහස්‍ය යතුරක් අවශ්‍ය වේ."
+                verdict_text = "No spectral anomaly was flagged by the advisory passive probe. Please supply a secret key for affirmative cryptographic verification."
         
         verdict_html = f"""
         <div style="border-left: 6px solid {card_color}; background-color: {bg_color}; padding: 15px; border-radius: 6px; margin-bottom: 10px;">
@@ -349,16 +349,15 @@ def process_hybrid_verification(audio_path, claimed_key=""):
         </div>
         """
         
-        # 3. Diagnostic Report
         # 3. Diagnostic Report (Masked Key - Fixes H09)
-        masked_claimed_key = cprf.mask_secret_key(claimed_key) if has_key else '(ලබා දී නොමැත)'
+        masked_claimed_key = cprf.mask_secret_key(claimed_key) if has_key else "(Not Provided)"
         key_report = (
-            f"### 🔑 බහු-ක්ෂේත්‍ර ක්‍රිප්ටෝග්‍රැෆික් විශ්ලේෂණය\n"
-            f"- **පරීක්ෂා කළ යතුර:** `{masked_claimed_key}`\n"
-            f"- **හඳුනාගත් ක්ෂේත්‍රය (Best Domain):** `{best_domain}`\n"
-            f"- **උපරිම Pearson Correlation ($r$):** `{corr:.6f}`\n"
+            f"### 🔑 Multi-Domain Cryptographic Analysis\n"
+            f"- **Tested Key:** `{masked_claimed_key}`\n"
+            f"- **Best Detected Domain:** `{best_domain}`\n"
+            f"- **Peak Pearson Correlation ($r$):** `{corr:.6f}`\n"
             f"- **Statistical $Z$-Score:** `{z_score:.2f}` (Calibrated $M=6$ Threshold: $\\ge {CALIBRATED_DETECTION_THRESHOLD:.2f}$; primary held-out FP `1/5,400 = 0.0185%`, 95% Wilson CI `[0.0033%, 0.1048%]`)\n"
-            f"- **සංඛ්‍යානමය හඳුනාගැනීමේ තත්ත්වය:** `{'Statistical Detection Pass (Z >= 4.05 — not standalone legal ownership proof)' if key_matched else ('නොගැලපේ (Baseline Noise, Z < 4.05)' if has_key else 'N/A')}`\n"
+            f"- **Statistical Detection Status:** `{'Statistical Detection Pass (Z >= 4.05 — not standalone legal ownership proof)' if key_matched else ('No Match (Baseline Noise, Z < 4.05)' if has_key else 'N/A')}`\n"
             f"- **DWT-DCT Z-Score:** `{domain_scores['Hybrid DWT-DCT'][1]:.2f}` | **DWT Z-Score:** `{domain_scores['DWT Wavelet'][1]:.2f}` | **Time Z-Score:** `{domain_scores['Time-Domain'][1]:.2f}`"
         )
         
@@ -400,12 +399,12 @@ def process_hybrid_verification(audio_path, claimed_key=""):
         return verdict_html, ai_probs, key_report, fig
         
     except Exception as e:
-        raise gr.Error(f"හිමිකාරිත්වය පරීක්ෂා කිරීමේ දෝෂයක්: {str(e)}")
+        raise gr.Error(f"Ownership verification error: {str(e)}")
 
 # 12. Automated Objective Metrics & Sensitivity Sweep Engine (Tab 3)
 def run_fidelity_benchmark(audio_path, test_key, domain):
     if audio_path is None:
-        raise gr.Error("කරුණාකර පරීක්ෂා කිරීම සඳහා ශ්‍රව්‍ය ගොනුවක් ලබා දෙන්න.")
+        raise gr.Error("Please provide an audio file to benchmark.")
     if not test_key:
         test_key = "SEUSL@2026"
         
@@ -477,7 +476,7 @@ def run_fidelity_benchmark(audio_path, test_key, domain):
         
         # Build Markdown Table
         table_md = (
-            f"### 📋 IEEE ප්‍රමිතිගත සංවේදීතා පරීක්ෂණ දත්ත සටහන ({domain_short})\n\n"
+            f"### 📋 Standardized Objective Sensitivity Sweep Table ({domain_short})\n\n"
             f"| Strength (α) | SNR (dB) | STOI (Intelligibility) | PESQ (ITU-T P.862) | Z-Score (Key Proof) | Perceptual Verdict |\n"
             f"| :---: | :---: | :---: | :---: | :---: | :--- |\n"
         )
@@ -488,18 +487,18 @@ def run_fidelity_benchmark(audio_path, test_key, domain):
             
         table_md += (
             "\n> [!TIP]\n"
-            "> **පර්යේෂණ නිගමනය (Research Recommendation):** ශක්තිය $\\alpha = 0.010$ යනු පර්යේෂණාත්මක Pareto operating point වේ. "
-            "එමඟින් held-out real speech utterances ($N=60$) මත මධ්‍යන්‍ය $PESQ = 4.524$, $STOI = 0.9976$ ($60/60 = 100\\%$ STOI $\\ge 0.99$), "
-            "සහ primary 3-criterion simultaneous joint pass $42/60$ ($70.0\\%$; standalone detection sub-metric $58/60 = 96.7\\%$) ලබා දෙමින් "
-            "calibrated $M=6$ threshold ($\\tau = 4.05$; empirically observed primary held-out FP $1/5{,}400 = 0.0185\\%$, 95% Wilson CI $[0.0033\\%, 0.1048\\%]$ — upper CI slightly above $0.1\\%$ target; "
-            "expanded $2\\times 18{,}000$ repeated key trials on overlapping $36 \\subset 90$ clips: $3/18{,}000 = 0.0167\\%$, utterance-cluster CI $[0.0000\\%, 0.0389\\%]$; not a universal family-wise guarantee) "
-            "යටතේ සංඛ්‍යානමය ජල සලකුණු හඳුනාගැනීම සිදු කරයි (single-clip synthetic `test_synth.wav` anchor results are benchmarked separately)."
+            "> **Research Recommendation:** Strength $\\alpha = 0.010$ is the empirically locked Pareto operating point. "
+            "On held-out real speech utterances ($N=60$), it achieves mean $PESQ = 4.524$, $STOI = 0.9976$ ($60/60 = 100\\%$ STOI $\\ge 0.99$), "
+            "and primary 3-criterion simultaneous joint compliance of $42/60$ ($70.0\\%$; standalone detection sub-metric $58/60 = 96.7\\%$) "
+            "under the calibrated $M=6$ threshold ($\\tau = 4.05$; empirically observed primary held-out FP $1/5{,}400 = 0.0185\\%$, 95% Wilson CI $[0.0033\\%, 0.1048\\%]$ — upper CI slightly above $0.1\\%$ target; "
+            "expanded $2\\times 18{,}000$ repeated key trials on overlapping $36 \\subset 90$ clips: $3/18{,}000 = 0.0167\\%$, utterance-cluster CI $[0.0000\\%, 0.0389\\%]$; not a universal family-wise guarantee; "
+            "single-clip synthetic `test_synth.wav` anchor results are benchmarked separately)."
         )
         
         return fig, table_md
         
     except Exception as e:
-        raise gr.Error(f"මිණුම් විශ්ලේෂණයේ දෝෂයක්: {str(e)}")
+        raise gr.Error(f"Fidelity metrics sweep error: {str(e)}")
 
 # 12.1 DeepMark Attack Primitives (IEEE Access Benchmark Framework)
 def apply_awgn_attack(audio, snr_db):
@@ -559,7 +558,7 @@ def run_deepmark_attack_suite(audio_path, test_key):
         if os.path.exists(default_synth):
             audio_path = default_synth
         else:
-            raise gr.Error("කරුණාකර පරීක්ෂා කිරීම සඳහා ශ්‍රව්‍ය ගොනුවක් ලබා දෙන්න.")
+            raise gr.Error("Please provide an audio file to run the DeepMark benchmark.")
     if not test_key:
         test_key = "SEUSL@2026"
 
@@ -679,24 +678,24 @@ def run_deepmark_attack_suite(audio_path, test_key):
 
         table_md += (
             "\n> [!TIP]\n"
-            "> **පර්යේෂණාත්මක නිගමනය (Key Benchmark Finding):** BPO=12 Log-Frequency Formant Sync + Level-4 cD3/cD2 DWT-DCT එන්ජිම "
-            "calibrated $M=6$ threshold $\\tau = 4.05$ (empirically observed primary held-out FP $1/5{,}400 = 0.0185\\%$, 95% Wilson CI $[0.0033\\%, 0.1048\\%]$; not a universal family-wise guarantee) "
-            "යටතේ held-out real speech ($N=15$) මත DeepMark ප්‍රහාර 14න් 13ක condition-mean ($178/210 = 84.8\\%$ clip-level pass; "
-            "MP3 64–192k, Resample 8k, LPF 3k/4k, Volume, Clip $14/15$ බැගින්, AWGN 25dB සහ **PitchShift +1/-1 semitones** $10/15 = 66.7\\%$ බැගින්) සාර්ථකව හඳුනාගනී. "
-            "තදබල $15\\text{ dB}$ AWGN යටතේ හඳුනාගැනීම අසමත් වේ ($8/15 = 53.3\\%$, mean $Z = 3.97 < 4.05$ FAIL)."
+            "> **Key Benchmark Finding:** The BPO=12 Log-Frequency Formant Sync + Level-4 cD3/cD2 DWT-DCT engine "
+            "at the calibrated $M=6$ threshold $\\tau = 4.05$ (empirically observed primary held-out FP $1/5{,}400 = 0.0185\\%$, 95% Wilson CI $[0.0033\\%, 0.1048\\%]$; not a universal family-wise guarantee) "
+            "passes 13 of 14 DeepMark condition means on held-out real speech ($N=15$; $178/210 = 84.8\\%$ individual clip passes: "
+            "MP3 64–192k, Resample 8k, LPF 3k/4k, Volume, Clip at $14/15$ each; AWGN 25 dB and **PitchShift +1/-1 semitones** at $10/15 = 66.7\\%$ each). "
+            "Under severe $15\\text{ dB}$ AWGN, detection fails the condition mean ($8/15 = 53.3\\%$, mean $Z = 3.97 < 4.05$ FAIL)."
         )
 
         return fig, table_md
 
     except Exception as e:
-        raise gr.Error(f"DeepMark Benchmark දෝෂයක්: {str(e)}")
+        raise gr.Error(f"DeepMark Benchmark error: {str(e)}")
 
 # 13. Overwriting Attack Simulator & Arbiter Engine (Tab 4 - AAAI-26 Integration)
 def simulate_overwriting_attack(audio_path, attacker_key, strength=0.010, domain="Hybrid DWT-DCT"):
     if audio_path is None:
-        raise gr.Error("කරුණාකර ප්‍රහාරය එල්ල කිරීම සඳහා ජල සලකුණු කළ ශ්‍රව්‍ය ගොනුවක් ලබා දෙන්න.")
+        raise gr.Error("Please provide a watermarked audio file to simulate the overwriting attack.")
     if not attacker_key:
-        raise gr.Error("කරුණාකර ප්‍රහාරකයාගේ ව්‍යාජ රහස් යතුර (Attacker Key) ලබා දෙන්න.")
+        raise gr.Error("Please provide an attacker secret key.")
         
     try:
         waveform = get_clean_waveform(audio_path)
@@ -728,17 +727,17 @@ def simulate_overwriting_attack(audio_path, attacker_key, strength=0.010, domain
         
         masked_attacker_key = cprf.mask_secret_key(attacker_key)
         report = (
-            f"⚔️ **Overwriting Attack එක සාර්ථකව අනුකරණය කරන ලදී!**\n\n"
-            f"- **ප්‍රහාරකයාගේ ව්‍යාජ යතුර (Bob's Key):** `{masked_attacker_key}`\n"
-            f"- **භාවිත කළ ප්‍රහාරක ක්ෂේත්‍රය:** `{domain}`\n"
-            f"- **ශ්‍රව්‍ය විකෘතිතා මට්ටම (Distortion):** SNR = `{snr_after:.2f} dB`, STOI = `{stoi_after_str}`, PESQ = `{pesq_after_str}`\n\n"
+            f"⚔️ **Overwriting Attack Simulated Successfully!**\n\n"
+            f"- **Attacker Key (Bob's Key):** `{masked_attacker_key}`\n"
+            f"- **Attack Embedding Domain:** `{domain}`\n"
+            f"- **Acoustic Distortion:** SNR = `{snr_after:.2f} dB`, STOI = `{stoi_after_str}`, PESQ = `{pesq_after_str}`\n\n"
             f"> [!NOTE]\n"
-            "> දැන් මෙම ශ්‍රව්‍ය ගොනුව පහත **හිමිකාරිත්ව බේරුම්කරණය (Arbiter)** වෙත යොමු කර, "
-            "> මුල් හිමිකරු (Alice) ගේ සලකුණ නොනැසී පවතීදැයි පරීක්ෂා කරන්න!"
+            "> Forward this overwritten audio to the **Independent Ownership Arbiter** below "
+            "> to verify whether the original creator's (Alice's) watermark survives the collision."
         )
         return out_overwritten, report, out_overwritten
     except Exception as e:
-        raise gr.Error(f"Overwriting ප්‍රහාරයේ දෝෂයක්: {str(e)}")
+        raise gr.Error(f"Overwriting attack simulation error: {str(e)}")
 
 def arbitrate_ownership(
     disputed_audio_path,
@@ -759,9 +758,9 @@ def arbitrate_ownership(
     - Educational Simulation: clearly labelled synthetic demo of chronological collision resolution.
     """
     if disputed_audio_path is None:
-        raise gr.Error("කරුණාකර ආරවුලට ලක්වූ ශ්‍රව්‍ය ගොනුව (Disputed Audio) ලබා දෙන්න.")
+        raise gr.Error("Please provide the disputed audio file.")
     if not claimant_a_key or not claimant_b_key:
-        raise gr.Error("කරුණාකර හිමිකම් පාන පාර්ශව දෙකෙහිම රහස් යතුරු (Keys A & B) ලබා දෙන්න.")
+        raise gr.Error("Please enter secret keys for both claimants (Keys A and B).")
     if provenance_mode == "Production Dispute Arbitration (Strict Authority Records)":
         if (claimant_a_key.strip() in DEMO_ONLY_PRESET_KEYS or claimant_b_key.strip() in DEMO_ONLY_PRESET_KEYS) and os.path.basename(str(disputed_audio_path)).lower() not in DEMO_AUDIO_BASENAMES:
             raise gr.Error("DEMO ONLY passphrase detected in Production Dispute Arbitration mode! Require fresh unique keys in non-demo use.")
@@ -854,38 +853,38 @@ def arbitrate_ownership(
         if st in ["RESOLVED_BY_CHRONOLOGY", "RESOLVED_BY_PROVENANCE"]:
             card_color = "#27ae60"
             bg_color = "#eafaf1"
-            badge = f"✅ කාලානුක්‍රමික සාක්ෂියෙන් ප්‍රාථමික ලියාපදිංචිකරු සනාථ විය (Earliest Verified Local Registrant: {winner})"
+            badge = f"✅ Primary Registrant Verified by Chronology (Earliest Verified Local Registrant: {winner})"
             text = (
-                f"**බේරුම්කරණ තීන්දුව (Laboratory Provenance Arbitration):** ශ්‍රව්‍ය සාම්පලයේ පාර්ශව දෙකෙහිම සලකුණු ($Z_A = {z_a:.2f}, Z_B = {z_b:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$) හමුවිය.<br>"
-                f"🛡️ **Cryptographic Genesis Precedence:** RFC 8032 Ed25519 ඩිජිටල් අත්සන සහ ශ්‍රව්‍ය ඇඟිලි සලකුණ (Audio Fingerprint) පරීක්ෂා කරන ලදී.<br>"
-                f"• **ප්‍රාථමික ලියාපදිංචිකරු (Earliest Verified Local Registrant):** **{winner}** (පූර්ව නිර්මාණ ලියාපදිංචි කාලානුක්‍රමය සනාථ විය, Order-Invariant)<br>"
-                f"• **ද්විතීයික පාර්ශවය:** ද්විතීයික Overwriting උත්සාහය අනාවරණය විය.<br>"
-                f"• **අධිකාරිය (Scope):** Local Experimental Signing Authority (Laboratory Provenance Arbitration — does not by itself constitute statutory legal copyright title without an external RFC 3161 QTSP & identity KYC)."
+                f"**Arbitration Verdict (Laboratory Provenance Arbitration):** Both claimants' watermarks were detected in the audio ($Z_A = {z_a:.2f}, Z_B = {z_b:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$).<br>"
+                f"🛡️ **Cryptographic Genesis Precedence:** RFC 8032 Ed25519 digital signatures and canonical audio SHA-256 fingerprints were verified.<br>"
+                f"• **Earliest Verified Local Registrant:** **{winner}** (earlier genesis registration chronology confirmed, order-invariant)<br>"
+                f"• **Secondary Party:** Later overwriting attempt detected.<br>"
+                f"• **Authority Scope:** Local Experimental Signing Authority (Laboratory Provenance Arbitration — does not by itself constitute statutory legal copyright title without an external RFC 3161 QTSP & identity KYC)."
             )
         elif st == "COLLISION_DETECTED; OWNER_UNRESOLVED":
             card_color = "#8e44ad"
             bg_color = "#f4ecf7"
-            badge = "⚠️ Overwriting Collision හඳුනාගන්නා ලදී (Dual-Watermark Conflict - Unresolved)"
+            badge = "⚠️ Overwriting Collision Detected (Dual-Watermark Conflict - Unresolved)"
             text = (
-                f"**බේරුම්කරණ තීන්දුව:** පාර්ශව දෙකෙහිම ජල සලකුණු හඳුනාගන්නා ලදී ($Z_A = {z_a:.2f}, Z_B = {z_b:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$).<br>"
-                f"නමුත් වලංගු Genesis Timestamp ලේඛන ඉදිරිපත් නොකළ බැවින්, ආදාන අනුපිළිවෙල (Input Order) මත පදනම්ව ප්‍රාථමික ලියාපදිංචිකරු තීන්දු කළ නොහැක.<br>"
-                f"Cryptographic Provenance සාක්ෂි සහිතව නැවත ඉදිරිපත් කරන්න."
+                f"**Arbitration Verdict:** Both claimants' watermarks were detected ($Z_A = {z_a:.2f}, Z_B = {z_b:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$).<br>"
+                f"Because valid Genesis Timestamp records were not supplied, the primary registrant cannot be inferred from input slot order.<br>"
+                f"Please resubmit with signed Cryptographic Provenance receipts."
             )
         elif match_a and not match_b:
             card_color = "#27ae60"
             bg_color = "#eafaf1"
-            badge = "✅ Claimant A ජල සලකුණ පමණක් තහවුරු විය (Claimant B Rejected)"
-            text = f"Claimant A ජල සලකුණ සාර්ථකව තහවුරු විය ($Z_A = {z_a:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$). Claimant B ලබාදුන් යතුර ප්‍රතික්ෂේප විය ($Z_B = {z_b:.2f} < {CALIBRATED_DETECTION_THRESHOLD}$)."
+            badge = "✅ Claimant A Watermark Verified (Claimant B Rejected)"
+            text = f"Claimant A watermark verified ($Z_A = {z_a:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$). Claimant B key rejected ($Z_B = {z_b:.2f} < {CALIBRATED_DETECTION_THRESHOLD}$)."
         elif match_b and not match_a:
             card_color = "#2980b9"
             bg_color = "#ebf5fb"
-            badge = "✅ Claimant B ජල සලකුණ පමණක් තහවුරු විය (Claimant A Rejected)"
-            text = f"Claimant B ජල සලකුණ සාර්ථකව තහවුරු විය ($Z_B = {z_b:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$). Claimant A ලබාදුන් යතුර ප්‍රතික්ෂේප විය ($Z_A = {z_a:.2f} < {CALIBRATED_DETECTION_THRESHOLD}$)."
+            badge = "✅ Claimant B Watermark Verified (Claimant A Rejected)"
+            text = f"Claimant B watermark verified ($Z_B = {z_b:.2f} \\ge {CALIBRATED_DETECTION_THRESHOLD}$). Claimant A key rejected ($Z_A = {z_a:.2f} < {CALIBRATED_DETECTION_THRESHOLD}$)."
         else:
             card_color = "#c0392b"
             bg_color = "#fdedec"
-            badge = "⛔ පාර්ශව දෙකම ප්‍රතික්ෂේප විය (No Valid Signature Detected)"
-            text = f"පාර්ශව දෙකෙහිම යතුරු සංඛ්‍යානමය සීමාවට වඩා අඩුය ($Z_A = {z_a:.2f}, Z_B = {z_b:.2f} < {CALIBRATED_DETECTION_THRESHOLD}$). කිසිදු පාර්ශවයකට ජල සලකුණු සහසම්බන්ධතාව තහවුරු කළ නොහැක."
+            badge = "⛔ Both Claimants Rejected (No Valid Watermark Detected)"
+            text = f"Both claimant keys scored below the calibrated detection threshold ($Z_A = {z_a:.2f}, Z_B = {z_b:.2f} < {CALIBRATED_DETECTION_THRESHOLD}$). Neither party can establish watermark correlation."
 
         demo_notice = ""
         if "Accredited Provenance Demonstration" in provenance_mode:
@@ -899,8 +898,8 @@ def arbitrate_ownership(
         )
 
         table_md = (
-            f"### 🛡️ පර්යේෂණාගාර ප්‍රවේණි නිරීක්ෂණ සාරාංශ වාර්තාව (Laboratory Provenance Arbitration Table)\n\n"
-            f"| පාර්ශවය (Claimant) | ඉදිරිපත් කළ යතුර | අනාවරණ $Z$ | තත්ත්වය | Cryptographic Provenance Record | ලියාපදිංචි කාලානුක්‍රම තීන්දුව |\n"
+            f"### 🛡️ Laboratory Provenance Arbitration Summary Table\n\n"
+            f"| Claimant | Supplied Key | Detection $Z$ | Status | Cryptographic Provenance Record | Chronological Arbitration Verdict |\n"
             f"| :--- | :--- | :---: | :---: | :---: | :---: |\n"
             f"| **Claimant A** | `{masked_a}` | **{z_a:.2f}** | {'MATCH' if match_a else 'FAIL'} | {'VERIFIED (Ed25519)' if arbiter_res['record_a_valid'] else 'UNVERIFIED'} | {'EARLIEST VERIFIED LOCAL REGISTRANT' if winner == 'Claimant A' else ('LATER / DERIVATIVE REGISTRANT' if winner == 'Claimant B' else 'UNRESOLVED')} |\n"
             f"| **Claimant B** | `{masked_b}` | **{z_b:.2f}** | {'MATCH' if match_b else 'FAIL'} | {'VERIFIED (Ed25519)' if arbiter_res['record_b_valid'] else 'UNVERIFIED'} | {'EARLIEST VERIFIED LOCAL REGISTRANT' if winner == 'Claimant B' else ('LATER / DERIVATIVE REGISTRANT' if winner == 'Claimant A' else 'UNRESOLVED')} |\n"
@@ -908,7 +907,7 @@ def arbitrate_ownership(
 
         return arbiter_verdict_card, fig, table_md
     except Exception as e:
-        raise gr.Error(f"බේරුම්කරණ දෝෂයක්: {str(e)}")
+        raise gr.Error(f"Arbitration error: {str(e)}")
 
 
 # 14. Gradio Web Interface
@@ -925,65 +924,65 @@ with gr.Blocks(title="SecureAudio Trace") as demo:
     
     with gr.Tabs() as tabs:
         # Tab 1: Creator Side
-        with gr.TabItem("1. Creator (කාවැද්දීම)", id=0):
+        with gr.TabItem("1. Creator (Embed Watermark)", id=0):
             with gr.Row():
                 with gr.Column(scale=1):
-                    in_audio = gr.Audio(type="filepath", label="ඔබේ මුල් ශබ්දය (WAV හෝ MP3)")
+                    in_audio = gr.Audio(type="filepath", label="Original Audio Recording (WAV or MP3)")
                     secret_key_input = gr.Textbox(
-                        label="🔑 ඔබේ රහස් යතුර (Secret Password)", 
+                        label="🔑 Secret Passphrase (Password)", 
                         type="password", 
-                        placeholder="ඔබේ අනන්‍ය රහස් යතුර ඇතුළත් කරන්න (අවම අකුරු 6; පහත Quick Preset එක DEMO සඳහා පමණි)"
+                        placeholder="Enter a unique secret passphrase (min 6 chars; Quick Preset below is DEMO ONLY)"
                     )
                     domain_selector = gr.Dropdown(
                         choices=[
-                            "Hybrid DWT-DCT (උසස් සංඛ්‍යාත ක්ෂේත්‍රය - නිර්දේශිත)",
-                            "DWT Wavelet (මධ්‍යම සංඛ්‍යාත ක්ෂේත්‍රය)",
-                            "Time-Domain (කාල ක්ෂේත්‍රය - මූලික)"
+                            "Hybrid DWT-DCT (Formant Dual-Channel - Recommended)",
+                            "DWT Wavelet (High-Frequency Baseline)",
+                            "Time-Domain (Broadband Baseline)"
                         ],
-                        value="Hybrid DWT-DCT (උසස් සංඛ්‍යාත ක්ෂේත්‍රය - නිර්දේශිත)",
-                        label="🌐 ජල සලකුණු කාවැද්දීමේ ක්ෂේත්‍රය (Embedding Domain)"
+                        value="Hybrid DWT-DCT (Formant Dual-Channel - Recommended)",
+                        label="🌐 Watermark Embedding Domain"
                     )
                     strength_slider = gr.Slider(
                         minimum=0.001, maximum=0.050, value=0.010, step=0.001, 
-                        label="🎚️ ජල සලකුණේ ප්‍රබලතාවය (Embedding Strength)"
+                        label="🎚️ Watermark Embedding Strength (alpha)"
                     )
-                    embed_btn = gr.Button("🔒 ජල සලකුණ අමුණන්න (Embed Watermark)", variant="primary")
+                    embed_btn = gr.Button("🔒 Embed Watermark", variant="primary")
                     
                 with gr.Column(scale=1):
-                    out_audio = gr.Audio(label="ආරක්ෂිත ශ්‍රව්‍ය ගොනුව (Watermarked Output)", interactive=False)
-                    q_scorecard = gr.HTML(label="තත්ත්ව කාඩ්පත (Quality Scorecard)")
-                    send_btn = gr.Button("➡️ කෙලින්ම Verifier එකට යවන්න (Send to Verifier)", variant="secondary")
+                    out_audio = gr.Audio(label="Watermarked Audio Output", interactive=False)
+                    q_scorecard = gr.HTML(label="Objective Quality Scorecard")
+                    send_btn = gr.Button("➡️ Send Directly to Verifier", variant="secondary")
             
             with gr.Row():
-                spec_plot = gr.Plot(label="ත්‍රිත්ව දෘශ්‍ය තරංග විශ්ලේෂණය (Original vs Watermarked vs Residual Spectrum)")
+                spec_plot = gr.Plot(label="Three-Panel Spectral Analysis (Original vs Watermarked vs Residual Spectrum)")
             
             gr.Examples(
                 examples=[
-                    ["demo_clean_speech.wav", "SEUSL@2026", "Hybrid DWT-DCT (උසස් සංඛ්‍යාත ක්ෂේත්‍රය - නිර්දේශිත)", 0.010]
+                    ["demo_clean_speech.wav", "SEUSL@2026", "Hybrid DWT-DCT (Formant Dual-Channel - Recommended)", 0.010]
                 ],
                 inputs=[in_audio, secret_key_input, domain_selector, strength_slider],
-                label="💡 DEMO-ONLY Viva Preset (නිරූපණය සඳහා පමණි — Production සඳහා මෙම Demo Key භාවිතා නොකරන්න)"
+                label="💡 DEMO-ONLY Viva Preset (Demonstration only — do not reuse this demo key in production)"
             )
                     
         # Tab 2: Verifier Side (Hybrid Multi-Factor Verification)
-        with gr.TabItem("2. Verifier (සත්‍යාපනය)", id=1):
+        with gr.TabItem("2. Verifier (Verify Ownership)", id=1):
             with gr.Row():
                 with gr.Column(scale=1):
-                    det_audio = gr.Audio(type="filepath", label="පරීක්ෂා කළ යුතු ශබ්දය (WAV හෝ MP3)")
+                    det_audio = gr.Audio(type="filepath", label="Suspect Audio to Verify (WAV or MP3)")
                     det_key_input = gr.Textbox(
-                        label="🔑 හිමිකාරීත්ව රහස් යතුර (Claimed Secret Key / Password)", 
+                        label="🔑 Claimed Secret Key / Password", 
                         type="password", 
-                        placeholder="හිමිකරුගේ රහස් මුරපදය ඇතුළත් කරන්න (පහත Quick Presets DEMO සඳහා පමණි)"
+                        placeholder="Enter the claimant secret passphrase (Quick Presets below are DEMO ONLY)"
                     )
-                    verify_btn = gr.Button("🛡️ දෙමුහුන් හිමිකාරිත්වය පරීක්ෂා කරන්න (Verify Ownership)", variant="primary")
+                    verify_btn = gr.Button("🛡️ Run Hybrid Ownership Verification", variant="primary")
                 
                 with gr.Column(scale=1):
-                    verdict_card = gr.HTML(label="තහවුරු කිරීමේ තීන්දුව")
+                    verdict_card = gr.HTML(label="Verification Verdict")
                     det_result = gr.Label(label="Layer 1: Passive Steganalysis Sniffer (Covertness Probe)")
                     key_metrics_box = gr.Markdown(label="Layer 2: Cryptographic Matched-Filter Arbiter (Affirmative Ownership Verification)")
             
             with gr.Row():
-                diag_plot = gr.Plot(label="ද්විත්ව තාක්ෂණික ප්‍රස්ථාරික විශ්ලේෂණය (Multi-Domain Visual Analytics)")
+                diag_plot = gr.Plot(label="Multi-Domain Visual Analytics")
 
             gr.Examples(
                 examples=[
@@ -991,114 +990,113 @@ with gr.Blocks(title="SecureAudio Trace") as demo:
                     ["demo_alice_watermarked.wav", "Hacker_Wrong_Key@999"]
                 ],
                 inputs=[det_audio, det_key_input],
-                label="💡 DEMO-ONLY Viva Presets (නිරූපණය සඳහා පමණි: 1=Authentic Demo Owner [Green], 2=Intruder Demo Key [Red])"
+                label="💡 DEMO-ONLY Viva Presets (Demonstration only: 1=Authentic Demo Owner [Green], 2=Intruder Demo Key [Red])"
             )
                 
         # Tab 3: Objective Metrics Lab & Sensitivity Benchmarks
-        with gr.TabItem("3. Metrics Lab (තත්ත්ව මිණුම්)", id=2):
-            gr.Markdown("### 📊 පරාමිති සංවේදීතා විශ්ලේෂණය සහ කථන ගුණාත්මකතා අධ්‍යයනය (Fidelity Benchmarks)")
+        with gr.TabItem("3. Metrics Lab (Fidelity & DeepMark)", id=2):
+            gr.Markdown("### 📊 Parameter Sensitivity Sweep & Speech Quality Analysis (Fidelity Benchmarks)")
             gr.Markdown(
-                "මෙම මෙවලම මඟින් විවිධ ජල සලකුණු ප්‍රබලතාවයන් (Strengths: 0.005 - 0.050) යටතේ "
-                "**PESQ (ITU-T P.862)**, **STOI (Speech Intelligibility)**, සහ **SNR** හැසිරෙන ආකාරය විශ්ලේෂණය කර "
-                "පර්යේෂණ පත්‍රිකාවක් සඳහා අවශ්‍ය ප්‍රස්ථාර සහ දත්ත සටහන් ලබා දෙයි."
+                "This module analyzes **PESQ (ITU-T P.862)**, **STOI (Speech Intelligibility)**, and **SNR** across "
+                "watermark embedding strengths (0.005 – 0.050), generating publication-ready sensitivity plots and metrics tables."
             )
             with gr.Row():
                 with gr.Column(scale=1):
-                    bench_in_audio = gr.Audio(type="filepath", label="පරීක්ෂා කළ යුතු මුල් ශබ්දය (Original Audio)")
+                    bench_in_audio = gr.Audio(type="filepath", label="Original Reference Audio")
                     bench_key_in = gr.Textbox(
-                        label="🔑 පරීක්ෂණ රහස් යතුර (Test Key — Enter Key or Click DEMO Preset Below)",
+                        label="🔑 Test Secret Key (Enter Key or Select DEMO Preset Below)",
                         type="password",
-                        placeholder="රහස් යතුර ඇතුළත් කරන්න (නැතහොත් පහත DEMO-ONLY Preset එක තෝරන්න)"
+                        placeholder="Enter a secret key (or select the DEMO-ONLY Preset below)"
                     )
                     bench_domain_in = gr.Dropdown(
                         choices=["Hybrid DWT-DCT", "DWT Wavelet", "Time-Domain"],
                         value="Hybrid DWT-DCT",
-                        label="ජල සලකුණු ක්ෂේත්‍රය (Domain)"
+                        label="Watermark Domain"
                     )
-                    bench_run_btn = gr.Button("📈 පරාමිති විශ්ලේෂණය ධාවනය කරන්න (Run Sensitivity Sweep)", variant="primary")
+                    bench_run_btn = gr.Button("📈 Run Parameter Sensitivity Sweep", variant="primary")
                 with gr.Column(scale=1):
                     bench_table_out = gr.Markdown()
                     
             with gr.Row():
-                bench_plot_out = gr.Plot(label="ශක්ති සංවේදීතා ප්‍රස්ථාර (Sensitivity Curves)")
+                bench_plot_out = gr.Plot(label="Strength Sensitivity Curves")
 
             gr.Markdown("---")
             gr.Markdown("### 🛡️ DeepMark Benchmark Suite (IEEE Access 2026 - Signal Distortion Attacks)")
             gr.Markdown(
-                "මෙම මෙවලම මඟින් **DeepMark Benchmark (IEEE Access 2026)** ප්‍රමිතියට අනුව සම්මත ශ්‍රව්‍ය ප්‍රහාර 14 ක් "
-                "(AWGN Noise 25dB/15dB, MP3 192k/128k/64k, Resampling 8kHz Telephony, Zero-Phase LPF 4kHz/3kHz, Volume Scaling, Clipping, Pitch Shift) "
-                "යටතේ පද්ධතියේ ඔරොත්තු දීමේ හැකියාව (Robustness Z-Score, PESQ, STOI, SNR) ක්ෂේත්‍ර ත්‍රිත්වය හරහාම ස්වයංක්‍රීයව පරීක්ෂා කරයි."
+                "This suite automatically evaluates robustness (Z-Score, PESQ, STOI, SNR) across all three domains under 14 standardized "
+                "**DeepMark Benchmark (IEEE Access 2026)** signal distortions "
+                "(AWGN Noise 25dB/15dB, MP3 192k/128k/64k, Resampling 8kHz Telephony, Zero-Phase LPF 4kHz/3kHz, Volume Scaling, Clipping, and Pitch Shift)."
             )
             with gr.Row():
                 with gr.Column(scale=1):
-                    deepmark_run_btn = gr.Button("⚡ DeepMark ප්‍රහාර 14 ම ස්වයංක්‍රීයව පරීක්ෂා කරන්න (Run 14-Attack DeepMark Benchmark)", variant="secondary")
+                    deepmark_run_btn = gr.Button("⚡ Run 14-Attack DeepMark Benchmark", variant="secondary")
                 with gr.Column(scale=1):
                     pass
             with gr.Row():
                 deepmark_table_out = gr.Markdown()
             with gr.Row():
-                deepmark_plot_out = gr.Plot(label="DeepMark ප්‍රහාර 14 හී Z-Score ප්‍රස්ථාරය (Robustness Comparison)")
+                deepmark_plot_out = gr.Plot(label="DeepMark 14-Attack Z-Score Robustness Comparison")
 
             gr.Examples(
                 examples=[
                     ["demo_clean_speech.wav", "SEUSL@2026", "Hybrid DWT-DCT"]
                 ],
                 inputs=[bench_in_audio, bench_key_in, bench_domain_in],
-                label="💡 DEMO-ONLY Benchmark Preset (නිරූපණය සඳහා පමණි — Production සඳහා භාවිතා නොකරන්න)"
+                label="💡 DEMO-ONLY Benchmark Preset (Demonstration only — do not reuse in production)"
             )
                 
         # Tab 4: Overwriting Attack Simulator & Arbiter Lab (AAAI-26 Implementation)
-        with gr.TabItem("4. Arbiter Lab (AAAI-26 බේරුම්කරණය)", id=3):
+        with gr.TabItem("4. Arbiter Lab (AAAI-26 Arbitration)", id=3):
             gr.Markdown("### ⚔️ Audio Watermark Overwriting Attack Simulator & Independent Arbiter")
             gr.Markdown(
-                "**AAAI-2026 පර්යේෂණය පදනම් කරගත් නව්‍ය අංගය:** පවතින SOTA AI Watermarking පද්ධති (AudioSeal, WavMark) "
-                "වෙත ප්‍රහාරකයෙකු තමන්ගේ ජල සලකුණක් උඩින් දැමූ විට (Overwriting Attack), මුල් හිමිකරුගේ සලකුණ සම්පූර්ණයෙන්ම මැකී යයි. "
-                "නමුත් SecureAudio Pro හි ඇති **Orthogonal Cryptographic Keys** නිසා මුල් හිමිකරුගේ අයිතිය විනාශ කළ නොහැක."
+                "**AAAI-2026 Adversarial Defense:** When an adversary embeds a competing watermark over existing neural watermarking systems "
+                "(such as AudioSeal or WavMark), the original creator's mark can be erased or rendered ambiguous. "
+                "SecureAudio Trace leverages **Orthogonal Cryptographic Keys** paired with **Ed25519 Genesis Provenance** so the original registrant remains recoverable and chronologically verifiable."
             )
             with gr.Row():
                 with gr.Column(scale=1):
-                    gr.Markdown("#### 1. Overwriting Attack Simulator (ප්‍රහාරය අනුකරණය)")
-                    over_in_audio = gr.Audio(type="filepath", label="දැනටමත් ආරක්ෂිත ශ්‍රව්‍ය ගොනුව (Alice's Watermarked Audio)")
+                    gr.Markdown("#### 1. Overwriting Attack Simulator")
+                    over_in_audio = gr.Audio(type="filepath", label="Protected Audio File (Alice's Watermarked Audio)")
                     attacker_key_in = gr.Textbox(
-                        label="🔑 ප්‍රහාරකයාගේ ව්‍යාජ යතුර (Attacker / Bob's Key)",
+                        label="🔑 Attacker Key (Bob's Forged Key)",
                         type="password",
-                        placeholder="ප්‍රහාරකයාගේ රහස් යතුර ඇතුළත් කරන්න (නැතහොත් පහත DEMO-ONLY Preset එක තෝරන්න)"
+                        placeholder="Enter attacker secret key (or select the DEMO-ONLY Preset below)"
                     )
                     attacker_domain_in = gr.Dropdown(
                         choices=["Hybrid DWT-DCT", "DWT Wavelet", "Time-Domain"],
                         value="Hybrid DWT-DCT",
-                        label="ප්‍රහාරක ක්ෂේත්‍රය (Attacker Domain)"
+                        label="Attacker Embedding Domain"
                     )
-                    attacker_strength_in = gr.Slider(minimum=0.005, maximum=0.040, value=0.010, step=0.005, label="ප්‍රහාරක ප්‍රබලතාවය (Attack Strength)")
-                    sim_attack_btn = gr.Button("⚔️ Overwriting Attack එක එල්ල කරන්න (Simulate Overwrite)", variant="stop")
+                    attacker_strength_in = gr.Slider(minimum=0.005, maximum=0.040, value=0.010, step=0.005, label="Attack Embedding Strength")
+                    sim_attack_btn = gr.Button("⚔️ Simulate Overwriting Attack", variant="stop")
                     
                     gr.Examples(
                         examples=[
                             ["demo_alice_watermarked.wav", "Bob_Hacker@2026", "Hybrid DWT-DCT", 0.010]
                         ],
                         inputs=[over_in_audio, attacker_key_in, attacker_domain_in, attacker_strength_in],
-                        label="💡 DEMO-ONLY Overwriting Attack Preset (නිරූපණය සඳහා පමණි)"
+                        label="💡 DEMO-ONLY Overwriting Attack Preset (Demonstration only)"
                     )
                     
                 with gr.Column(scale=1):
-                    over_out_audio = gr.Audio(label="ප්‍රහාරයට ලක්වූ ශ්‍රව්‍ය ගොනුව (Overwritten Audio)", interactive=False)
+                    over_out_audio = gr.Audio(label="Overwritten Audio Output", interactive=False)
                     attack_report_out = gr.Markdown()
-                    send_to_arbiter_btn = gr.Button("➡️ ආරවුල් බේරුම්කරණයට යවන්න (Send to Arbiter)", variant="secondary")
+                    send_to_arbiter_btn = gr.Button("➡️ Send to Independent Arbiter", variant="secondary")
                     
             gr.Markdown("---")
-            gr.Markdown("#### 2. ස්වාධීන හිමිකාරිත්ව බේරුම්කරණය (The Independent Ownership Arbiter)")
+            gr.Markdown("#### 2. The Independent Ownership Arbiter")
             with gr.Row():
                 with gr.Column(scale=1):
-                    disputed_audio_in = gr.Audio(type="filepath", label="ආරවුලට ලක්වූ ශ්‍රව්‍ය ගොනුව (Disputed Audio)")
+                    disputed_audio_in = gr.Audio(type="filepath", label="Disputed Audio File")
                     claimant_a_key_in = gr.Textbox(
-                        label="🔑 Claimant A ගේ රහස් යතුර (Alice / Original Creator)",
+                        label="🔑 Claimant A Secret Key (Alice / Original Creator)",
                         type="password",
-                        placeholder="Claimant A රහස් යතුර ඇතුළත් කරන්න (නැතහොත් පහත DEMO-ONLY Preset එක තෝරන්න)"
+                        placeholder="Enter Claimant A secret key (or select the DEMO-ONLY Preset below)"
                     )
                     claimant_b_key_in = gr.Textbox(
-                        label="🔑 Claimant B ගේ රහස් යතුර (Bob / Accused Hijacker)",
+                        label="🔑 Claimant B Secret Key (Bob / Accused Overwriter)",
                         type="password",
-                        placeholder="Claimant B රහස් යතුර ඇතුළත් කරන්න (නැතහොත් පහත DEMO-ONLY Preset එක තෝරන්න)"
+                        placeholder="Enter Claimant B secret key (or select the DEMO-ONLY Preset below)"
                     )
                     provenance_mode_in = gr.Radio(
                         choices=[
@@ -1112,13 +1110,13 @@ with gr.Blocks(title="SecureAudio Trace") as demo:
                     with gr.Row():
                         record_a_file_in = gr.File(label="📄 Claimant A Provenance Token (.json - Optional)", file_types=[".json"])
                         record_b_file_in = gr.File(label="📄 Claimant B Provenance Token (.json - Optional)", file_types=[".json"])
-                    arbitrate_btn = gr.Button("⚖️ හිමිකාරිත්වය බේරුම්කරණය කරන්න (Run Ownership Arbitration)", variant="primary")
+                    arbitrate_btn = gr.Button("⚖️ Run Ownership Arbitration", variant="primary")
                 with gr.Column(scale=1):
-                    arbiter_verdict_card = gr.HTML(label="බේරුම්කරණ තීන්දුව (Arbitration Verdict)")
+                    arbiter_verdict_card = gr.HTML(label="Arbitration Verdict")
                     arbiter_table_out = gr.Markdown()
                     
             with gr.Row():
-                arbiter_plot_out = gr.Plot(label="ද්විත්ව හිමිකම් සාධන ප්‍රස්ථාරය (Dual-Claimant Proof Plot)")
+                arbiter_plot_out = gr.Plot(label="Dual-Claimant Proof Plot")
 
             gr.Examples(
                 examples=[
@@ -1126,7 +1124,7 @@ with gr.Blocks(title="SecureAudio Trace") as demo:
                     ["demo_alice_watermarked.wav", "SEUSL@2026", "Unrelated_Intruder@777"]
                 ],
                 inputs=[disputed_audio_in, claimant_a_key_in, claimant_b_key_in],
-                label="💡 DEMO-ONLY Arbiter Presets (නිරූපණය සඳහා පමණි — Production Arbitration සඳහා සැබෑ යතුරු සහ Signed .json Authority Tokens ලබා දෙන්න)"
+                label="💡 DEMO-ONLY Arbiter Presets (Demonstration only — supply fresh keys and signed .json Authority Tokens for production arbitration)"
             )
                     
     # Event Handlers

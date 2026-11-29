@@ -1,44 +1,27 @@
-SECUREAUDIO TRACE (v2.3-QA5) - FROZEN 4-ARCHIVE EXTERNAL RELEASE MANIFEST (2026-11-20)
-======================================================================================
-Distribution Note                          : External companion file outside all 4 ZIPs
-Canonical Measurement / Aggregation Run ID : run_20261114-065856 (14 Nov 2026)
-Final Post-Audit Release Revision Date     : 20 Nov 2026 (provenance separated from 14 Nov run)
-Separate Expanded 18k Calibration Audit ID : EXPANDED-18K-CALIBRATION-20261115-GENUINE
-Clean-ZIP Smoke-Test Target SHA-256 Parity : e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf (100% MATCH)
-PDF Page Inventory Verified                : Dissertation 31 | Proposal 5 | Exec QA 5 | QA Appendix 95 | Viva Guide 21
-Environment Consistency Note               : Benchmark lockfile scipy==1.17.0 / PyWavelets==1.8.0; smoke-test host scipy==1.18.1 / PyWavelets==1.10.0
-Automated Pytest Verification Suite        : 35/35 PASSED (distinct from archived 6-suite audio/neural benchmark)
-======================================================================================
-FOUR FROZEN RELEASE ZIP ARCHIVES (SHA-256):
-e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf  SecureAudio_Pro_v2.0.zip (225930692 bytes)
-b42fb7817ee56451972e63f0a0dce015ba0d91453cc30a4245f9c761020825f0  SecureAudio_Trace_Viva_Defense_Package.zip (232080566 bytes)
-f8c99686560ea8f621233459b8e4bb7f44e507b14ba18f1ae8264733d68ba8c6  SecureAudio_Trace_Viva_Defense_All_Files_Flat.zip (329796859 bytes)
-dba040008a466f12fd63275e19ae4d171b1d0730565f2a7040852da4c3c795c7  SecureAudio_All_Documents_PDF_DOCX_PPTX.zip (7602500 bytes)
---------------------------------------------------------------------------------------
-CORE DELIVERABLES & SOURCE MODULES (20 NOV FINAL RELEASE SHA-256):
-da38dd624340ef5297e948501f596b22e5d4b28ed7f52e252f198f834dd0071a  Final_Research_Report.pdf (2801226 bytes)
-0d4b44e2bdf7b2a0849e61cfc1ca8c196fd6803d824d69ab0d37357836433ef8  Final_Research_Report.docx (168440 bytes)
-d66523efb2d0044bd549d090fd5c58ef85b211b2fa19ab88b019ef18bc724634  RESEARCH_PROPOSAL.pdf (368846 bytes)
-bb9e33a907cb1260de6c070ab4c02bffa31832e66b6bd74c42035d638a19ddc5  RESEARCH_PROPOSAL.docx (71399 bytes)
-cd040776eae7c1eb5538ba753da4fccd472048403442ee81108d05363f67cf73  QA_EXECUTIVE_SUMMARY.pdf (503412 bytes)
-b917f7f98fc8b0803f5ba2342478d16b4950fa7984a24e9da8d416370da8f918  QA_EXECUTIVE_SUMMARY.docx (43970 bytes)
-01a03c309ef9df8a11bf3b6cf585f75d5a23764853cb8e4abfd22a90dccbe886  RESEARCH_QA_REPORT.pdf (5254787 bytes)
-92a493dd5361330cc2909a6b9be7963eb26c7e80fd04c81c09037c165d48a655  RESEARCH_QA_REPORT.docx (141175 bytes)
-24efd912fcd849214b0f1b96498dffd645a43299cb3fed9b8be4617cba0f45a8  VIVA_PRESENTATION_DECK.pptx (1208318 bytes)
-d40b00e80dbb3db472a33f238845088ad967f9df133e3a01c8ae0f438e97a0ff  benchmark_results_unified.csv (7359 bytes)
-54788c198b1c5cc12537e954d86f74382dec2aea8c8fb17e112a8d452847ee47  benchmark_classifier_metrics.csv (10720 bytes)
-8f55b8d5ca71dae3fb4b98aa173c68aa44a584f7dc48402507e8c483cedee121  crypto_prf.py (4076 bytes)
-f743d5b47faa645ca7c3375d48e00033a1a39a17870bbd9d99d1f4bd0d89d3ac  app.py (76184 bytes)
-cd2c3d6e6ef09b87452ec36cd5ad64e348c4cd95149accde31003a6b8c6818ce  watermark_engine.py (18357 bytes)
-251163afeac35ed64fa5331a636fdcf2afe6056359447d0fa32ebefea0ffc0e0  authority_service.py (84074 bytes)
-4becfb65d79ba7756f09c8598b035640b7b9a5bbac3cfa56a31582ad6e74aac3  crypto_provenance.py (31597 bytes)
-a14e864715283d2f22208900081a1e13191ed67ed40d354c22c06205ebcf7a65  neural_denoiser.py (9565 bytes)
-5552b1462c82b06ef4827c91018e503d3ad88285b34d2f60fe50f55ef5f60045  outputs/results_overwriting.json (7912 bytes)
---------------------------------------------------------------------------------------
-ORIGINAL 14 NOV 2026 MEASUREMENT-RUN SOURCE HASHES (run_20261114-065856):
-c7a89a98f0b59c1e9c51d5848f1b618eda68203487d8e4d6f4d2694a21ddf999  app.py (14 Nov original measurement run)
-251163afeac35ed64fa5331a636fdcf2afe6056359447d0fa32ebefea0ffc0e0  authority_service.py (14 Nov original measurement run)
-e36cf57eea4d5b5d7622d67583a8acd25611087fa0196444fdd6a191a40511e7  crypto_prf.py (14 Nov original measurement run)
-4becfb65d79ba7756f09c8598b035640b7b9a5bbac3cfa56a31582ad6e74aac3  crypto_provenance.py (14 Nov original measurement run)
-a14e864715283d2f22208900081a1e13191ed67ed40d354c22c06205ebcf7a65  neural_denoiser.py (14 Nov original measurement run)
-71828d380683410ee86501f0928661483f462941cd7041d9c616a371acba5b70  watermark_engine.py (14 Nov original measurement run)
+SECUREAUDIO TRACE (v2.3-QA5) - FINAL SUBMISSION RELEASE MANIFEST
+=================================================================
+Release Update Date : 2026-11-29
+Canonical Run ID    : run_20261114-065856 (14 Nov 2026 original measurement hashes preserved)
+Expanded Audit ID   : EXPANDED-18K-CALIBRATION-20261115-GENUINE
+Clean-ZIP Smoke Test: PASS (35/35 pytest, 17/17 SHA256SUMS, 174/174 WAVs, live Demucs DNS64)
+Target Pro ZIP SHA  : f1475004f7b0ecfdd69df7b3de8f2d9c55c0c934fc2b0408bc01536b052515aa
+
+1. FOUR UPDATED RELEASE ZIP ARCHIVES (FINAL_DOWNLOADS/)
+   f1475004f7b0ecfdd69df7b3de8f2d9c55c0c934fc2b0408bc01536b052515aa  SecureAudio_Pro_v2.0.zip (244,267,464 bytes)
+   77474dc172ddba2d37451659f9ebc1f02dd28198a242157cd3fcdb2906b1db87  SecureAudio_Trace_Viva_Defense_Package.zip (250,415,218 bytes)
+   b41362d50cc2a93aa69361229312c90dc187eda69a243b3fb7ecdf80c448a79b  SecureAudio_Trace_Viva_Defense_All_Files_Flat.zip (348,130,204 bytes)
+   f937e8aae6eeed7efa0eef128cfd3b5db0a0a4117a52afff68ed884e9bdbde9c  SecureAudio_All_Documents_PDF_DOCX_PPTX.zip (20,403,110 bytes)
+
+2. SEUSL B.SC. (HONS.) THESIS & CORE DELIVERABLES
+   ba7285f5dadc91fe40c3261449ec475572730742cd7eb73bce67720e3817d7d0  SEUSL_Honours_Thesis_SecureAudio_Trace.pdf (7,402,431 bytes)
+   36936baadd6c5908421209548e961d3c83e83dceeb7109ac8786e62a4233c68e  SEUSL_Honours_Thesis_SecureAudio_Trace.docx (5,931,680 bytes)
+   a9a73d7d173039cfd6c39c838d0bb2b20aa43c49b40d75b2b8d4472ec1eade9b  app.py (66,313 bytes)
+   cd2c3d6e6ef09b87452ec36cd5ad64e348c4cd95149accde31003a6b8c6818ce  watermark_engine.py (18,357 bytes)
+   8f55b8d5ca71dae3fb4b98aa173c68aa44a584f7dc48402507e8c483cedee121  crypto_prf.py (4,076 bytes)
+   4becfb65d79ba7756f09c8598b035640b7b9a5bbac3cfa56a31582ad6e74aac3  crypto_provenance.py (31,597 bytes)
+   251163afeac35ed64fa5331a636fdcf2afe6056359447d0fa32ebefea0ffc0e0  authority_service.py (84,074 bytes)
+   a14e864715283d2f22208900081a1e13191ed67ed40d354c22c06205ebcf7a65  neural_denoiser.py (9,565 bytes)
+
+3. DUAL-DATE SOURCE CODE PROVENANCE SEPARATION (14 Nov Original vs. Current Release)
+   14 Nov Original app.py : c7a89a98f0b59c1e9c51d5848f1b618eda68203487d8e4d6f4d2694a21ddf999
+   Current English app.py : a9a73d7d173039cfd6c39c838d0bb2b20aa43c49b40d75b2b8d4472ec1eade9b

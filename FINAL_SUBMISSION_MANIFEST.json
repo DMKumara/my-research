@@ -1,11 +1,11 @@
 {
   "project": "SecureAudio Trace (v2.3-QA5)",
-  "freeze_date": "2026-11-20",
+  "freeze_date": "2026-11-29",
   "distribution_note": "External companion release manifest stored outside all 4 ZIP archives to avoid circular SHA-256 self-hashing.",
   "canonical_measurement_run_id": "run_20261114-065856",
   "canonical_aggregation_run_id": "run_20261114-065856",
   "expanded_calibration_audit_id": "EXPANDED-18K-CALIBRATION-20261115-GENUINE",
-  "clean_zip_smoke_test_target_sha256": "e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf",
+  "clean_zip_smoke_test_target_sha256": "f1475004f7b0ecfdd69df7b3de8f2d9c55c0c934fc2b0408bc01536b052515aa",
   "clean_zip_smoke_test_parity_verified": true,
   "environment_note": "Canonical 14 Nov 2026 6-suite benchmark (run_20261114-065856) pinned PyWavelets==1.8.0 and scipy==1.17.0 in requirements_lock.txt; this subsequent clean-ZIP smoke-test host ran PyWavelets==1.10.0 and scipy==1.18.1 with 35/35 pytest and live audio/Demucs verification passing (see README_REPRODUCIBILITY.md Section 2.2).",
   "pytest_verification_suite": "35/35 passed (software/security/manifest invariants; distinct from archived 6-suite benchmark run_20261114-065856)",
@@ -30,7 +30,7 @@
       "classifier_evaluation_report.json": "d8e05b16440498aeea52ac3ac29ba88e7d0fb1d1b86acc3f49547a4b983fb891"
     },
     "final_20nov_release_source_code_checksums": {
-      "app.py": "f743d5b47faa645ca7c3375d48e00033a1a39a17870bbd9d99d1f4bd0d89d3ac",
+      "app.py": "a9a73d7d173039cfd6c39c838d0bb2b20aa43c49b40d75b2b8d4472ec1eade9b",
       "authority_service.py": "251163afeac35ed64fa5331a636fdcf2afe6056359447d0fa32ebefea0ffc0e0",
       "crypto_prf.py": "8f55b8d5ca71dae3fb4b98aa173c68aa44a584f7dc48402507e8c483cedee121",
       "crypto_provenance.py": "4becfb65d79ba7756f09c8598b035640b7b9a5bbac3cfa56a31582ad6e74aac3",
@@ -48,38 +48,38 @@
   },
   "four_frozen_release_archives": {
     "SecureAudio_Pro_v2.0.zip": {
-      "sha256": "e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf",
-      "size_bytes": 225930692
+      "sha256": "f1475004f7b0ecfdd69df7b3de8f2d9c55c0c934fc2b0408bc01536b052515aa",
+      "size_bytes": 244267464
     },
     "SecureAudio_Trace_Viva_Defense_Package.zip": {
-      "sha256": "b42fb7817ee56451972e63f0a0dce015ba0d91453cc30a4245f9c761020825f0",
-      "size_bytes": 232080566
+      "sha256": "77474dc172ddba2d37451659f9ebc1f02dd28198a242157cd3fcdb2906b1db87",
+      "size_bytes": 250415218
     },
     "SecureAudio_Trace_Viva_Defense_All_Files_Flat.zip": {
-      "sha256": "f8c99686560ea8f621233459b8e4bb7f44e507b14ba18f1ae8264733d68ba8c6",
-      "size_bytes": 329796859
+      "sha256": "b41362d50cc2a93aa69361229312c90dc187eda69a243b3fb7ecdf80c448a79b",
+      "size_bytes": 348130204
     },
     "SecureAudio_All_Documents_PDF_DOCX_PPTX.zip": {
-      "sha256": "dba040008a466f12fd63275e19ae4d171b1d0730565f2a7040852da4c3c795c7",
-      "size_bytes": 7602500
+      "sha256": "f937e8aae6eeed7efa0eef128cfd3b5db0a0a4117a52afff68ed884e9bdbde9c",
+      "size_bytes": 20403110
     }
   },
   "frozen_deliverables": {
     "SecureAudio_Pro_v2.0.zip": {
-      "sha256": "e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf",
-      "size_bytes": 225930692
+      "sha256": "f1475004f7b0ecfdd69df7b3de8f2d9c55c0c934fc2b0408bc01536b052515aa",
+      "size_bytes": 244267464
     },
     "SecureAudio_Trace_Viva_Defense_Package.zip": {
-      "sha256": "b42fb7817ee56451972e63f0a0dce015ba0d91453cc30a4245f9c761020825f0",
-      "size_bytes": 232080566
+      "sha256": "77474dc172ddba2d37451659f9ebc1f02dd28198a242157cd3fcdb2906b1db87",
+      "size_bytes": 250415218
     },
     "SecureAudio_Trace_Viva_Defense_All_Files_Flat.zip": {
-      "sha256": "f8c99686560ea8f621233459b8e4bb7f44e507b14ba18f1ae8264733d68ba8c6",
-      "size_bytes": 329796859
+      "sha256": "b41362d50cc2a93aa69361229312c90dc187eda69a243b3fb7ecdf80c448a79b",
+      "size_bytes": 348130204
     },
     "SecureAudio_All_Documents_PDF_DOCX_PPTX.zip": {
-      "sha256": "dba040008a466f12fd63275e19ae4d171b1d0730565f2a7040852da4c3c795c7",
-      "size_bytes": 7602500
+      "sha256": "f937e8aae6eeed7efa0eef128cfd3b5db0a0a4117a52afff68ed884e9bdbde9c",
+      "size_bytes": 20403110
     },
     "Final_Research_Report.pdf": {
       "sha256": "da38dd624340ef5297e948501f596b22e5d4b28ed7f52e252f198f834dd0071a",
@@ -130,8 +130,8 @@
       "size_bytes": 4076
     },
     "app.py": {
-      "sha256": "f743d5b47faa645ca7c3375d48e00033a1a39a17870bbd9d99d1f4bd0d89d3ac",
-      "size_bytes": 76184
+      "sha256": "a9a73d7d173039cfd6c39c838d0bb2b20aa43c49b40d75b2b8d4472ec1eade9b",
+      "size_bytes": 66313
     },
     "watermark_engine.py": {
       "sha256": "cd2c3d6e6ef09b87452ec36cd5ad64e348c4cd95149accde31003a6b8c6818ce",
@@ -152,6 +152,14 @@
     "outputs/results_overwriting.json": {
       "sha256": "5552b1462c82b06ef4827c91018e503d3ad88285b34d2f60fe50f55ef5f60045",
       "size_bytes": 7912
+    },
+    "SEUSL_Honours_Thesis_SecureAudio_Trace.pdf": {
+      "sha256": "ba7285f5dadc91fe40c3261449ec475572730742cd7eb73bce67720e3817d7d0",
+      "size_bytes": 7402431
+    },
+    "SEUSL_Honours_Thesis_SecureAudio_Trace.docx": {
+      "sha256": "36936baadd6c5908421209548e961d3c83e83dceeb7109ac8786e62a4233c68e",
+      "size_bytes": 5931680
     }
   }
 }

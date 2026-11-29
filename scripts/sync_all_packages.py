@@ -85,6 +85,7 @@ def sync_all():
         "RESEARCH_PROPOSAL.md", "RESEARCH_PROPOSAL_ORIGINAL.md",
         "RESEARCH_PROPOSAL.html", "RESEARCH_PROPOSAL.docx", "RESEARCH_PROPOSAL.pdf",
         "Final_Research_Report.html", "Final_Research_Report.docx", "Final_Research_Report.pdf",
+        "SEUSL_Honours_Thesis_SecureAudio_Trace.docx", "SEUSL_Honours_Thesis_SecureAudio_Trace.pdf",
         "RESEARCH_QA_REPORT.md", "RESEARCH_QA_REPORT.html", "RESEARCH_QA_REPORT.docx", "RESEARCH_QA_REPORT.pdf",
         "QA_EXECUTIVE_SUMMARY.md", "QA_EXECUTIVE_SUMMARY.html", "QA_EXECUTIVE_SUMMARY.docx", "QA_EXECUTIVE_SUMMARY.pdf",
         "VIVA_PRESENTATION_DECK.pptx",
@@ -145,6 +146,7 @@ def sync_all():
         "test_arbiter_plot.png", "test_calibration_plot.png",
         "RESEARCH_PROPOSAL.md", "RESEARCH_PROPOSAL_ORIGINAL.md", "RESEARCH_QA_REPORT.md",
         "Final_Research_Report.pdf", "Final_Research_Report.docx", "RESEARCH_PROPOSAL.pdf", "RESEARCH_PROPOSAL.docx",
+        "SEUSL_Honours_Thesis_SecureAudio_Trace.pdf", "SEUSL_Honours_Thesis_SecureAudio_Trace.docx",
     ]:
         _copy_if_exists(ROOT / name, VIVA_DIR / name)
 
@@ -228,6 +230,8 @@ def sync_all():
         (FINAL_DIR / stale_alias).unlink(missing_ok=True)
 
     all_docs = [
+        ("SEUSL_Honours_Thesis_SecureAudio_Trace.docx", ROOT / "SEUSL_Honours_Thesis_SecureAudio_Trace.docx"),
+        ("SEUSL_Honours_Thesis_SecureAudio_Trace.pdf", ROOT / "SEUSL_Honours_Thesis_SecureAudio_Trace.pdf"),
         ("RESEARCH_PROPOSAL.docx", ROOT / "RESEARCH_PROPOSAL.docx"),
         ("RESEARCH_PROPOSAL.pdf", ROOT / "RESEARCH_PROPOSAL.pdf"),
         ("Final_Research_Report.docx", ROOT / "Final_Research_Report.docx"),
@@ -276,6 +280,7 @@ def sync_all():
     def _pdf_pages(p_path: Path, default_n: int) -> int:
         return len(_pypdf.PdfReader(str(p_path)).pages) if p_path.exists() else default_n
 
+    thesis_pages = _pdf_pages(ROOT / "SEUSL_Honours_Thesis_SecureAudio_Trace.pdf", 66)
     final_report_pages = _pdf_pages(ROOT / "Final_Research_Report.pdf", 27)
     proposal_pages = _pdf_pages(ROOT / "RESEARCH_PROPOSAL.pdf", 4)
     qa_report_pages = _pdf_pages(ROOT / "RESEARCH_QA_REPORT.pdf", 61)
@@ -304,6 +309,8 @@ def sync_all():
         "   - Verified clean-extraction smoke test log: `clean_zip_smoke_test_verification.log`\n"
         "     and `clean_zip_smoke_test_report.json`.\n"
         "3. Document Deliverable Separation & Exact Page Inventory:\n"
+        f"   - `SEUSL_Honours_Thesis_SecureAudio_Trace.pdf` / `.docx`: Finalized {thesis_pages}-page\n"
+        "     SEUSL B.Sc. (Hons.) in Computer Science Thesis (humanized prose, 300-DPI figures, full-grid tables).\n"
         f"   - `Final_Research_Report.pdf` / `.docx`: Complete {final_report_pages}-page\n"
         "     Final Honours Research Dissertation & Technical Report.\n"
         f"   - `RESEARCH_PROPOSAL.pdf` / `.docx`: Separate pre-execution\n"
@@ -373,9 +380,12 @@ def _sha256(path: Path) -> str:
 def verify_all_copies():
     print("\n--- Parity & Security Hygiene Verification ---")
     critical = [
+        (ROOT / "app.py", PRO_DIR / "app.py"),
         (ROOT / "watermark_engine.py", PRO_DIR / "watermark_engine.py"),
         (ROOT / "crypto_prf.py", PRO_DIR / "crypto_prf.py"),
         (ROOT / "authority_service.py", PRO_DIR / "authority_service.py"),
+        (ROOT / "SEUSL_Honours_Thesis_SecureAudio_Trace.pdf", DOCS_DIR / "SEUSL_Honours_Thesis_SecureAudio_Trace.pdf"),
+        (ROOT / "SEUSL_Honours_Thesis_SecureAudio_Trace.docx", DOCS_DIR / "SEUSL_Honours_Thesis_SecureAudio_Trace.docx"),
         (ROOT / "benchmark_classifier_metrics.csv", PRO_DIR / "benchmark_classifier_metrics.csv"),
         (ROOT / "pytest.ini", PRO_DIR / "pytest.ini"),
         (ROOT / "RESEARCH_QA_REPORT.pdf", VIVA_DIR / "5_QA_Audit_Report/RESEARCH_QA_REPORT.pdf"),

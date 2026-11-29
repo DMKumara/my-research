@@ -1,18 +1,18 @@
 ==============================================================================
 SECUREAUDIO TRACE — CLEAN-ENVIRONMENT EXECUTABLE ZIP SMOKE TEST (H02 / STEP 4)
-Timestamp (UTC): 2026-11-20 18:12:21 UTC
-Target Archive : SecureAudio_Pro_v2.0.zip (225,930,692 bytes)
-Archive SHA-256: e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6daf
+Timestamp (UTC): 2026-11-29 12:35:00 UTC
+Target Archive : SecureAudio_Pro_v2.0.zip (244,267,464 bytes)
+Archive SHA-256: f1475004f7b0ecfdd69df7b3de8f2d9c55c0c934fc2b0408bc01536b052515aa
 ==============================================================================
 
 [Stage 1/6] Extracting SecureAudio_Pro_v2.0.zip into clean isolated directory...
-  [PASS] Extracted 436 entries cleanly (CRC=OK).
+  [PASS] Extracted 465 entries cleanly (CRC=OK).
 
 [Stage 2/6] Verifying locked Python dependencies (`requirements_lock.txt`)...
   [PASS] Verified 11 core packages: {"torch": "2.14.1", "torchaudio": "2.11.0", "speechbrain": "1.1.2", "julius": "0.2.8", "PyWavelets": "1.10.0", "scipy": "1.18.1", "pesq": "0.0.4", "pystoi": "0.4.1", "cryptography": "50.0.0", "filelock": "3.32.3", "pytest": "9.2.0"}
 
 [Stage 3/6] Verifying all 17/17 `outputs/SHA256SUMS.txt` targets in extracted directory...
-  [MATCH] app.py (f743d5b47faa645c...)
+  [MATCH] app.py (a9a73d7d173039cf...)
   [MATCH] authority_service.py (251163afeac35ed6...)
   [MATCH] crypto_prf.py (8f55b8d5ca71dae3...)
   [MATCH] crypto_provenance.py (4becfb65d79ba775...)
@@ -35,7 +35,7 @@ Archive SHA-256: e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6da
   [PASS] 174/174 real-speech WAVs & 2x18,000 repeated-key-trial audit CSV.gz (36,000 logged rows across overlapping 36 ⊂ 90 recordings) verified.
 
 [Stage 5/6] Running 35/35 `pytest` suite inside clean extracted workspace...
-  [PASS] Clean-directory pytest result: ============================= 35 passed in 19.81s =============================
+  [PASS] Clean-directory pytest result: ============================= 35 passed in 45.18s =============================
 
 [Stage 6/6] Running representative audio verification & arbitration benchmark in clean workspace...
   [PASS] Live audio benchmark verified: {"clip_id": "ls_3729_3729-6852-0000.wav", "snr_db": 25.42, "pesq_wb": 4.614, "stoi": 0.9989, "z_keyed_clean": 7.77, "z_wrong_key_clean": 1.2, "z_alice_post_overwrite": 7.51, "z_bob_post_overwrite": 7.64, "demucs_dns64_tensors_loaded": 48, "all_checks_passed": true}
@@ -43,5 +43,5 @@ Archive SHA-256: e1612d877f4b21a7baceebc029f2db1c84b96b4189cdc561362bcca78e7a6da
   [PASS] scripts/run_viva_live_demo.py passed (4_OF_4_FUNCTIONAL_DEMO_STAGES_PASSED, perceptual_target_met=False).
 
 ==============================================================================
-[OVERALL VERDICT: PASS] Clean-environment smoke test completed in 61.68s.
+[OVERALL VERDICT: PASS] Clean-environment smoke test completed in 93.57s.
 ==============================================================================

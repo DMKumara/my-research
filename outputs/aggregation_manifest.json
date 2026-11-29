@@ -1,9 +1,9 @@
 {
   "benchmark_execution_mode": "PRECOMPUTED_AGGREGATION",
-  "execution_timestamp_iso": "2026-11-20 18:11:10 UTC",
-  "total_elapsed_seconds": 0.57,
+  "execution_timestamp_iso": "2026-11-28 20:11:20 UTC",
+  "total_elapsed_seconds": 0.83,
   "runtime_environment": {
-    "platform": "Windows-11-10.0.26200-SP0",
+    "platform": "Windows-11-10.0.26300-SP0",
     "python_version": "3.13.5",
     "python_executable": "C:\\Users\\TechZiz.lk\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
   },
@@ -22,7 +22,7 @@
     "filelock": "3.32.3"
   },
   "source_code_checksums": {
-    "app.py": "f743d5b47faa645ca7c3375d48e00033a1a39a17870bbd9d99d1f4bd0d89d3ac",
+    "app.py": "a9a73d7d173039cfd6c39c838d0bb2b20aa43c49b40d75b2b8d4472ec1eade9b",
     "authority_service.py": "251163afeac35ed64fa5331a636fdcf2afe6056359447d0fa32ebefea0ffc0e0",
     "crypto_prf.py": "8f55b8d5ca71dae3fb4b98aa173c68aa44a584f7dc48402507e8c483cedee121",
     "crypto_provenance.py": "4becfb65d79ba7756f09c8598b035640b7b9a5bbac3cfa56a31582ad6e74aac3",
@@ -62,5 +62,5 @@
   "measurement_run_id": "run_20261114-065856",
   "verified_against_fresh_manifest": true,
   "preserved_full_run_manifest_path": "outputs/execution_environment_manifest.json",
-  "preserved_full_run_manifest_sha256": "27970edfd9cce5d2f8d9ac886a6cf012889af0cfd77e723f8d2e24ec961a8120"
+  "preserved_full_run_manifest_sha256": "458d051b4e029147e8e252e6771e6be71763cb785c3a0a1115a0d63de852bae7"
 }
